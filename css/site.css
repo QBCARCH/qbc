@@ -380,6 +380,13 @@ body:has(.nav.is-hidden) .psub { top: var(--navh-s); }
 .pgal__nav a.pgal__navp { color: inherit; }
 .pgal__nav a:hover { color: inherit; }
 .pgal__set figure:nth-child(3n+1) { grid-column: 1 / -1; }
+/* grupe sa uspravnim slikama: 6 kolona, sirinu odredjuje build (rowSpans); uspravne u redu imaju isti format */
+.pgal__set--mix { grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: start; }
+.pgal .pgal__set--mix figure[data-span="2"] { grid-column: span 2; }
+.pgal .pgal__set--mix figure[data-span="3"] { grid-column: span 3; }
+.pgal .pgal__set--mix figure[data-span="6"] { grid-column: 1 / -1; }
+.pgal .pgal__set--mix figure[data-center] { grid-column: 3 / span 2; }
+.pgal__set--mix figure[data-tall] .frame { aspect-ratio: 4 / 5; }
 .pgal .frame { aspect-ratio: var(--ar, 3 / 2); }
 /* osnova iza rendera (js: initGallery): crtez na papiru ispod slike; misem se otkriva kao brisanje (clip-path),
    na dodir se prebacuje; dugmad Render / Osnova / ceo ekran su uvek tu */
@@ -623,6 +630,8 @@ body:has(.nav.is-hidden) .psub { top: var(--navh-s); }
   .pgal { grid-template-columns: 1fr; }
   .pgal figure:nth-child(n) { grid-column: 1 / -1; }
   .pgal__set { grid-template-columns: 1fr; }
+  .pgal__set--mix { grid-template-columns: 1fr; }
+  .pgal .pgal__set--mix figure[data-span], .pgal .pgal__set--mix figure[data-center] { grid-column: 1 / -1; }
   .pfig__cap { display: none; }
   .pnext__text, .pnext .frame { grid-column: 1 / -1; }
   .pnext .frame { margin-top: 1.6rem; }

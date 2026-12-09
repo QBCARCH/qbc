@@ -306,7 +306,7 @@ function renderGallery() {
     <span class="pl">${im.plan
       ? `<input data-pll="${i}" value="${esc(im.plan_label || '')}" placeholder="Osnova" title="Naziv crteža (npr. Prizemlje)"><button data-plx="${i}" title="Ukloni osnovu">osnova &times;</button>`
       : `<button data-pla="${i}" title="Crtež (osnova, presek) koji stoji iza ovog rendera">+ osnova</button>`}</span></div>`).join('');
-  // osnova: crtez iza rendera; obradjuje se bez znaka i skice
+  // osnova: crtez iza rendera; obradjuje se bez skice
   g.querySelectorAll('[data-pla]').forEach((b) => (b.onclick = (ev) => {
     ev.stopPropagation();
     const inp = document.createElement('input'); inp.type = 'file'; inp.accept = 'image/*';

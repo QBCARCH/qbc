@@ -4,6 +4,590 @@
  "last_work_count": 3,
  "projects": [
   {
+   "slug": "stone-houses-lustica",
+   "title": "Stone Houses, Luštica",
+   "year": "2026",
+   "services": [
+    "1. Conceptual & Schematic Design",
+    "2. Design Development & 3D Modeling",
+    "3. Construction Documents & Engineering",
+    "7. Architectural Visualisation"
+   ],
+   "description": "<p>On a terraced plot on Luštica stand two old houses of rubble stone, with walls 60 to 70 cm thick. The project keeps and repairs them, and places a new living room between them: a light steel structure with a metal roof, glazed towards the pool.</p><p>The large house gets an apartment in the basement, two bedrooms on the ground floor and a children's room in the attic, joined by a new staircase. The small house becomes a kitchen with a dining room. The living room between the houses has two levels: an entrance area along the glass facade and the living room three steps higher.</p><p>Beside the pool is a new summer kitchen: a closed part faced in stone and an open part under a glulam pergola, with a long table, which lift-and-slide glazing closes for use in winter. Next to it are a threshing floor with a stone bench and a fire pit, and a gravel beach.</p><p>The stone walls are cleaned and repointed with lime mortar, the roofs get clay barrel tiles, and stone from the demolition goes back into the walls. Rainwater from all roofs is collected in the existing cistern and used for the garden, the pool and the toilets, and solar collectors heat the water and the pool.</p>",
+   "cover": {
+    "file": "1a25c9df867e03265_lustica-08.webp",
+    "widths": [
+     500,
+     800,
+     1080
+    ],
+    "w": 1344,
+    "h": 756,
+    "og": "1a25c9df867e03265_lustica-08-og.jpg",
+    "full": "1a25c9df867e03265_lustica-08-full.webp",
+    "wm": true,
+    "sketch": "1a25c9df867e03265_lustica-08-sketch.json"
+   },
+   "thumb": {
+    "file": "1a25c9df867e03265_lustica-08.webp",
+    "widths": [
+     500,
+     800,
+     1080
+    ],
+    "w": 1344,
+    "h": 756,
+    "og": "1a25c9df867e03265_lustica-08-og.jpg",
+    "full": "1a25c9df867e03265_lustica-08-full.webp",
+    "wm": true,
+    "sketch": "1a25c9df867e03265_lustica-08-sketch.json"
+   },
+   "hero": {
+    "file": "1a25c9df867e03265_lustica-08.webp",
+    "widths": [
+     500,
+     800,
+     1080
+    ],
+    "w": 1344,
+    "h": 756,
+    "og": "1a25c9df867e03265_lustica-08-og.jpg",
+    "full": "1a25c9df867e03265_lustica-08-full.webp",
+    "wm": true,
+    "sketch": "1a25c9df867e03265_lustica-08-sketch.json"
+   },
+   "gallery": [
+    {
+     "file": "1a25c9df867e03265_lustica-08.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9df867e03265_lustica-08-og.jpg",
+     "full": "1a25c9df867e03265_lustica-08-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df867e03265_lustica-08-sketch.json",
+     "plan": {
+      "file": "1a25c9e10f8d9939c_skica-lustica-situacija.webp",
+      "widths": [
+       500,
+       800,
+       1080,
+       1600,
+       2000
+      ],
+      "w": 2400,
+      "h": 1846,
+      "full": "1a25c9e10f8d9939c_skica-lustica-situacija-full.webp",
+      "wm": true
+     },
+     "plan_label": "Site concept",
+     "plan_sr": {
+      "file": "1a25c9e1410c935a6_skica-lustica-situacija-sr.webp",
+      "widths": [
+       500,
+       800,
+       1080,
+       1600,
+       2000
+      ],
+      "w": 2400,
+      "h": 1846,
+      "full": "1a25c9e1410c935a6_skica-lustica-situacija-sr-full.webp",
+      "wm": true
+     },
+     "plan_label_sr": "Koncept situacije",
+     "room": "Stone houses and the living room",
+     "room_sr": "Kamene kuće i dnevni boravak"
+    },
+    {
+     "file": "1a25c9e0a52460aa1_lustica-11.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e0a52460aa1_lustica-11-og.jpg",
+     "full": "1a25c9e0a52460aa1_lustica-11-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0a52460aa1_lustica-11-sketch.json"
+    },
+    {
+     "file": "1a25c9df4c2141f36_lustica-15.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9df4c2141f36_lustica-15-og.jpg",
+     "full": "1a25c9df4c2141f36_lustica-15-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df4c2141f36_lustica-15-sketch.json"
+    },
+    {
+     "file": "1a25c9e062179fc89_lustica-09.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9e062179fc89_lustica-09-og.jpg",
+     "full": "1a25c9e062179fc89_lustica-09-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e062179fc89_lustica-09-sketch.json"
+    },
+    {
+     "file": "1a25c9df68dbc3974_lustica-02.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9df68dbc3974_lustica-02-og.jpg",
+     "full": "1a25c9df68dbc3974_lustica-02-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df68dbc3974_lustica-02-sketch.json"
+    },
+    {
+     "file": "1a25c9dfa0eb0bf5e_lustica-03.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9dfa0eb0bf5e_lustica-03-og.jpg",
+     "full": "1a25c9dfa0eb0bf5e_lustica-03-full.webp",
+     "wm": true,
+     "sketch": "1a25c9dfa0eb0bf5e_lustica-03-sketch.json"
+    },
+    {
+     "file": "1a25c9df12e42aa38_lustica-07.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9df12e42aa38_lustica-07-og.jpg",
+     "full": "1a25c9df12e42aa38_lustica-07-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df12e42aa38_lustica-07-sketch.json",
+     "room": "Pool and terrace",
+     "room_sr": "Bazen i terasa"
+    },
+    {
+     "file": "1a25c9e0839c21457_lustica-10.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9e0839c21457_lustica-10-og.jpg",
+     "full": "1a25c9e0839c21457_lustica-10-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0839c21457_lustica-10-sketch.json"
+    },
+    {
+     "file": "1a25c9e0278b34eec_lustica-17.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e0278b34eec_lustica-17-og.jpg",
+     "full": "1a25c9e0278b34eec_lustica-17-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0278b34eec_lustica-17-sketch.json"
+    },
+    {
+     "file": "1a25c9e0c6c86c1aa_lustica-13.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e0c6c86c1aa_lustica-13-og.jpg",
+     "full": "1a25c9e0c6c86c1aa_lustica-13-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0c6c86c1aa_lustica-13-sketch.json"
+    },
+    {
+     "file": "1a25c9dff130dbc39_lustica-04.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9dff130dbc39_lustica-04-og.jpg",
+     "full": "1a25c9dff130dbc39_lustica-04-full.webp",
+     "wm": true,
+     "sketch": "1a25c9dff130dbc39_lustica-04-sketch.json"
+    },
+    {
+     "file": "1a25c9dfbb492a285_lustica-05.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9dfbb492a285_lustica-05-og.jpg",
+     "full": "1a25c9dfbb492a285_lustica-05-full.webp",
+     "wm": true,
+     "sketch": "1a25c9dfbb492a285_lustica-05-sketch.json",
+     "room": "Summer kitchen",
+     "room_sr": "Letnja kuhinja"
+    },
+    {
+     "file": "1a25c9dfd63847806_lustica-06.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9dfd63847806_lustica-06-og.jpg",
+     "full": "1a25c9dfd63847806_lustica-06-full.webp",
+     "wm": true,
+     "sketch": "1a25c9dfd63847806_lustica-06-sketch.json"
+    },
+    {
+     "file": "1a25c9e00b97184ac_lustica-12.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e00b97184ac_lustica-12-og.jpg",
+     "full": "1a25c9e00b97184ac_lustica-12-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e00b97184ac_lustica-12-sketch.json"
+    },
+    {
+     "file": "1a25c9e043e75a47a_lustica-16.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e043e75a47a_lustica-16-og.jpg",
+     "full": "1a25c9e043e75a47a_lustica-16-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e043e75a47a_lustica-16-sketch.json"
+    },
+    {
+     "file": "1a25c9df2f981f049_lustica-14.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9df2f981f049_lustica-14-og.jpg",
+     "full": "1a25c9df2f981f049_lustica-14-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df2f981f049_lustica-14-sketch.json"
+    },
+    {
+     "file": "1a25c9e0ea9b36291_lustica-18.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e0ea9b36291_lustica-18-og.jpg",
+     "full": "1a25c9e0ea9b36291_lustica-18-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0ea9b36291_lustica-18-sketch.json"
+    }
+   ],
+   "location": "Luštica, Montenegro",
+   "area": "254 m²",
+   "status": "Construction documents, 2026",
+   "added": "2026-12-09",
+   "type": "Houses, reconstruction and extension",
+   "sr": {
+    "type": "Kuće, rekonstrukcija i dogradnja",
+    "description": "<p>Na terasastom placu na Luštici stoje dve stare kuće od lomljenog kamena, sa zidovima debljine 60 do 70 cm. Projekat ih zadržava i obnavlja, a između njih postavlja nov dnevni boravak: laku čeličnu konstrukciju sa krovom od lima, zastakljenu prema bazenu.</p><p>Velika kuća dobija apartman u podrumu, dve sobe u prizemlju i dečju sobu u potkrovlju, povezane novim stepeništem. Mala kuća postaje kuhinja sa trpezarijom. Boravak između kuća je na dva nivoa: predsoblje uz staklenu fasadu i boravak tri stepenika više.</p><p>Uz bazen je nova letnja kuhinja: zatvoreni deo obložen kamenom i otvoreni deo pod pergolom od lepljenog drveta, sa velikim stolom, koji se zimi zatvara podizno-kliznim staklom. Pored su gumno sa kamenom klupom i ognjištem i plaža od šljunka.</p><p>Kameni zidovi se čiste i fuguju krečnim malterom, krovovi dobijaju glineni crep kanalicu, a kamen iz rušenja ponovo se ugrađuje. Kišnica sa svih krovova skuplja se u postojeću bistjernu i koristi za vrt, bazen i sanitarije, a solarni kolektori greju vodu i dogrevaju bazen.</p>",
+    "location": "Luštica, Crna Gora",
+    "status": "Projekat za izvođenje, 2026"
+   },
+   "drawings": [
+    {
+     "title": "Site",
+     "title_sr": "Situacija",
+     "items": [
+      {
+       "label": "Site concept",
+       "label_sr": "Koncept situacije",
+       "image": {
+        "file": "1a25c9e10f8d9939c_skica-lustica-situacija.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 1846,
+        "full": "1a25c9e10f8d9939c_skica-lustica-situacija-full.webp",
+        "wm": true
+       },
+       "image_sr": {
+        "file": "1a25c9e1410c935a6_skica-lustica-situacija-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 1846,
+        "full": "1a25c9e1410c935a6_skica-lustica-situacija-sr-full.webp",
+        "wm": true
+       }
+      }
+     ]
+    },
+    {
+     "title": "Floor plans",
+     "title_sr": "Osnove",
+     "items": [
+      {
+       "label": "Basement",
+       "label_sr": "Podrum",
+       "image": {
+        "file": "1a25ca409e0874113_skica-lustica-111.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 2818,
+        "full": "1a25ca409e0874113_skica-lustica-111-full.webp",
+        "wm": true
+       },
+       "image_sr": {
+        "file": "1a25caddf2c321f53_skica-lustica-111-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 2818,
+        "full": "1a25caddf2c321f53_skica-lustica-111-sr-full.webp",
+        "wm": true
+       }
+      },
+      {
+       "label": "Ground floor",
+       "label_sr": "Prizemlje",
+       "image": {
+        "file": "1a25ca599cf384f79_skica-lustica-112.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 2818,
+        "full": "1a25ca599cf384f79_skica-lustica-112-full.webp",
+        "wm": true
+       },
+       "image_sr": {
+        "file": "1a25cae477cf1c8d4_skica-lustica-112-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 2818,
+        "full": "1a25cae477cf1c8d4_skica-lustica-112-sr-full.webp",
+        "wm": true
+       }
+      },
+      {
+       "label": "Attic",
+       "label_sr": "Potkrovlje",
+       "image": {
+        "file": "1a25cacbc4bad18ab_skica-lustica-113.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 1947,
+        "full": "1a25cacbc4bad18ab_skica-lustica-113-full.webp",
+        "wm": true
+       },
+       "image_sr": {
+        "file": "1a25ca4d8d73224f0_skica-lustica-113-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 1947,
+        "full": "1a25ca4d8d73224f0_skica-lustica-113-sr-full.webp",
+        "wm": true
+       }
+      },
+      {
+       "label": "Living room and small house",
+       "label_sr": "Boravak i mala kuća",
+       "image": {
+        "file": "1a25ca39f34912988_skica-lustica-114.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 3541,
+        "full": "1a25ca39f34912988_skica-lustica-114-full.webp",
+        "wm": true
+       },
+       "image_sr": {
+        "file": "1a25caa30fa40199e_skica-lustica-114-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 3541,
+        "full": "1a25caa30fa40199e_skica-lustica-114-sr-full.webp",
+        "wm": true
+       }
+      }
+     ]
+    }
+   ],
+   "annot": [
+    [
+     "note",
+     203.3,
+     528.5,
+     304.9,
+     [
+      "камени зид",
+      "60 до 70 cm"
+     ],
+     "chalk",
+     "r"
+    ],
+    [
+     "note",
+     254.1,
+     174.8,
+     113.8,
+     [
+      "глинени цреп",
+      "каналица"
+     ],
+     "chalk",
+     "r"
+    ],
+    [
+     "note",
+     396.4,
+     249.0,
+     167.7,
+     [
+      "кров од лима",
+      "пад 5 %"
+     ],
+     "chalk",
+     "r"
+    ],
+    [
+     "note",
+     711.5,
+     437.0,
+     124.0,
+     [
+      "дневни боравак",
+      "стакло према базену"
+     ],
+     "chalk",
+     "r"
+    ],
+    [
+     "note",
+     1168.8,
+     266.3,
+     150.4,
+     [
+      "тераса изнад мале куће",
+      "једро на четири стуба"
+     ],
+     "chalk",
+     "l"
+    ],
+    [
+     "level",
+     426.9,
+     561.0,
+     "− 0,60",
+     "chalk"
+    ]
+   ]
+  },
+  {
    "slug": "trnava-25-51-1",
    "title": "Event Center, Trnava",
    "year": "2026",
@@ -75,9 +659,9 @@
        1600
       ],
       "w": 2400,
-      "h": 944,
+      "h": 1030,
       "full": "skica-trnava-prizemlje-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label": "Ground floor concept",
      "plan_sr": {
@@ -87,9 +671,9 @@
        1600
       ],
       "w": 2400,
-      "h": 944,
+      "h": 1030,
       "full": "skica-trnava-prizemlje-sr-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label_sr": "Koncept prizemlja"
     },
@@ -259,9 +843,9 @@
          1600
         ],
         "w": 2400,
-        "h": 944,
+        "h": 1030,
         "full": "skica-trnava-prizemlje-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-trnava-prizemlje-sr.webp",
@@ -270,9 +854,9 @@
          1600
         ],
         "w": 2400,
-        "h": 944,
+        "h": 1030,
         "full": "skica-trnava-prizemlje-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -287,7 +871,7 @@
         "w": 2400,
         "h": 1159,
         "full": "skica-trnava-podrum-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-trnava-podrum-sr.webp",
@@ -298,7 +882,7 @@
         "w": 2400,
         "h": 1159,
         "full": "skica-trnava-podrum-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -319,7 +903,7 @@
         "w": 2400,
         "h": 3058,
         "full": "skica-trnava-s11-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-trnava-s11-sr.webp",
@@ -330,7 +914,7 @@
         "w": 2400,
         "h": 3058,
         "full": "skica-trnava-s11-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -345,7 +929,7 @@
         "w": 2400,
         "h": 2781,
         "full": "skica-trnava-s22-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-trnava-s22-sr.webp",
@@ -356,7 +940,7 @@
         "w": 2400,
         "h": 2781,
         "full": "skica-trnava-s22-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -371,7 +955,7 @@
         "w": 2400,
         "h": 2340,
         "full": "skica-trnava-s33-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-trnava-s33-sr.webp",
@@ -382,7 +966,7 @@
         "w": 2400,
         "h": 2340,
         "full": "skica-trnava-s33-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -397,7 +981,7 @@
         "w": 2400,
         "h": 1925,
         "full": "skica-trnava-s44-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-trnava-s44-sr.webp",
@@ -408,7 +992,7 @@
         "w": 2400,
         "h": 1925,
         "full": "skica-trnava-s44-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -423,7 +1007,7 @@
         "w": 2400,
         "h": 970,
         "full": "skica-trnava-s55-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-trnava-s55-sr.webp",
@@ -434,7 +1018,7 @@
         "w": 2400,
         "h": 970,
         "full": "skica-trnava-s55-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -642,7 +1226,7 @@
     "w": 1376,
     "h": 768,
     "full": "usa-sparks-ob-026-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "usa-sparks-ob-026-og.jpg",
     "sketch": "usa-sparks-ob-026-sketch.json"
    },
@@ -656,7 +1240,7 @@
     "w": 1376,
     "h": 768,
     "full": "usa-sparks-ob-026-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "usa-sparks-ob-026-og.jpg",
     "sketch": "usa-sparks-ob-026-sketch.json"
    },
@@ -670,7 +1254,7 @@
     "w": 1376,
     "h": 768,
     "full": "usa-sparks-ob-026-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "usa-sparks-ob-026-og.jpg",
     "sketch": "usa-sparks-ob-026-sketch.json"
    },
@@ -685,7 +1269,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-026-full.webp",
-     "wm": false,
+     "wm": true,
      "og": "usa-sparks-ob-026-og.jpg",
      "sketch": "usa-sparks-ob-026-sketch.json",
      "part": "Building",
@@ -701,7 +1285,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-004-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-007.webp",
@@ -713,7 +1297,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-007-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-027.webp",
@@ -725,7 +1309,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-027-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-029.webp",
@@ -737,7 +1321,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-029-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-030.webp",
@@ -749,7 +1333,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-030-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-031.webp",
@@ -761,7 +1345,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-031-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-032.webp",
@@ -773,7 +1357,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-032-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-053.webp",
@@ -785,7 +1369,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-053-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-056.webp",
@@ -797,7 +1381,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-056-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-165.webp",
@@ -809,7 +1393,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-165-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-170.webp",
@@ -821,7 +1405,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-170-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-176.webp",
@@ -833,7 +1417,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-176-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-181.webp",
@@ -845,7 +1429,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-181-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-183.webp",
@@ -857,7 +1441,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-183-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-062.webp",
@@ -869,7 +1453,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-062-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-ob-063.webp",
@@ -881,7 +1465,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-ob-063-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-bazen-01.webp",
@@ -893,7 +1477,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-bazen-01-full.webp",
-     "wm": false,
+     "wm": true,
      "room": "Spa zone and gym",
      "room_sr": "Spa zona i teretana",
      "part": "Interior",
@@ -909,7 +1493,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-bazen-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-sauna-01.webp",
@@ -921,7 +1505,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-sauna-01-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-sauna-02.webp",
@@ -933,7 +1517,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-sauna-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-sauna-03.webp",
@@ -945,7 +1529,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-sauna-03-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-teretana-01.webp",
@@ -957,7 +1541,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-teretana-01-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-teretana-02.webp",
@@ -969,7 +1553,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-teretana-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-teretana-03.webp",
@@ -981,7 +1565,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-teretana-03-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-teretana-04.webp",
@@ -993,7 +1577,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-teretana-04-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-games-01.webp",
@@ -1005,7 +1589,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-games-01-full.webp",
-     "wm": false,
+     "wm": true,
      "room": "Games room and restaurant",
      "room_sr": "Igraonica i restoran"
     },
@@ -1019,7 +1603,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-games-05-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-games-06.webp",
@@ -1031,7 +1615,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-games-06-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-games-02.webp",
@@ -1043,7 +1627,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-games-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-games-04.webp",
@@ -1055,7 +1639,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-games-04-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-restoran-01.webp",
@@ -1067,7 +1651,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-restoran-01-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-restoran-02.webp",
@@ -1079,7 +1663,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-restoran-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-dnevni-01.webp",
@@ -1091,7 +1675,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-dnevni-01-full.webp",
-     "wm": false,
+     "wm": true,
      "room": "Master apartment, living room",
      "room_sr": "Master apartman, dnevni boravak"
     },
@@ -1105,7 +1689,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-dnevni-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-dnevni-03.webp",
@@ -1117,7 +1701,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-dnevni-03-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-dnevni-04.webp",
@@ -1129,7 +1713,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-dnevni-04-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-dnevni-07.webp",
@@ -1141,7 +1725,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-dnevni-07-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-dnevni-08.webp",
@@ -1153,7 +1737,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-dnevni-08-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-dnevni-09.webp",
@@ -1165,7 +1749,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-dnevni-09-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-dnevni-10.webp",
@@ -1177,7 +1761,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-dnevni-10-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-dnevni-11.webp",
@@ -1189,7 +1773,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-dnevni-11-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-spavaca-01.webp",
@@ -1201,7 +1785,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-spavaca-01-full.webp",
-     "wm": false,
+     "wm": true,
      "room": "Master apartment, bedroom",
      "room_sr": "Master apartman, spavaća soba"
     },
@@ -1215,7 +1799,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-spavaca-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-spavaca-03.webp",
@@ -1227,7 +1811,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-spavaca-03-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-apartman1-01.webp",
@@ -1239,7 +1823,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-apartman1-01-full.webp",
-     "wm": false,
+     "wm": true,
      "room": "Other apartments",
      "room_sr": "Ostali apartmani"
     },
@@ -1253,7 +1837,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-apartman1-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-apartman4-01.webp",
@@ -1265,7 +1849,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-apartman4-01-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-apartman4-02.webp",
@@ -1277,7 +1861,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-apartman4-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-apartman4-03.webp",
@@ -1289,7 +1873,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-apartman4-03-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-kupatilo-01.webp",
@@ -1301,7 +1885,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-kupatilo-01-full.webp",
-     "wm": false,
+     "wm": true,
      "room": "Bathrooms",
      "room_sr": "Kupatila"
     },
@@ -1315,7 +1899,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-kupatilo-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-kupatilo-03.webp",
@@ -1327,7 +1911,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-kupatilo-03-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-master-kupatilo-04.webp",
@@ -1339,7 +1923,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-master-kupatilo-04-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-apartman1-03-kupatilo.webp",
@@ -1351,7 +1935,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-apartman1-03-kupatilo-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-apartman1-05-kupatilo.webp",
@@ -1363,7 +1947,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-apartman1-05-kupatilo-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-sala-court-01.webp",
@@ -1375,7 +1959,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-sala-court-01-full.webp",
-     "wm": false,
+     "wm": true,
      "room": "Basketball court",
      "room_sr": "Košarkaška hala"
     },
@@ -1389,7 +1973,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-sala-court-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-sala-court-03.webp",
@@ -1401,7 +1985,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-sala-court-03-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-sala-court-05.webp",
@@ -1413,7 +1997,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-sala-court-05-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-sala-court-04.webp",
@@ -1425,7 +2009,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-sala-court-04-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "usa-sparks-in-court-06.webp",
@@ -1437,7 +2021,7 @@
      "w": 1376,
      "h": 768,
      "full": "usa-sparks-in-court-06-full.webp",
-     "wm": false
+     "wm": true
     }
    ],
    "location": "York, Massachusetts, USA",
@@ -1467,9 +2051,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1136,
+        "h": 1222,
         "full": "skica-sparks-lvl-1-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-sparks-lvl-1-sr.webp",
@@ -1478,9 +2062,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1136,
+        "h": 1222,
         "full": "skica-sparks-lvl-1-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -1495,7 +2079,7 @@
         "w": 2400,
         "h": 1136,
         "full": "skica-sparks-lvl0-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-sparks-lvl0-sr.webp",
@@ -1506,7 +2090,7 @@
         "w": 2400,
         "h": 1136,
         "full": "skica-sparks-lvl0-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -1521,7 +2105,7 @@
         "w": 2400,
         "h": 1136,
         "full": "skica-sparks-lvl1-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-sparks-lvl1-sr.webp",
@@ -1532,7 +2116,7 @@
         "w": 2400,
         "h": 1136,
         "full": "skica-sparks-lvl1-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -2018,7 +2602,7 @@
       "w": 2400,
       "h": 1280,
       "full": "skica-koracica-kuca1-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label": "House 1",
      "plan_label_sr": "Kuća 1",
@@ -2031,7 +2615,7 @@
       "w": 2400,
       "h": 1280,
       "full": "skica-koracica-kuca1-sr-full.webp",
-      "wm": false
+      "wm": true
      }
     },
     {
@@ -2079,9 +2663,9 @@
        1600
       ],
       "w": 2400,
-      "h": 1530,
+      "h": 1616,
       "full": "skica-koracica-kuca2-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label": "House 2",
      "plan_label_sr": "Kuća 2",
@@ -2092,9 +2676,9 @@
        1600
       ],
       "w": 2400,
-      "h": 1530,
+      "h": 1616,
       "full": "skica-koracica-kuca2-sr-full.webp",
-      "wm": false
+      "wm": true
      }
     },
     {
@@ -2192,7 +2776,7 @@
         "w": 2400,
         "h": 1280,
         "full": "skica-koracica-kuca1-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-koracica-kuca1-sr.webp",
@@ -2203,7 +2787,7 @@
         "w": 2400,
         "h": 1280,
         "full": "skica-koracica-kuca1-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -2216,9 +2800,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1530,
+        "h": 1616,
         "full": "skica-koracica-kuca2-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-koracica-kuca2-sr.webp",
@@ -2227,9 +2811,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1530,
+        "h": 1616,
         "full": "skica-koracica-kuca2-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -2531,7 +3115,7 @@
     "w": 1376,
     "h": 768,
     "full": "divcibare-02b-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "divcibare-02b-og.jpg",
     "sketch": "divcibare-02b-sketch.json"
    },
@@ -2545,7 +3129,7 @@
     "w": 1376,
     "h": 768,
     "full": "divcibare-02b-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "divcibare-02b-og.jpg",
     "sketch": "divcibare-02b-sketch.json"
    },
@@ -2559,7 +3143,7 @@
     "w": 1376,
     "h": 768,
     "full": "divcibare-02b-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "divcibare-02b-og.jpg",
     "sketch": "divcibare-02b-sketch.json"
    },
@@ -2575,7 +3159,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-01b-full.webp",
-     "wm": false,
+     "wm": true,
      "plan": {
       "file": "skica-div-p25.webp",
       "widths": [
@@ -2583,9 +3167,9 @@
        1600
       ],
       "w": 2400,
-      "h": 2927,
+      "h": 3013,
       "full": "skica-div-p25-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_sr": {
       "file": "skica-div-p25-sr.webp",
@@ -2594,9 +3178,9 @@
        1600
       ],
       "w": 2400,
-      "h": 2927,
+      "h": 3013,
       "full": "skica-div-p25-sr-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label": "Upper ground floor",
      "plan_label_sr": "Visoko prizemlje"
@@ -2611,7 +3195,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-02a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-02b.webp",
@@ -2623,7 +3207,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-02b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-03a.webp",
@@ -2635,7 +3219,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-03a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-03b.webp",
@@ -2647,7 +3231,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-03b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-04.webp",
@@ -2659,7 +3243,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-04-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-05a.webp",
@@ -2671,7 +3255,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-05a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-05b.webp",
@@ -2683,7 +3267,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-05b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-06.webp",
@@ -2695,7 +3279,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-06-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-07a.webp",
@@ -2707,7 +3291,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-07a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-07b.webp",
@@ -2719,7 +3303,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-07b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-08a.webp",
@@ -2731,7 +3315,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-08a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-08b.webp",
@@ -2743,7 +3327,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-08b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-09a.webp",
@@ -2755,7 +3339,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-09a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-09b.webp",
@@ -2767,7 +3351,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-09b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-10a.webp",
@@ -2779,7 +3363,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-10a-full.webp",
-     "wm": false,
+     "wm": true,
      "plan": {
       "file": "skica-div-g37.webp",
       "widths": [
@@ -2787,9 +3371,9 @@
        1600
       ],
       "w": 2400,
-      "h": 1526,
+      "h": 1612,
       "full": "skica-div-g37-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_sr": {
       "file": "skica-div-g37-sr.webp",
@@ -2798,9 +3382,9 @@
        1600
       ],
       "w": 2400,
-      "h": 1526,
+      "h": 1612,
       "full": "skica-div-g37-sr-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label": "Ground floor",
      "plan_label_sr": "Prizemlje"
@@ -2815,7 +3399,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-10b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-11a.webp",
@@ -2827,7 +3411,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-11a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-11b.webp",
@@ -2839,7 +3423,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-11b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-12a.webp",
@@ -2851,7 +3435,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-12a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-12b.webp",
@@ -2863,7 +3447,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-12b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-13a.webp",
@@ -2875,7 +3459,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-13a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-13b.webp",
@@ -2887,7 +3471,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-13b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-14a.webp",
@@ -2899,7 +3483,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-14a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-14b.webp",
@@ -2911,7 +3495,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-14b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-15a.webp",
@@ -2923,7 +3507,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-15a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-15b.webp",
@@ -2935,7 +3519,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-15b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-16a.webp",
@@ -2947,7 +3531,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-16a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-16b.webp",
@@ -2959,7 +3543,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-16b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-17a.webp",
@@ -2971,7 +3555,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-17a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-17b.webp",
@@ -2983,7 +3567,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-17b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-18.webp",
@@ -2995,7 +3579,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-18-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-19a.webp",
@@ -3007,7 +3591,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-19a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-19b.webp",
@@ -3019,7 +3603,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-19b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-20a.webp",
@@ -3031,7 +3615,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-20a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-20b.webp",
@@ -3043,7 +3627,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-20b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-21a.webp",
@@ -3055,7 +3639,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-21a-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-21b.webp",
@@ -3067,7 +3651,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-21b-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-detalj-1.webp",
@@ -3079,7 +3663,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-detalj-1-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-detalj-2.webp",
@@ -3091,7 +3675,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-detalj-2-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-detalj-3.webp",
@@ -3103,7 +3687,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-detalj-3-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-detalj-4.webp",
@@ -3115,7 +3699,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-detalj-4-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "divcibare-detalj-5.webp",
@@ -3127,7 +3711,7 @@
      "w": 1376,
      "h": 768,
      "full": "divcibare-detalj-5-full.webp",
-     "wm": false
+     "wm": true
     }
    ],
    "location": "Divčibare, Serbia",
@@ -3154,9 +3738,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2793,
+        "h": 2879,
         "full": "skica-div-p24-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-p24-sr.webp",
@@ -3165,9 +3749,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2793,
+        "h": 2879,
         "full": "skica-div-p24-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -3180,9 +3764,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2927,
+        "h": 3013,
         "full": "skica-div-p25-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-p25-sr.webp",
@@ -3191,9 +3775,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2927,
+        "h": 3013,
         "full": "skica-div-p25-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -3206,9 +3790,9 @@
          1600
         ],
         "w": 2400,
-        "h": 3197,
+        "h": 3283,
         "full": "skica-div-p26-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-p26-sr.webp",
@@ -3217,9 +3801,9 @@
          1600
         ],
         "w": 2400,
-        "h": 3197,
+        "h": 3283,
         "full": "skica-div-p26-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -3238,9 +3822,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1824,
+        "h": 1910,
         "full": "skica-div-s29-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-s29-sr.webp",
@@ -3249,9 +3833,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1824,
+        "h": 1910,
         "full": "skica-div-s29-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -3264,9 +3848,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2347,
+        "h": 2433,
         "full": "skica-div-s30-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-s30-sr.webp",
@@ -3275,9 +3859,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2347,
+        "h": 2433,
         "full": "skica-div-s30-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -3290,9 +3874,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2546,
+        "h": 2632,
         "full": "skica-div-s31-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-s31-sr.webp",
@@ -3301,9 +3885,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2546,
+        "h": 2632,
         "full": "skica-div-s31-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -3322,9 +3906,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1526,
+        "h": 1612,
         "full": "skica-div-g37-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-g37-sr.webp",
@@ -3333,9 +3917,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1526,
+        "h": 1612,
         "full": "skica-div-g37-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -3348,9 +3932,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1535,
+        "h": 1621,
         "full": "skica-div-g38-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-g38-sr.webp",
@@ -3359,9 +3943,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1535,
+        "h": 1621,
         "full": "skica-div-g38-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -3380,9 +3964,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2585,
+        "h": 2671,
         "full": "skica-div-s41a-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-s41a-sr.webp",
@@ -3391,9 +3975,9 @@
          1600
         ],
         "w": 2400,
-        "h": 2585,
+        "h": 2671,
         "full": "skica-div-s41a-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -3406,9 +3990,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1574,
+        "h": 1660,
         "full": "skica-div-s41b-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-div-s41b-sr.webp",
@@ -3417,9 +4001,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1574,
+        "h": 1660,
         "full": "skica-div-s41b-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -3723,7 +4307,7 @@
     "w": 1376,
     "h": 768,
     "full": "liman-01-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "liman-01-og.jpg",
     "sketch": "liman-01-sketch.json"
    },
@@ -3737,7 +4321,7 @@
     "w": 1376,
     "h": 768,
     "full": "liman-01-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "liman-01-og.jpg",
     "sketch": "liman-01-sketch.json"
    },
@@ -3751,7 +4335,7 @@
     "w": 1376,
     "h": 768,
     "full": "liman-01-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "liman-01-og.jpg",
     "sketch": "liman-01-sketch.json"
    },
@@ -3767,7 +4351,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-01-full.webp",
-     "wm": false,
+     "wm": true,
      "og": "liman-01-og.jpg",
      "sketch": "liman-01-sketch.json",
      "plan": {
@@ -3777,9 +4361,9 @@
        1600
       ],
       "w": 2400,
-      "h": 1443,
+      "h": 1529,
       "full": "skica-liman-o1-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_sr": {
       "file": "skica-liman-o1-sr.webp",
@@ -3788,9 +4372,9 @@
        1600
       ],
       "w": 2400,
-      "h": 1443,
+      "h": 1529,
       "full": "skica-liman-o1-sr-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label": "Long wing, typical floor",
      "plan_label_sr": "Dugo krilo, tipičan sprat"
@@ -3805,7 +4389,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-02-full.webp",
-     "wm": false,
+     "wm": true,
      "plan": {
       "file": "skica-liman-o2.webp",
       "widths": [
@@ -3813,9 +4397,9 @@
        1600
       ],
       "w": 2400,
-      "h": 2550,
+      "h": 2636,
       "full": "skica-liman-o2-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_sr": {
       "file": "skica-liman-o2-sr.webp",
@@ -3824,9 +4408,9 @@
        1600
       ],
       "w": 2400,
-      "h": 2550,
+      "h": 2636,
       "full": "skica-liman-o2-sr-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label": "Angled wing, typical floor",
      "plan_label_sr": "Krilo pod uglom, tipičan sprat"
@@ -3841,7 +4425,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-03-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-04.webp",
@@ -3853,7 +4437,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-04-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-05.webp",
@@ -3865,7 +4449,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-05-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-06.webp",
@@ -3877,7 +4461,7 @@
      "w": 1920,
      "h": 1080,
      "full": "liman-06-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-07.webp",
@@ -3889,7 +4473,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-07-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-08.webp",
@@ -3901,7 +4485,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-08-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-09.webp",
@@ -3913,7 +4497,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-09-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-10.webp",
@@ -3925,7 +4509,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-10-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-11.webp",
@@ -3937,7 +4521,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-11-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-12.webp",
@@ -3949,7 +4533,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-12-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-13.webp",
@@ -3961,7 +4545,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-13-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-14.webp",
@@ -3973,7 +4557,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-14-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-15.webp",
@@ -3985,7 +4569,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-15-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-16.webp",
@@ -3997,7 +4581,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-16-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "liman-17.webp",
@@ -4009,7 +4593,7 @@
      "w": 1376,
      "h": 768,
      "full": "liman-17-full.webp",
-     "wm": false
+     "wm": true
     }
    ],
    "location": "Ulcinj, Montenegro",
@@ -4038,7 +4622,7 @@
         "w": 2400,
         "h": 1395,
         "full": "liman-osnova-5-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4053,7 +4637,7 @@
         "w": 2400,
         "h": 1395,
         "full": "liman-osnova-6-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4068,7 +4652,7 @@
         "w": 2400,
         "h": 1395,
         "full": "liman-osnova-7-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4083,7 +4667,7 @@
         "w": 2400,
         "h": 1395,
         "full": "liman-osnova-9-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4098,7 +4682,7 @@
         "w": 2400,
         "h": 1395,
         "full": "liman-osnova-10-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4113,7 +4697,7 @@
         "w": 2400,
         "h": 1395,
         "full": "liman-osnova-11-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4128,7 +4712,7 @@
         "w": 2400,
         "h": 1395,
         "full": "liman-osnova-12-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4143,7 +4727,7 @@
         "w": 2400,
         "h": 1395,
         "full": "liman-osnova-13-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -4162,9 +4746,9 @@
          1600
         ],
         "w": 1945,
-        "h": 1032,
+        "h": 1102,
         "full": "liman-presek-1-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4177,9 +4761,9 @@
          1600
         ],
         "w": 1690,
-        "h": 1032,
+        "h": 1093,
         "full": "liman-presek-2-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4192,9 +4776,9 @@
          1600
         ],
         "w": 1741,
-        "h": 1051,
+        "h": 1114,
         "full": "liman-presek-3-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4207,9 +4791,9 @@
          1600
         ],
         "w": 1771,
-        "h": 1168,
+        "h": 1232,
         "full": "liman-presek-4-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -4351,7 +4935,7 @@
     "h": 1125,
     "og": "kafe-frankfurt-bar-front-og.jpg",
     "full": "kafe-frankfurt-bar-front-full.webp",
-    "wm": false,
+    "wm": true,
     "sketch": "kafe-frankfurt-bar-front-sketch.json"
    },
    "thumb": {
@@ -4365,7 +4949,7 @@
     "h": 1125,
     "og": "kafe-frankfurt-bar-front-og.jpg",
     "full": "kafe-frankfurt-bar-front-full.webp",
-    "wm": false,
+    "wm": true,
     "sketch": "kafe-frankfurt-bar-front-sketch.json"
    },
    "hero": {
@@ -4379,7 +4963,7 @@
     "h": 1125,
     "og": "kafe-frankfurt-bar-front-og.jpg",
     "full": "kafe-frankfurt-bar-front-full.webp",
-    "wm": false,
+    "wm": true,
     "sketch": "kafe-frankfurt-bar-front-sketch.json"
    },
    "gallery": [
@@ -4394,7 +4978,7 @@
      "h": 1125,
      "og": "kafe-frankfurt-bar-front-og.jpg",
      "full": "kafe-frankfurt-bar-front-full.webp",
-     "wm": false,
+     "wm": true,
      "sketch": "kafe-frankfurt-bar-front-sketch.json"
     },
     {
@@ -4408,7 +4992,7 @@
      "h": 1125,
      "og": "kafe-frankfurt-bar-long-og.jpg",
      "full": "kafe-frankfurt-bar-long-full.webp",
-     "wm": false,
+     "wm": true,
      "plan": {
       "file": "skica-kafe-osnova.webp",
       "widths": [
@@ -4416,9 +5000,9 @@
        1600
       ],
       "w": 2400,
-      "h": 912,
+      "h": 998,
       "full": "skica-kafe-osnova-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_sr": {
       "file": "skica-kafe-osnova-sr.webp",
@@ -4427,9 +5011,9 @@
        1600
       ],
       "w": 2400,
-      "h": 912,
+      "h": 998,
       "full": "skica-kafe-osnova-sr-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label": "Layout sketch",
      "plan_label_sr": "Skica rasporeda"
@@ -4445,7 +5029,7 @@
      "h": 1125,
      "og": "kafe-frankfurt-bar-glass-og.jpg",
      "full": "kafe-frankfurt-bar-glass-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "kafe-frankfurt-seating-row.webp",
@@ -4458,7 +5042,7 @@
      "h": 1125,
      "og": "kafe-frankfurt-seating-row-og.jpg",
      "full": "kafe-frankfurt-seating-row-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "kafe-frankfurt-corridor.webp",
@@ -4471,7 +5055,7 @@
      "h": 1125,
      "og": "kafe-frankfurt-corridor-og.jpg",
      "full": "kafe-frankfurt-corridor-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "kafe-frankfurt-curtain-niche.webp",
@@ -4484,7 +5068,7 @@
      "h": 2000,
      "og": "kafe-frankfurt-curtain-niche-og.jpg",
      "full": "kafe-frankfurt-curtain-niche-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "kafe-frankfurt-seating-portrait.webp",
@@ -4497,7 +5081,7 @@
      "h": 2000,
      "og": "kafe-frankfurt-seating-portrait-og.jpg",
      "full": "kafe-frankfurt-seating-portrait-full.webp",
-     "wm": false
+     "wm": true
     }
    ],
    "drawings": [
@@ -4515,9 +5099,9 @@
          1600
         ],
         "w": 2400,
-        "h": 912,
+        "h": 998,
         "full": "skica-kafe-osnova-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-kafe-osnova-sr.webp",
@@ -4526,9 +5110,9 @@
          1600
         ],
         "w": 2400,
-        "h": 912,
+        "h": 998,
         "full": "skica-kafe-osnova-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       },
       {
@@ -4543,7 +5127,7 @@
         "w": 2400,
         "h": 843,
         "full": "skica-kafe-beleske-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-kafe-beleske-sr.webp",
@@ -4554,7 +5138,7 @@
         "w": 2400,
         "h": 843,
         "full": "skica-kafe-beleske-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -4731,7 +5315,7 @@
     "h": 1392,
     "og": "koroba-aerial-hires-og.jpg",
     "full": "koroba-aerial-hires-full.webp",
-    "wm": false,
+    "wm": true,
     "sketch": "koroba-aerial-hires-sketch.json"
    },
    "thumb": {
@@ -4745,7 +5329,7 @@
     "h": 1392,
     "og": "koroba-aerial-hires-og.jpg",
     "full": "koroba-aerial-hires-full.webp",
-    "wm": false,
+    "wm": true,
     "sketch": "koroba-aerial-hires-sketch.json"
    },
    "hero": {
@@ -4759,7 +5343,7 @@
     "h": 1392,
     "og": "koroba-aerial-hires-og.jpg",
     "full": "koroba-aerial-hires-full.webp",
-    "wm": false,
+    "wm": true,
     "sketch": "koroba-aerial-hires-sketch.json"
    },
    "gallery": [
@@ -4774,7 +5358,7 @@
      "h": 1392,
      "og": "koroba-aerial-hires-og.jpg",
      "full": "koroba-aerial-hires-full.webp",
-     "wm": false,
+     "wm": true,
      "sketch": "koroba-aerial-hires-sketch.json"
     },
     {
@@ -4786,10 +5370,10 @@
       1600
      ],
      "w": 2380,
-     "h": 1660,
+     "h": 1746,
      "og": "koroba-masterplan-og.jpg",
      "full": "koroba-masterplan-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-legend.webp",
@@ -4799,10 +5383,10 @@
       1080
      ],
      "w": 1132,
-     "h": 792,
+     "h": 833,
      "og": "koroba-legend-og.jpg",
      "full": "koroba-legend-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-boundary.webp",
@@ -4812,10 +5396,10 @@
       1080
      ],
      "w": 1132,
-     "h": 792,
+     "h": 833,
      "og": "koroba-boundary-og.jpg",
      "full": "koroba-boundary-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-zoning.webp",
@@ -4826,10 +5410,10 @@
       1600
      ],
      "w": 2380,
-     "h": 1660,
+     "h": 1746,
      "og": "koroba-zoning-og.jpg",
      "full": "koroba-zoning-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-parcels.webp",
@@ -4842,7 +5426,7 @@
      "h": 1660,
      "og": "koroba-parcels-og.jpg",
      "full": "koroba-parcels-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-hospital-plan.webp",
@@ -4855,7 +5439,7 @@
      "h": 952,
      "og": "koroba-hospital-plan-og.jpg",
      "full": "koroba-hospital-plan-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-hospital-render.webp",
@@ -4866,7 +5450,7 @@
      "h": 619,
      "og": "koroba-hospital-render-og.jpg",
      "full": "koroba-hospital-render-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-admin-plan.webp",
@@ -4877,10 +5461,10 @@
       1600
      ],
      "w": 2380,
-     "h": 1660,
+     "h": 1746,
      "og": "koroba-admin-plan-og.jpg",
      "full": "koroba-admin-plan-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-sports-plan.webp",
@@ -4892,7 +5476,7 @@
      "h": 958,
      "og": "koroba-sports-plan-og.jpg",
      "full": "koroba-sports-plan-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-sports-aerial.webp",
@@ -4905,7 +5489,7 @@
      "h": 956,
      "og": "koroba-sports-aerial-og.jpg",
      "full": "koroba-sports-aerial-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-school-plan.webp",
@@ -4918,7 +5502,7 @@
      "h": 1613,
      "og": "koroba-school-plan-og.jpg",
      "full": "koroba-school-plan-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-school-render.webp",
@@ -4931,7 +5515,7 @@
      "h": 966,
      "og": "koroba-school-render-og.jpg",
      "full": "koroba-school-render-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-college-plan.webp",
@@ -4944,7 +5528,7 @@
      "h": 1204,
      "og": "koroba-college-plan-og.jpg",
      "full": "koroba-college-plan-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "koroba-market.webp",
@@ -4955,7 +5539,7 @@
      "h": 720,
      "og": "koroba-market-og.jpg",
      "full": "koroba-market-full.webp",
-     "wm": false
+     "wm": true
     }
    ],
    "drawings": [
@@ -4973,9 +5557,9 @@
          1600
         ],
         "w": 2400,
-        "h": 1920,
+        "h": 2006,
         "full": "skica-koroba-zone-full.webp",
-        "wm": false
+        "wm": true
        },
        "image_sr": {
         "file": "skica-koroba-zone-sr.webp",
@@ -4986,7 +5570,7 @@
         "w": 2400,
         "h": 1920,
         "full": "skica-koroba-zone-sr-full.webp",
-        "wm": false
+        "wm": true
        }
       }
      ]
@@ -5071,7 +5655,7 @@
     "w": 1200,
     "h": 896,
     "full": "bc3721-cover-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "bc3721-cover-og.jpg",
     "sketch": "bc3721-cover-sketch.json"
    },
@@ -5085,7 +5669,7 @@
     "w": 1200,
     "h": 896,
     "full": "bc3721-cover-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "bc3721-cover-og.jpg",
     "sketch": "bc3721-cover-sketch.json"
    },
@@ -5099,7 +5683,7 @@
     "w": 1200,
     "h": 896,
     "full": "bc3721-cover-full.webp",
-    "wm": false,
+    "wm": true,
     "og": "bc3721-cover-og.jpg",
     "sketch": "bc3721-cover-sketch.json"
    },
@@ -5115,7 +5699,7 @@
      "w": 1376,
      "h": 768,
      "full": "bc3721-01-full.webp",
-     "wm": false,
+     "wm": true,
      "plan": {
       "file": "skica-bc3721-osnova.webp",
       "widths": [
@@ -5125,7 +5709,7 @@
       "w": 2400,
       "h": 2903,
       "full": "skica-bc3721-osnova-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label": "Ground floor",
      "plan_sr": {
@@ -5137,7 +5721,7 @@
       "w": 2400,
       "h": 2903,
       "full": "skica-bc3721-osnova-sr-full.webp",
-      "wm": false
+      "wm": true
      },
      "plan_label_sr": "Prizemlje"
     },
@@ -5151,7 +5735,7 @@
      "w": 1376,
      "h": 768,
      "full": "bc3721-02-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "bc3721-03.webp",
@@ -5163,7 +5747,7 @@
      "w": 1376,
      "h": 768,
      "full": "bc3721-03-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "bc3721-04.webp",
@@ -5175,7 +5759,7 @@
      "w": 1376,
      "h": 768,
      "full": "bc3721-04-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "bc3721-05.webp",
@@ -5187,7 +5771,7 @@
      "w": 1376,
      "h": 768,
      "full": "bc3721-05-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "bc3721-06.webp",
@@ -5199,7 +5783,7 @@
      "w": 1376,
      "h": 768,
      "full": "bc3721-06-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "bc3721-07.webp",
@@ -5211,7 +5795,7 @@
      "w": 1376,
      "h": 768,
      "full": "bc3721-07-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "bc3721-08.webp",
@@ -5223,7 +5807,7 @@
      "w": 1376,
      "h": 768,
      "full": "bc3721-08-full.webp",
-     "wm": false
+     "wm": true
     },
     {
      "file": "bc3721-09.webp",
@@ -5235,7 +5819,7 @@
      "w": 1376,
      "h": 768,
      "full": "bc3721-09-full.webp",
-     "wm": false
+     "wm": true
     }
    ],
    "type": "Residential, house",
@@ -5826,383 +6410,763 @@
    ],
    "year": "2024",
    "cover": {
-    "file": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced.webp",
+    "file": "1a22dec315a585380_clinic-ztb-000.webp",
     "widths": [
      500,
      800,
      1080,
-     1600
+     1600,
+     2000,
+     2600,
+     3200
     ],
-    "w": 1920,
-    "h": 1080,
-    "og": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-og.jpg",
-    "full": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-full.webp",
+    "w": 3840,
+    "h": 2160,
+    "og": "1a22dec315a585380_clinic-ztb-000-og.jpg",
+    "full": "1a22dec315a585380_clinic-ztb-000-full.webp",
     "wm": true,
-    "sketch": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-sketch.json"
+    "sketch": "1a22dec315a585380_clinic-ztb-000-sketch.json"
    },
    "thumb": {
-    "file": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced.webp",
+    "file": "1a22dec315a585380_clinic-ztb-000.webp",
     "widths": [
      500,
      800,
      1080,
-     1600
+     1600,
+     2000,
+     2600,
+     3200
     ],
-    "w": 1920,
-    "h": 1080,
-    "og": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-og.jpg",
-    "full": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-full.webp",
+    "w": 3840,
+    "h": 2160,
+    "og": "1a22dec315a585380_clinic-ztb-000-og.jpg",
+    "full": "1a22dec315a585380_clinic-ztb-000-full.webp",
     "wm": true,
-    "sketch": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-sketch.json"
+    "sketch": "1a22dec315a585380_clinic-ztb-000-sketch.json"
    },
    "hero": {
-    "file": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced.webp",
+    "file": "1a22dec315a585380_clinic-ztb-000.webp",
     "widths": [
      500,
      800,
      1080,
-     1600
+     1600,
+     2000,
+     2600,
+     3200
     ],
-    "w": 1920,
-    "h": 1080,
-    "og": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-og.jpg",
-    "full": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-full.webp",
+    "w": 3840,
+    "h": 2160,
+    "og": "1a22dec315a585380_clinic-ztb-000-og.jpg",
+    "full": "1a22dec315a585380_clinic-ztb-000-full.webp",
     "wm": true,
-    "sketch": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-sketch.json"
+    "sketch": "1a22dec315a585380_clinic-ztb-000-sketch.json"
    },
    "description": "<p>An interior for a private clinic on Zlatibor, designed as a calm, hotel-like space rather than a clinical one. The reception and waiting lounge combine soft upholstered seating, walnut tables and plants with a large botanical wall finish behind glass, so the first impression is warmth instead of corridors and white tiles.</p><p>The treatment rooms continue the same palette of warm stone-coloured surfaces, timber and brass. Built-in counters with brass basins, concealed storage and soft pendant lighting keep the rooms practical for daily work, while the washrooms get a stronger character with dark marble and patterned wallpaper.</p>",
    "gallery": [
     {
-     "file": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced.webp",
+     "file": "1a22dec315a585380_clinic-ztb-000.webp",
      "widths": [
       500,
       800,
       1080,
-      1600
+      1600,
+      2000,
+      2600,
+      3200
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-og.jpg",
-     "full": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-full.webp",
+     "w": 3840,
+     "h": 2160,
+     "og": "1a22dec315a585380_clinic-ztb-000-og.jpg",
+     "full": "1a22dec315a585380_clinic-ztb-000-full.webp",
      "wm": true,
-     "sketch": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-sketch.json"
+     "sketch": "1a22dec315a585380_clinic-ztb-000-sketch.json",
+     "room": "Reception",
+     "room_sr": "Recepcija"
     },
     {
-     "file": "672a2aadc30557cce8af0372_Image1_010-enhanced.webp",
+     "file": "1a22dec3690ff16aa_clinic-ztb-001.webp",
      "widths": [
       500,
       800,
-      1080,
-      1600
+      1080
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aadc30557cce8af0372_Image1_010-enhanced-og.jpg",
-     "full": "672a2aadc30557cce8af0372_Image1_010-enhanced-full.webp",
-     "wm": true
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec3690ff16aa_clinic-ztb-001-og.jpg",
+     "full": "1a22dec3690ff16aa_clinic-ztb-001-full.webp",
+     "wm": true,
+     "sketch": "1a22dec3690ff16aa_clinic-ztb-001-sketch.json"
     },
     {
-     "file": "672a2aae14c5b939c3fea0e7_Image1_011-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aae14c5b939c3fea0e7_Image1_011-enhanced-og.jpg",
-     "full": "672a2aae14c5b939c3fea0e7_Image1_011-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2ab28cae43227dd31df7_Image1_012-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab28cae43227dd31df7_Image1_012-enhanced-og.jpg",
-     "full": "672a2ab28cae43227dd31df7_Image1_012-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2ab1b2eeeaa52ca98aa9_Image1_013-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab1b2eeeaa52ca98aa9_Image1_013-enhanced-og.jpg",
-     "full": "672a2ab1b2eeeaa52ca98aa9_Image1_013-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aa6d622e1402e61d574_Image1_018-enhanced.webp",
+     "file": "1a22dec381a8b7538_clinic-ztb-006.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa6d622e1402e61d574_Image1_018-enhanced-og.jpg",
-     "full": "672a2aa6d622e1402e61d574_Image1_018-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec381a8b7538_clinic-ztb-006-og.jpg",
+     "full": "1a22dec381a8b7538_clinic-ztb-006-full.webp",
      "wm": true
     },
     {
-     "file": "672a2ab1bb9a1e7d0b4afae5_Image1_019-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab1bb9a1e7d0b4afae5_Image1_019-enhanced-og.jpg",
-     "full": "672a2ab1bb9a1e7d0b4afae5_Image1_019-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aa4ec2eaccd6c381a1c_Image1_020-enhanced.webp",
+     "file": "1a22dec38e920d9ed_clinic-ztb-007.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa4ec2eaccd6c381a1c_Image1_020-enhanced-og.jpg",
-     "full": "672a2aa4ec2eaccd6c381a1c_Image1_020-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec38e920d9ed_clinic-ztb-007-og.jpg",
+     "full": "1a22dec38e920d9ed_clinic-ztb-007-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aac54dc53a27425be32_Image1_021-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aac54dc53a27425be32_Image1_021-enhanced-og.jpg",
-     "full": "672a2aac54dc53a27425be32_Image1_021-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aabc29d775ce6bbc206_Image1_023-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aabc29d775ce6bbc206_Image1_023-enhanced-og.jpg",
-     "full": "672a2aabc29d775ce6bbc206_Image1_023-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aa31ae37cfc3662fbc9_Image1_024-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aa31ae37cfc3662fbc9_Image1_024-enhanced-og.jpg",
-     "full": "672a2aa31ae37cfc3662fbc9_Image1_024-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aa58961df28a32303e6_Image1_030-enhanced.webp",
+     "file": "1a22dec39bd5decef_clinic-ztb-002.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa58961df28a32303e6_Image1_030-enhanced-og.jpg",
-     "full": "672a2aa58961df28a32303e6_Image1_030-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec39bd5decef_clinic-ztb-002-og.jpg",
+     "full": "1a22dec39bd5decef_clinic-ztb-002-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aadbb6094c177ee07f7_Image1_032-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aadbb6094c177ee07f7_Image1_032-enhanced-og.jpg",
-     "full": "672a2aadbb6094c177ee07f7_Image1_032-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aad4eedee8e7d375681_Image1_050-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aad4eedee8e7d375681_Image1_050-enhanced-og.jpg",
-     "full": "672a2aad4eedee8e7d375681_Image1_050-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aaa740563b5bec77923_Image1_055-enhanced.webp",
+     "file": "1a22dec3a7adc9c58_clinic-ztb-003.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aaa740563b5bec77923_Image1_055-enhanced-og.jpg",
-     "full": "672a2aaa740563b5bec77923_Image1_055-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec3a7adc9c58_clinic-ztb-003-og.jpg",
+     "full": "1a22dec3a7adc9c58_clinic-ztb-003-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa988c83c21cb1cb036_Image1_058-enhanced.webp",
+     "file": "1a22dec3b4284e6d8_clinic-ztb-008.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec3b4284e6d8_clinic-ztb-008-og.jpg",
+     "full": "1a22dec3b4284e6d8_clinic-ztb-008-full.webp",
+     "wm": true,
+     "sketch": "1a22dec3b4284e6d8_clinic-ztb-008-sketch.json",
+     "room": "Waiting lounge",
+     "room_sr": "Čekaonica"
+    },
+    {
+     "file": "1a22dec3ceb5c091d_clinic-ztb-012.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec3ceb5c091d_clinic-ztb-012-og.jpg",
+     "full": "1a22dec3ceb5c091d_clinic-ztb-012-full.webp",
+     "wm": true,
+     "sketch": "1a22dec3ceb5c091d_clinic-ztb-012-sketch.json"
+    },
+    {
+     "file": "1a22dec3e8a928858_clinic-ztb-010.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec3e8a928858_clinic-ztb-010-og.jpg",
+     "full": "1a22dec3e8a928858_clinic-ztb-010-full.webp",
+     "wm": true,
+     "sketch": "1a22dec3e8a928858_clinic-ztb-010-sketch.json"
+    },
+    {
+     "file": "1a22dec40112aa4cf_clinic-ztb-011.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec40112aa4cf_clinic-ztb-011-og.jpg",
+     "full": "1a22dec40112aa4cf_clinic-ztb-011-full.webp",
+     "wm": true,
+     "sketch": "1a22dec40112aa4cf_clinic-ztb-011-sketch.json"
+    },
+    {
+     "file": "1a22dec419fa57def_clinic-ztb-015.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec419fa57def_clinic-ztb-015-og.jpg",
+     "full": "1a22dec419fa57def_clinic-ztb-015-full.webp",
+     "wm": true,
+     "sketch": "1a22dec419fa57def_clinic-ztb-015-sketch.json"
+    },
+    {
+     "file": "1a22dec433e46f652_clinic-ztb-018.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa988c83c21cb1cb036_Image1_058-enhanced-og.jpg",
-     "full": "672a2aa988c83c21cb1cb036_Image1_058-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec433e46f652_clinic-ztb-018-og.jpg",
+     "full": "1a22dec433e46f652_clinic-ztb-018-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa7b26999ac92d92c6f_Image1_064-enhanced.webp",
+     "file": "1a22dec43fc255126_clinic-ztb-017.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa7b26999ac92d92c6f_Image1_064-enhanced-og.jpg",
-     "full": "672a2aa7b26999ac92d92c6f_Image1_064-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec43fc255126_clinic-ztb-017-og.jpg",
+     "full": "1a22dec43fc255126_clinic-ztb-017-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa3f02c076b063ce677_Image1_067-enhanced.webp",
+     "file": "1a22dec44c17ef1a5_clinic-ztb-009.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa3f02c076b063ce677_Image1_067-enhanced-og.jpg",
-     "full": "672a2aa3f02c076b063ce677_Image1_067-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec44c17ef1a5_clinic-ztb-009-og.jpg",
+     "full": "1a22dec44c17ef1a5_clinic-ztb-009-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa75bfa27b804689e8f_Image1_075-enhanced.webp",
+     "file": "1a22dec459413f22f_clinic-ztb-056.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa75bfa27b804689e8f_Image1_075-enhanced-og.jpg",
-     "full": "672a2aa75bfa27b804689e8f_Image1_075-enhanced-full.webp",
-     "wm": true
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec459413f22f_clinic-ztb-056-og.jpg",
+     "full": "1a22dec459413f22f_clinic-ztb-056-full.webp",
+     "wm": true,
+     "room": "Corridors",
+     "room_sr": "Hodnici"
     },
     {
-     "file": "672a2aa5b26999ac92d9281a_r12_20(1)-enhanced.webp",
+     "file": "1a22dec4663b12af5_clinic-ztb-020.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa5b26999ac92d9281a_r12_20(1)-enhanced-og.jpg",
-     "full": "672a2aa5b26999ac92d9281a_r12_20(1)-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec4663b12af5_clinic-ztb-020-og.jpg",
+     "full": "1a22dec4663b12af5_clinic-ztb-020-full.webp",
      "wm": true
     },
     {
-     "file": "672a2ab1fd23da6cc6f19f04_r12_20(2)-enhanced.webp",
+     "file": "1a22dec472c7370c6_clinic-ztb-031.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec472c7370c6_clinic-ztb-031-og.jpg",
+     "full": "1a22dec472c7370c6_clinic-ztb-031-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec47f21f3b82_clinic-ztb-033.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec47f21f3b82_clinic-ztb-033-og.jpg",
+     "full": "1a22dec47f21f3b82_clinic-ztb-033-full.webp",
+     "wm": true,
+     "sketch": "1a22dec47f21f3b82_clinic-ztb-033-sketch.json",
+     "room": "Treatment rooms",
+     "room_sr": "Sobe za tretmane"
+    },
+    {
+     "file": "1a22dec4985cd8bec_clinic-ztb-032.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600,
+      3200
+     ],
+     "w": 3840,
+     "h": 2160,
+     "og": "1a22dec4985cd8bec_clinic-ztb-032-og.jpg",
+     "full": "1a22dec4985cd8bec_clinic-ztb-032-full.webp",
+     "wm": true,
+     "sketch": "1a22dec4985cd8bec_clinic-ztb-032-sketch.json"
+    },
+    {
+     "file": "1a22dec4e471ce1a5_clinic-ztb-021.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec4e471ce1a5_clinic-ztb-021-og.jpg",
+     "full": "1a22dec4e471ce1a5_clinic-ztb-021-full.webp",
+     "wm": true,
+     "sketch": "1a22dec4e471ce1a5_clinic-ztb-021-sketch.json"
+    },
+    {
+     "file": "1a22dec4fc1c47934_clinic-ztb-022.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec4fc1c47934_clinic-ztb-022-og.jpg",
+     "full": "1a22dec4fc1c47934_clinic-ztb-022-full.webp",
+     "wm": true,
+     "sketch": "1a22dec4fc1c47934_clinic-ztb-022-sketch.json"
+    },
+    {
+     "file": "1a22dec5131cebcfa_clinic-ztb-034.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec5131cebcfa_clinic-ztb-034-og.jpg",
+     "full": "1a22dec5131cebcfa_clinic-ztb-034-full.webp",
+     "wm": true,
+     "sketch": "1a22dec5131cebcfa_clinic-ztb-034-sketch.json"
+    },
+    {
+     "file": "1a22dec52ccb2a419_clinic-ztb-035.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec52ccb2a419_clinic-ztb-035-og.jpg",
+     "full": "1a22dec52ccb2a419_clinic-ztb-035-full.webp",
+     "wm": true,
+     "sketch": "1a22dec52ccb2a419_clinic-ztb-035-sketch.json"
+    },
+    {
+     "file": "1a22dec545dbbd453_clinic-ztb-024.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec545dbbd453_clinic-ztb-024-og.jpg",
+     "full": "1a22dec545dbbd453_clinic-ztb-024-full.webp",
+     "wm": true,
+     "sketch": "1a22dec545dbbd453_clinic-ztb-024-sketch.json"
+    },
+    {
+     "file": "1a22dec56019e49ad_clinic-ztb-029.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec56019e49ad_clinic-ztb-029-og.jpg",
+     "full": "1a22dec56019e49ad_clinic-ztb-029-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec56c33bbbf8_clinic-ztb-026.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec56c33bbbf8_clinic-ztb-026-og.jpg",
+     "full": "1a22dec56c33bbbf8_clinic-ztb-026-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec57845866cc_clinic-ztb-037.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec57845866cc_clinic-ztb-037-og.jpg",
+     "full": "1a22dec57845866cc_clinic-ztb-037-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec585a0a9467_clinic-ztb-039.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec585a0a9467_clinic-ztb-039-og.jpg",
+     "full": "1a22dec585a0a9467_clinic-ztb-039-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec591da76f4d_clinic-ztb-030.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec591da76f4d_clinic-ztb-030-og.jpg",
+     "full": "1a22dec591da76f4d_clinic-ztb-030-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec59e565188d_clinic-ztb-051.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec59e565188d_clinic-ztb-051-og.jpg",
+     "full": "1a22dec59e565188d_clinic-ztb-051-full.webp",
+     "wm": true,
+     "sketch": "1a22dec59e565188d_clinic-ztb-051-sketch.json",
+     "room": "Therapy room",
+     "room_sr": "Soba za terapije"
+    },
+    {
+     "file": "1a22dec5b68ee18b1_clinic-ztb-052.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec5b68ee18b1_clinic-ztb-052-og.jpg",
+     "full": "1a22dec5b68ee18b1_clinic-ztb-052-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec5c4ca8a893_clinic-ztb-r12-4.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec5c4ca8a893_clinic-ztb-r12-4-og.jpg",
+     "full": "1a22dec5c4ca8a893_clinic-ztb-r12-4-full.webp",
+     "wm": true,
+     "sketch": "1a22dec5c4ca8a893_clinic-ztb-r12-4-sketch.json",
+     "room": "Consultation room",
+     "room_sr": "Kabinet za konsultacije"
+    },
+    {
+     "file": "1a22dec5dd7398651_clinic-ztb-r12-5.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec5dd7398651_clinic-ztb-r12-5-og.jpg",
+     "full": "1a22dec5dd7398651_clinic-ztb-r12-5-full.webp",
+     "wm": true,
+     "sketch": "1a22dec5dd7398651_clinic-ztb-r12-5-sketch.json"
+    },
+    {
+     "file": "1a22dec5f8633b061_clinic-ztb-r12-6.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec5f8633b061_clinic-ztb-r12-6-og.jpg",
+     "full": "1a22dec5f8633b061_clinic-ztb-r12-6-full.webp",
+     "wm": true,
+     "sketch": "1a22dec5f8633b061_clinic-ztb-r12-6-sketch.json"
+    },
+    {
+     "file": "1a22dec6115608178_clinic-ztb-r12-3.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec6115608178_clinic-ztb-r12-3-og.jpg",
+     "full": "1a22dec6115608178_clinic-ztb-r12-3-full.webp",
+     "wm": true,
+     "sketch": "1a22dec6115608178_clinic-ztb-r12-3-sketch.json"
+    },
+    {
+     "file": "1a22dec629a6d3e1b_clinic-ztb-r12-1.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab1fd23da6cc6f19f04_r12_20(2)-enhanced-og.jpg",
-     "full": "672a2ab1fd23da6cc6f19f04_r12_20(2)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec629a6d3e1b_clinic-ztb-r12-1-og.jpg",
+     "full": "1a22dec629a6d3e1b_clinic-ztb-r12-1-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aae7296ccb6990dc2b0_r12_20(3)-enhanced.webp",
+     "file": "1a22dec65105ea4a4_clinic-ztb-r12-7.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aae7296ccb6990dc2b0_r12_20(3)-enhanced-og.jpg",
-     "full": "672a2aae7296ccb6990dc2b0_r12_20(3)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec65105ea4a4_clinic-ztb-r12-7-og.jpg",
+     "full": "1a22dec65105ea4a4_clinic-ztb-r12-7-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa45bfa27b804689c64_r12_20(4)-enhanced.webp",
+     "file": "1a22dec6787e40552_clinic-ztb-042.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec6787e40552_clinic-ztb-042-og.jpg",
+     "full": "1a22dec6787e40552_clinic-ztb-042-full.webp",
+     "wm": true,
+     "sketch": "1a22dec6787e40552_clinic-ztb-042-sketch.json",
+     "room": "Staff area and kitchenette",
+     "room_sr": "Garderoba i čajna kuhinja"
+    },
+    {
+     "file": "1a22dec692d8ae48b_clinic-ztb-043.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec692d8ae48b_clinic-ztb-043-og.jpg",
+     "full": "1a22dec692d8ae48b_clinic-ztb-043-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec69f08ade63_clinic-ztb-044.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec69f08ade63_clinic-ztb-044-og.jpg",
+     "full": "1a22dec69f08ade63_clinic-ztb-044-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec6ab7873535_clinic-ztb-065.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec6ab7873535_clinic-ztb-065-og.jpg",
+     "full": "1a22dec6ab7873535_clinic-ztb-065-full.webp",
+     "wm": true,
+     "sketch": "1a22dec6ab7873535_clinic-ztb-065-sketch.json",
+     "room": "Washrooms and bathrooms",
+     "room_sr": "Toaleti i kupatila"
+    },
+    {
+     "file": "1a22dec6c6390ae3f_clinic-ztb-069.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec6c6390ae3f_clinic-ztb-069-og.jpg",
+     "full": "1a22dec6c6390ae3f_clinic-ztb-069-full.webp",
+     "wm": true,
+     "sketch": "1a22dec6c6390ae3f_clinic-ztb-069-sketch.json"
+    },
+    {
+     "file": "1a22dec6e0242b84a_clinic-ztb-055.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aa45bfa27b804689c64_r12_20(4)-enhanced-og.jpg",
-     "full": "672a2aa45bfa27b804689c64_r12_20(4)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec6e0242b84a_clinic-ztb-055-og.jpg",
+     "full": "1a22dec6e0242b84a_clinic-ztb-055-full.webp",
      "wm": true
     },
     {
-     "file": "672a2ab314c5b939c3fea775_r12_20(5)-enhanced.webp",
+     "file": "1a22dec70c9c3b370_clinic-ztb-061.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec70c9c3b370_clinic-ztb-061-og.jpg",
+     "full": "1a22dec70c9c3b370_clinic-ztb-061-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec71b81512bb_clinic-ztb-057.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec71b81512bb_clinic-ztb-057-og.jpg",
+     "full": "1a22dec71b81512bb_clinic-ztb-057-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec72ae103064_clinic-ztb-058.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab314c5b939c3fea775_r12_20(5)-enhanced-og.jpg",
-     "full": "672a2ab314c5b939c3fea775_r12_20(5)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec72ae103064_clinic-ztb-058-og.jpg",
+     "full": "1a22dec72ae103064_clinic-ztb-058-full.webp",
      "wm": true
     },
     {
-     "file": "672a2ab176f5562ed0c62668_r12_20(6)-enhanced.webp",
+     "file": "1a22dec758f90021d_clinic-ztb-059.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec758f90021d_clinic-ztb-059-og.jpg",
+     "full": "1a22dec758f90021d_clinic-ztb-059-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec766f888a53_clinic-ztb-064.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab176f5562ed0c62668_r12_20(6)-enhanced-og.jpg",
-     "full": "672a2ab176f5562ed0c62668_r12_20(6)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec766f888a53_clinic-ztb-064-og.jpg",
+     "full": "1a22dec766f888a53_clinic-ztb-064-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec791e3e6b4b_clinic-ztb-067.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec791e3e6b4b_clinic-ztb-067-og.jpg",
+     "full": "1a22dec791e3e6b4b_clinic-ztb-067-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec79fe31aa0a_clinic-ztb-070.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec79fe31aa0a_clinic-ztb-070-og.jpg",
+     "full": "1a22dec79fe31aa0a_clinic-ztb-070-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec7abb9022e3_clinic-ztb-082.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600
+     ],
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec7abb9022e3_clinic-ztb-082-og.jpg",
+     "full": "1a22dec7abb9022e3_clinic-ztb-082-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec7d50d56bd3_clinic-ztb-083.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec7d50d56bd3_clinic-ztb-083-og.jpg",
+     "full": "1a22dec7d50d56bd3_clinic-ztb-083-full.webp",
      "wm": true
     }
    ],
@@ -6214,46 +7178,7 @@
     "location": "Zlatibor, Srbija",
     "status": "Izvedeno"
    },
-   "status": "Completed",
-   "annot": [
-    [
-     "note",
-     241.9,
-     412.6,
-     583.4,
-     [
-      "мермер, зид"
-     ],
-     "ink",
-     "r"
-    ],
-    [
-     "note",
-     379.9,
-     234.8,
-     113.8,
-     [
-      "бакарни оквир"
-     ],
-     "ink",
-     "r"
-    ],
-    [
-     "dimv",
-     1109.9,
-     113.8,
-     640.3,
-     "~ 3,2",
-     "ink"
-    ],
-    [
-     "level",
-     853.8,
-     594.1,
-     "± 0,00",
-     "ink"
-    ]
-   ]
+   "status": "Completed"
   },
   {
    "slug": "caffe-spass-belgrade",

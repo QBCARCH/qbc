@@ -132,8 +132,9 @@ async function canWebp() {
 }
 
 // ---------------------------------------------------------------- znak (vodeni zig)
-// Na velikim verzijama slika (od MARK_FROM px, i na kopiji za pregled preko celog ekrana) u donjem desnom uglu
-// stoji znak kao u zaglavlju sajta: logo i QBCARCHITECTS, belo, blago providno. Manje verzije ostaju ciste.
+// Svaka slika, u svim velicinama, nosi u donjem desnom uglu znak kao u zaglavlju sajta: logo i QBCARCHITECTS.
+// Na tamnoj podlozi beo, na svetloj tamnosiv. Crtez koji u tom uglu ima sadrzaj dobija usku belu traku ispod.
+// MARK_FROM koriste samo stari alati u tools/ za slike objavljene pre ovoga.
 export const MARK_FROM = 2000;
 export const FULL_W = 2400;
 let markAssets = null;
@@ -149,26 +150,51 @@ async function loadMark() {
   })();
   return markAssets;
 }
-export async function drawMark(canvas) {
+const markSize = (w) => Math.max(18, Math.round(w * 0.014));
+const bandHeight = (w) => Math.max(Math.round(w * 0.036), 24);
+// da li u donjem desnom uglu crteza ima necega preko cega bi znak pao
+function cornerBusy(canvas) {
+  const w = canvas.width, h = canvas.height, s = markSize(w), m = Math.round(w * 0.022);
+  const bw = Math.min(w - m, s * 9), bh = Math.round(s * 2);
+  const px = canvas.getContext('2d').getImageData(w - m - bw, Math.max(0, h - m - Math.round(s * 1.5)), bw, bh).data;
+  let n = 0, sum = 0, sq = 0;
+  for (let i = 0; i < px.length; i += 4) { const l = 0.3 * px[i] + 0.59 * px[i + 1] + 0.11 * px[i + 2]; n++; sum += l; sq += l * l; }
+  return Math.sqrt(Math.max(0, sq / n - (sum / n) ** 2)) > 4;
+}
+function addBand(canvas) {
+  const c = document.createElement('canvas'); c.width = canvas.width; c.height = canvas.height + bandHeight(canvas.width);
+  const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height); ctx.drawImage(canvas, 0, 0);
+  return c;
+}
+export async function drawMark(canvas, { band = false } = {}) {
   const { logo } = await loadMark();
   const ctx = canvas.getContext('2d'), w = canvas.width, h = canvas.height;
   // srazmere kao u zaglavlju: logo 26 px, tekst .72rem (11.5 px), razmak slova .3em, razmak 12 px
-  const s = Math.max(18, Math.round(w * 0.014)), fs = s * 0.44, gap = s * 0.46, m = Math.round(w * 0.022);
+  const s = markSize(w), fs = s * 0.44, gap = s * 0.46, m = Math.round(w * 0.022);
   ctx.save();
   ctx.font = `400 ${fs}px "QBC Mark"`;
   ctx.letterSpacing = `${fs * 0.3}px`;
   const text = 'QBCARCHITECTS', tw = ctx.measureText(text).width;
-  const x0 = w - m - tw - gap - s, y0 = h - m - s;
-  ctx.globalAlpha = 0.82;
-  ctx.shadowColor = 'rgba(0, 0, 0, .35)'; ctx.shadowBlur = s * 0.5;
-  ctx.drawImage(logo, x0, y0, s, s);
-  ctx.fillStyle = '#fff'; ctx.textBaseline = 'middle';
+  const x0 = w - m - tw - gap - s, y0 = band ? h - Math.round((bandHeight(w) + s) / 2) : h - m - s;
+  const px = ctx.getImageData(Math.max(0, Math.round(x0)), Math.max(0, y0), Math.min(w, Math.round(tw + gap + s)), s).data;
+  let sum = 0;
+  for (let i = 0; i < px.length; i += 4) sum += px[i + 3] < 128 ? 255 : 0.3 * px[i] + 0.59 * px[i + 1] + 0.11 * px[i + 2];
+  const light = sum / (px.length / 4) > 168;
+  let icon = logo;
+  if (light) {
+    icon = document.createElement('canvas'); icon.width = logo.width; icon.height = logo.height;
+    const ix = icon.getContext('2d'); ix.drawImage(logo, 0, 0); ix.globalCompositeOperation = 'source-in'; ix.fillStyle = '#3a3a38'; ix.fillRect(0, 0, icon.width, icon.height);
+  }
+  ctx.globalAlpha = 0.85;
+  if (!light) { ctx.shadowColor = 'rgba(0, 0, 0, .45)'; ctx.shadowBlur = s * 0.5; }
+  ctx.drawImage(icon, x0, y0, s, s);
+  ctx.fillStyle = light ? '#3a3a38' : '#fff'; ctx.textBaseline = 'middle';
   ctx.fillText(text, x0 + s + gap, y0 + s / 2);
   ctx.restore();
   return canvas;
 }
 
-// plain: crtez (osnova, presek), bez znaka, bez skice, na beloj podlozi
+// plain: crtez (osnova, presek), na beloj podlozi, bez skice
 export async function processImage(file, { plain = false } = {}) {
   let bmp;
   try { bmp = await createImageBitmap(file); } catch { throw new Error(`Slika "${file.name}" nije podržan format (koristi JPG, PNG ili WEBP).`); }
@@ -184,9 +210,10 @@ export async function processImage(file, { plain = false } = {}) {
     ctx.drawImage(bmp, 0, 0, w, h);
     return c;
   };
-  // velike verzije dobijaju znak
-  const drawM = async (w) => (!plain && w >= MARK_FROM ? drawMark(draw(w, plain)) : draw(w, plain));
   const finalW = Math.min(origW, MAX_W);
+  const band = plain && cornerBusy(draw(finalW, true));
+  // svaka velicina dobija znak
+  const drawM = async (w, flat = plain) => drawMark(band ? addBand(draw(w, flat)) : draw(w, flat), { band });
   const rand = Math.random().toString(16).slice(2, 8);
   const stem = (file.name.replace(/\.[^.]+$/, '') || 'slika');
   const safe = stem.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'slika';
@@ -196,10 +223,10 @@ export async function processImage(file, { plain = false } = {}) {
   const blobs = [{ path: 'images/' + name, blob: await toBlob(await drawM(finalW), type, 0.86) }];
   for (const w of widths) blobs.push({ path: `images/${base}-p-${w}.${ext}`, blob: await toBlob(await drawM(w), type, 0.82) });
   const og = `${base}-og.jpg`;
-  blobs.push({ path: 'images/' + og, blob: await toBlob(draw(Math.min(1200, finalW), true), 'image/jpeg', 0.8) });
+  blobs.push({ path: 'images/' + og, blob: await toBlob(await drawM(Math.min(1200, finalW), true), 'image/jpeg', 0.86) });
   // kopija sa znakom za pregled preko celog ekrana (lightbox)
   const full = `${base}-full.${ext}`;
-  blobs.push({ path: 'images/' + full, blob: await toBlob(plain ? draw(Math.min(FULL_W, finalW), true) : await drawMark(draw(Math.min(FULL_W, finalW))), type, 0.86) });
+  blobs.push({ path: 'images/' + full, blob: await toBlob(await drawM(Math.min(FULL_W, finalW)), type, 0.86) });
   // horizontalna slika moze biti naslovna na pocetnoj: pravi se i skica koju sajt iscrtava pre slike
   let sketch;
   if (!plain && origW >= 1200 && origW / origH >= 1.3) {
@@ -207,7 +234,7 @@ export async function processImage(file, { plain = false } = {}) {
     blobs.push({ path: 'images/' + sketch, blob: new Blob([makeSketch(bmp)], { type: 'application/json' }) });
   }
   bmp.close && bmp.close();
-  return { entry: { file: name, widths, w: finalW, h: Math.round((origH * finalW) / origW), og, full, wm: !plain, ...(sketch ? { sketch } : {}) }, blobs, origW, safe };
+  return { entry: { file: name, widths, w: finalW, h: Math.round((origH * finalW) / origW) + (band ? bandHeight(finalW) : 0), og, full, wm: true, ...(sketch ? { sketch } : {}) }, blobs, origW, safe };
 }
 
 export async function blobToBase64(blob) {

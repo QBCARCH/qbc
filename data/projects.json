@@ -4,6 +4,590 @@
  "last_work_count": 3,
  "projects": [
   {
+   "slug": "stone-houses-lustica",
+   "title": "Stone Houses, Luštica",
+   "year": "2026",
+   "services": [
+    "1. Conceptual & Schematic Design",
+    "2. Design Development & 3D Modeling",
+    "3. Construction Documents & Engineering",
+    "7. Architectural Visualisation"
+   ],
+   "description": "<p>On a terraced plot on Luštica stand two old houses of rubble stone, with walls 60 to 70 cm thick. The project keeps and repairs them, and places a new living room between them: a light steel structure with a metal roof, glazed towards the pool.</p><p>The large house gets an apartment in the basement, two bedrooms on the ground floor and a children's room in the attic, joined by a new staircase. The small house becomes a kitchen with a dining room. The living room between the houses has two levels: an entrance area along the glass facade and the living room three steps higher.</p><p>Beside the pool is a new summer kitchen: a closed part faced in stone and an open part under a glulam pergola, with a long table, which lift-and-slide glazing closes for use in winter. Next to it are a threshing floor with a stone bench and a fire pit, and a gravel beach.</p><p>The stone walls are cleaned and repointed with lime mortar, the roofs get clay barrel tiles, and stone from the demolition goes back into the walls. Rainwater from all roofs is collected in the existing cistern and used for the garden, the pool and the toilets, and solar collectors heat the water and the pool.</p>",
+   "cover": {
+    "file": "1a25c9df867e03265_lustica-08.webp",
+    "widths": [
+     500,
+     800,
+     1080
+    ],
+    "w": 1344,
+    "h": 756,
+    "og": "1a25c9df867e03265_lustica-08-og.jpg",
+    "full": "1a25c9df867e03265_lustica-08-full.webp",
+    "wm": true,
+    "sketch": "1a25c9df867e03265_lustica-08-sketch.json"
+   },
+   "thumb": {
+    "file": "1a25c9df867e03265_lustica-08.webp",
+    "widths": [
+     500,
+     800,
+     1080
+    ],
+    "w": 1344,
+    "h": 756,
+    "og": "1a25c9df867e03265_lustica-08-og.jpg",
+    "full": "1a25c9df867e03265_lustica-08-full.webp",
+    "wm": true,
+    "sketch": "1a25c9df867e03265_lustica-08-sketch.json"
+   },
+   "hero": {
+    "file": "1a25c9df867e03265_lustica-08.webp",
+    "widths": [
+     500,
+     800,
+     1080
+    ],
+    "w": 1344,
+    "h": 756,
+    "og": "1a25c9df867e03265_lustica-08-og.jpg",
+    "full": "1a25c9df867e03265_lustica-08-full.webp",
+    "wm": true,
+    "sketch": "1a25c9df867e03265_lustica-08-sketch.json"
+   },
+   "gallery": [
+    {
+     "file": "1a25c9df867e03265_lustica-08.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9df867e03265_lustica-08-og.jpg",
+     "full": "1a25c9df867e03265_lustica-08-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df867e03265_lustica-08-sketch.json",
+     "plan": {
+      "file": "1a25c9e10f8d9939c_skica-lustica-situacija.webp",
+      "widths": [
+       500,
+       800,
+       1080,
+       1600,
+       2000
+      ],
+      "w": 2400,
+      "h": 1846,
+      "full": "1a25c9e10f8d9939c_skica-lustica-situacija-full.webp",
+      "wm": false
+     },
+     "plan_label": "Site concept",
+     "plan_sr": {
+      "file": "1a25c9e1410c935a6_skica-lustica-situacija-sr.webp",
+      "widths": [
+       500,
+       800,
+       1080,
+       1600,
+       2000
+      ],
+      "w": 2400,
+      "h": 1846,
+      "full": "1a25c9e1410c935a6_skica-lustica-situacija-sr-full.webp",
+      "wm": false
+     },
+     "plan_label_sr": "Koncept situacije",
+     "room": "Stone houses and the living room",
+     "room_sr": "Kamene kuće i dnevni boravak"
+    },
+    {
+     "file": "1a25c9e0a52460aa1_lustica-11.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e0a52460aa1_lustica-11-og.jpg",
+     "full": "1a25c9e0a52460aa1_lustica-11-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0a52460aa1_lustica-11-sketch.json"
+    },
+    {
+     "file": "1a25c9df4c2141f36_lustica-15.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9df4c2141f36_lustica-15-og.jpg",
+     "full": "1a25c9df4c2141f36_lustica-15-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df4c2141f36_lustica-15-sketch.json"
+    },
+    {
+     "file": "1a25c9e062179fc89_lustica-09.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9e062179fc89_lustica-09-og.jpg",
+     "full": "1a25c9e062179fc89_lustica-09-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e062179fc89_lustica-09-sketch.json"
+    },
+    {
+     "file": "1a25c9df68dbc3974_lustica-02.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9df68dbc3974_lustica-02-og.jpg",
+     "full": "1a25c9df68dbc3974_lustica-02-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df68dbc3974_lustica-02-sketch.json"
+    },
+    {
+     "file": "1a25c9dfa0eb0bf5e_lustica-03.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9dfa0eb0bf5e_lustica-03-og.jpg",
+     "full": "1a25c9dfa0eb0bf5e_lustica-03-full.webp",
+     "wm": true,
+     "sketch": "1a25c9dfa0eb0bf5e_lustica-03-sketch.json"
+    },
+    {
+     "file": "1a25c9df12e42aa38_lustica-07.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9df12e42aa38_lustica-07-og.jpg",
+     "full": "1a25c9df12e42aa38_lustica-07-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df12e42aa38_lustica-07-sketch.json",
+     "room": "Pool and terrace",
+     "room_sr": "Bazen i terasa"
+    },
+    {
+     "file": "1a25c9e0839c21457_lustica-10.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9e0839c21457_lustica-10-og.jpg",
+     "full": "1a25c9e0839c21457_lustica-10-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0839c21457_lustica-10-sketch.json"
+    },
+    {
+     "file": "1a25c9e0278b34eec_lustica-17.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e0278b34eec_lustica-17-og.jpg",
+     "full": "1a25c9e0278b34eec_lustica-17-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0278b34eec_lustica-17-sketch.json"
+    },
+    {
+     "file": "1a25c9e0c6c86c1aa_lustica-13.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e0c6c86c1aa_lustica-13-og.jpg",
+     "full": "1a25c9e0c6c86c1aa_lustica-13-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0c6c86c1aa_lustica-13-sketch.json"
+    },
+    {
+     "file": "1a25c9dff130dbc39_lustica-04.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9dff130dbc39_lustica-04-og.jpg",
+     "full": "1a25c9dff130dbc39_lustica-04-full.webp",
+     "wm": true,
+     "sketch": "1a25c9dff130dbc39_lustica-04-sketch.json"
+    },
+    {
+     "file": "1a25c9dfbb492a285_lustica-05.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9dfbb492a285_lustica-05-og.jpg",
+     "full": "1a25c9dfbb492a285_lustica-05-full.webp",
+     "wm": true,
+     "sketch": "1a25c9dfbb492a285_lustica-05-sketch.json",
+     "room": "Summer kitchen",
+     "room_sr": "Letnja kuhinja"
+    },
+    {
+     "file": "1a25c9dfd63847806_lustica-06.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1344,
+     "h": 756,
+     "og": "1a25c9dfd63847806_lustica-06-og.jpg",
+     "full": "1a25c9dfd63847806_lustica-06-full.webp",
+     "wm": true,
+     "sketch": "1a25c9dfd63847806_lustica-06-sketch.json"
+    },
+    {
+     "file": "1a25c9e00b97184ac_lustica-12.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e00b97184ac_lustica-12-og.jpg",
+     "full": "1a25c9e00b97184ac_lustica-12-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e00b97184ac_lustica-12-sketch.json"
+    },
+    {
+     "file": "1a25c9e043e75a47a_lustica-16.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e043e75a47a_lustica-16-og.jpg",
+     "full": "1a25c9e043e75a47a_lustica-16-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e043e75a47a_lustica-16-sketch.json"
+    },
+    {
+     "file": "1a25c9df2f981f049_lustica-14.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9df2f981f049_lustica-14-og.jpg",
+     "full": "1a25c9df2f981f049_lustica-14-full.webp",
+     "wm": true,
+     "sketch": "1a25c9df2f981f049_lustica-14-sketch.json"
+    },
+    {
+     "file": "1a25c9e0ea9b36291_lustica-18.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a25c9e0ea9b36291_lustica-18-og.jpg",
+     "full": "1a25c9e0ea9b36291_lustica-18-full.webp",
+     "wm": true,
+     "sketch": "1a25c9e0ea9b36291_lustica-18-sketch.json"
+    }
+   ],
+   "location": "Luštica, Montenegro",
+   "area": "254 m²",
+   "status": "Construction documents, 2026",
+   "added": "2026-12-09",
+   "type": "Houses, reconstruction and extension",
+   "sr": {
+    "type": "Kuće, rekonstrukcija i dogradnja",
+    "description": "<p>Na terasastom placu na Luštici stoje dve stare kuće od lomljenog kamena, sa zidovima debljine 60 do 70 cm. Projekat ih zadržava i obnavlja, a između njih postavlja nov dnevni boravak: laku čeličnu konstrukciju sa krovom od lima, zastakljenu prema bazenu.</p><p>Velika kuća dobija apartman u podrumu, dve sobe u prizemlju i dečju sobu u potkrovlju, povezane novim stepeništem. Mala kuća postaje kuhinja sa trpezarijom. Boravak između kuća je na dva nivoa: predsoblje uz staklenu fasadu i boravak tri stepenika više.</p><p>Uz bazen je nova letnja kuhinja: zatvoreni deo obložen kamenom i otvoreni deo pod pergolom od lepljenog drveta, sa velikim stolom, koji se zimi zatvara podizno-kliznim staklom. Pored su gumno sa kamenom klupom i ognjištem i plaža od šljunka.</p><p>Kameni zidovi se čiste i fuguju krečnim malterom, krovovi dobijaju glineni crep kanalicu, a kamen iz rušenja ponovo se ugrađuje. Kišnica sa svih krovova skuplja se u postojeću bistjernu i koristi za vrt, bazen i sanitarije, a solarni kolektori greju vodu i dogrevaju bazen.</p>",
+    "location": "Luštica, Crna Gora",
+    "status": "Projekat za izvođenje, 2026"
+   },
+   "drawings": [
+    {
+     "title": "Site",
+     "title_sr": "Situacija",
+     "items": [
+      {
+       "label": "Site concept",
+       "label_sr": "Koncept situacije",
+       "image": {
+        "file": "1a25c9e10f8d9939c_skica-lustica-situacija.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 1846,
+        "full": "1a25c9e10f8d9939c_skica-lustica-situacija-full.webp",
+        "wm": false
+       },
+       "image_sr": {
+        "file": "1a25c9e1410c935a6_skica-lustica-situacija-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 1846,
+        "full": "1a25c9e1410c935a6_skica-lustica-situacija-sr-full.webp",
+        "wm": false
+       }
+      }
+     ]
+    },
+    {
+     "title": "Floor plans",
+     "title_sr": "Osnove",
+     "items": [
+      {
+       "label": "Basement",
+       "label_sr": "Podrum",
+       "image": {
+        "file": "1a25ca409e0874113_skica-lustica-111.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 2818,
+        "full": "1a25ca409e0874113_skica-lustica-111-full.webp",
+        "wm": false
+       },
+       "image_sr": {
+        "file": "1a25caddf2c321f53_skica-lustica-111-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 2818,
+        "full": "1a25caddf2c321f53_skica-lustica-111-sr-full.webp",
+        "wm": false
+       }
+      },
+      {
+       "label": "Ground floor",
+       "label_sr": "Prizemlje",
+       "image": {
+        "file": "1a25ca599cf384f79_skica-lustica-112.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 2818,
+        "full": "1a25ca599cf384f79_skica-lustica-112-full.webp",
+        "wm": false
+       },
+       "image_sr": {
+        "file": "1a25cae477cf1c8d4_skica-lustica-112-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 2818,
+        "full": "1a25cae477cf1c8d4_skica-lustica-112-sr-full.webp",
+        "wm": false
+       }
+      },
+      {
+       "label": "Attic",
+       "label_sr": "Potkrovlje",
+       "image": {
+        "file": "1a25cacbc4bad18ab_skica-lustica-113.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 1947,
+        "full": "1a25cacbc4bad18ab_skica-lustica-113-full.webp",
+        "wm": false
+       },
+       "image_sr": {
+        "file": "1a25ca4d8d73224f0_skica-lustica-113-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 1947,
+        "full": "1a25ca4d8d73224f0_skica-lustica-113-sr-full.webp",
+        "wm": false
+       }
+      },
+      {
+       "label": "Living room and small house",
+       "label_sr": "Boravak i mala kuća",
+       "image": {
+        "file": "1a25ca39f34912988_skica-lustica-114.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 3541,
+        "full": "1a25ca39f34912988_skica-lustica-114-full.webp",
+        "wm": false
+       },
+       "image_sr": {
+        "file": "1a25caa30fa40199e_skica-lustica-114-sr.webp",
+        "widths": [
+         500,
+         800,
+         1080,
+         1600,
+         2000
+        ],
+        "w": 2400,
+        "h": 3541,
+        "full": "1a25caa30fa40199e_skica-lustica-114-sr-full.webp",
+        "wm": false
+       }
+      }
+     ]
+    }
+   ],
+   "annot": [
+    [
+     "note",
+     203.3,
+     528.5,
+     304.9,
+     [
+      "камени зид",
+      "60 до 70 cm"
+     ],
+     "chalk",
+     "r"
+    ],
+    [
+     "note",
+     254.1,
+     174.8,
+     113.8,
+     [
+      "глинени цреп",
+      "каналица"
+     ],
+     "chalk",
+     "r"
+    ],
+    [
+     "note",
+     396.4,
+     249.0,
+     167.7,
+     [
+      "кров од лима",
+      "пад 5 %"
+     ],
+     "chalk",
+     "r"
+    ],
+    [
+     "note",
+     711.5,
+     437.0,
+     124.0,
+     [
+      "дневни боравак",
+      "стакло према базену"
+     ],
+     "chalk",
+     "r"
+    ],
+    [
+     "note",
+     1168.8,
+     266.3,
+     150.4,
+     [
+      "тераса изнад мале куће",
+      "једро на четири стуба"
+     ],
+     "chalk",
+     "l"
+    ],
+    [
+     "level",
+     426.9,
+     561.0,
+     "− 0,60",
+     "chalk"
+    ]
+   ]
+  },
+  {
    "slug": "trnava-25-51-1",
    "title": "Event Center, Trnava",
    "year": "2026",

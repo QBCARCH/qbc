@@ -368,14 +368,31 @@ function galleryFigs(p, lang, depth) {
 // galerija: obicna lista slika, ili (kad slika ima part/room) podeljena na delove (npr. Objekat / Enterijer) i prostorije.
 // Prva slika dela ili prostorije nosi part/part_sr, room/room_sr; sve do sledeceg naslova pripada njoj. Svaka grupa je svoja mreza,
 // pa pravilo "svaka treca slika preko cele sirine" krece ispocetka u svakoj prostoriji (css .pgal__set).
+// grupa sa uspravnim slikama: red od 6 kolona. Uzastopne vodoravne idu po dve (neparan broj: prva preko cele sirine),
+// uspravne po tri; ostatak se resava parovima, da nijedan red ne ostane nedovrsen. Vraca broj kolona za svaku sliku.
+function rowSpans(tall) {
+  const out = [];
+  for (let a = 0; a < tall.length;) {
+    let b = a; while (b < tall.length && tall[b] === tall[a]) b++;
+    const n = b - a;
+    for (let i = 0; i < n; i++) {
+      if (!tall[a]) out.push(n % 2 === 1 && i === 0 ? 6 : 3);
+      else if (n === 1) out.push(2);
+      else out.push(i < (n % 3 === 1 ? 4 : n % 3 === 2 ? 2 : 0) ? 3 : 2);
+    }
+    a = b;
+  }
+  return out;
+}
 function gallery(p, lang, depth) {
   const figs = galleryFigs(p, lang, depth), items = p.gallery || [], sr = lang === 'sr';
   if (!items.some((g) => g.part || g.room)) return figs.join('');
   const groups = [];
   items.forEach((g, i) => {
     const part = (sr && g.part_sr) || g.part, room = (sr && g.room_sr) || g.room;
-    if (!groups.length || part || room) groups.push({ part: part || '', room: room || '', figs: [] });
+    if (!groups.length || part || room) groups.push({ part: part || '', room: room || '', figs: [], tall: [] });
     groups[groups.length - 1].figs.push(figs[i]);
+    groups[groups.length - 1].tall.push(!!(g.w && g.h && g.h > g.w));
   });
   let out = '', pi = 0, ri = 0, nav = '';
   groups.forEach((g) => {
@@ -386,7 +403,11 @@ function gallery(p, lang, depth) {
   groups.forEach((g) => {
     if (g.part) { pi++; out += `<h2 class="pgal__part display" id="part-${pi}">${esc(g.part)}</h2>`; }
     if (g.room) { ri++; out += `<h3 class="pgal__room label" id="room-${ri}">${esc(g.room)}</h3>`; }
-    out += `<div class="pgal__set">${g.figs.join('')}</div>`;
+    if (!g.tall.includes(true)) out += `<div class="pgal__set">${g.figs.join('')}</div>`;
+    else {
+      const spans = rowSpans(g.tall);
+      out += `<div class="pgal__set pgal__set--mix">${g.figs.map((f, i) => f.replace('<figure', `<figure data-span="${spans[i]}"${g.tall[i] ? ' data-tall' : ''}${g.tall[i] && spans[i] === 2 && g.figs.length - i === 1 && (i === 0 || !g.tall[i - 1]) ? ' data-center' : ''}`)).join('')}</div>`;
+    }
   });
   return `<nav class="pgal__nav label" aria-label="${sr ? 'Sadržaj galerije' : 'Gallery contents'}">${nav}</nav>${out}`;
 }

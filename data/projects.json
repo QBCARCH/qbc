@@ -5826,383 +5826,763 @@
    ],
    "year": "2024",
    "cover": {
-    "file": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced.webp",
+    "file": "1a22dec315a585380_clinic-ztb-000.webp",
     "widths": [
      500,
      800,
      1080,
-     1600
+     1600,
+     2000,
+     2600,
+     3200
     ],
-    "w": 1920,
-    "h": 1080,
-    "og": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-og.jpg",
-    "full": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-full.webp",
+    "w": 3840,
+    "h": 2160,
+    "og": "1a22dec315a585380_clinic-ztb-000-og.jpg",
+    "full": "1a22dec315a585380_clinic-ztb-000-full.webp",
     "wm": true,
-    "sketch": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-sketch.json"
+    "sketch": "1a22dec315a585380_clinic-ztb-000-sketch.json"
    },
    "thumb": {
-    "file": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced.webp",
+    "file": "1a22dec315a585380_clinic-ztb-000.webp",
     "widths": [
      500,
      800,
      1080,
-     1600
+     1600,
+     2000,
+     2600,
+     3200
     ],
-    "w": 1920,
-    "h": 1080,
-    "og": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-og.jpg",
-    "full": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-full.webp",
+    "w": 3840,
+    "h": 2160,
+    "og": "1a22dec315a585380_clinic-ztb-000-og.jpg",
+    "full": "1a22dec315a585380_clinic-ztb-000-full.webp",
     "wm": true,
-    "sketch": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-sketch.json"
+    "sketch": "1a22dec315a585380_clinic-ztb-000-sketch.json"
    },
    "hero": {
-    "file": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced.webp",
+    "file": "1a22dec315a585380_clinic-ztb-000.webp",
     "widths": [
      500,
      800,
      1080,
-     1600
+     1600,
+     2000,
+     2600,
+     3200
     ],
-    "w": 1920,
-    "h": 1080,
-    "og": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-og.jpg",
-    "full": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-full.webp",
+    "w": 3840,
+    "h": 2160,
+    "og": "1a22dec315a585380_clinic-ztb-000-og.jpg",
+    "full": "1a22dec315a585380_clinic-ztb-000-full.webp",
     "wm": true,
-    "sketch": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-sketch.json"
+    "sketch": "1a22dec315a585380_clinic-ztb-000-sketch.json"
    },
    "description": "<p>An interior for a private clinic on Zlatibor, designed as a calm, hotel-like space rather than a clinical one. The reception and waiting lounge combine soft upholstered seating, walnut tables and plants with a large botanical wall finish behind glass, so the first impression is warmth instead of corridors and white tiles.</p><p>The treatment rooms continue the same palette of warm stone-coloured surfaces, timber and brass. Built-in counters with brass basins, concealed storage and soft pendant lighting keep the rooms practical for daily work, while the washrooms get a stronger character with dark marble and patterned wallpaper.</p>",
    "gallery": [
     {
-     "file": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced.webp",
+     "file": "1a22dec315a585380_clinic-ztb-000.webp",
      "widths": [
       500,
       800,
       1080,
-      1600
+      1600,
+      2000,
+      2600,
+      3200
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-og.jpg",
-     "full": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-full.webp",
+     "w": 3840,
+     "h": 2160,
+     "og": "1a22dec315a585380_clinic-ztb-000-og.jpg",
+     "full": "1a22dec315a585380_clinic-ztb-000-full.webp",
      "wm": true,
-     "sketch": "672a2aa7ca9c7b61514738e5_Image1_008-enhanced-sketch.json"
+     "sketch": "1a22dec315a585380_clinic-ztb-000-sketch.json",
+     "room": "Reception",
+     "room_sr": "Recepcija"
     },
     {
-     "file": "672a2aadc30557cce8af0372_Image1_010-enhanced.webp",
+     "file": "1a22dec3690ff16aa_clinic-ztb-001.webp",
      "widths": [
       500,
       800,
-      1080,
-      1600
+      1080
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aadc30557cce8af0372_Image1_010-enhanced-og.jpg",
-     "full": "672a2aadc30557cce8af0372_Image1_010-enhanced-full.webp",
-     "wm": true
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec3690ff16aa_clinic-ztb-001-og.jpg",
+     "full": "1a22dec3690ff16aa_clinic-ztb-001-full.webp",
+     "wm": true,
+     "sketch": "1a22dec3690ff16aa_clinic-ztb-001-sketch.json"
     },
     {
-     "file": "672a2aae14c5b939c3fea0e7_Image1_011-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aae14c5b939c3fea0e7_Image1_011-enhanced-og.jpg",
-     "full": "672a2aae14c5b939c3fea0e7_Image1_011-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2ab28cae43227dd31df7_Image1_012-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab28cae43227dd31df7_Image1_012-enhanced-og.jpg",
-     "full": "672a2ab28cae43227dd31df7_Image1_012-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2ab1b2eeeaa52ca98aa9_Image1_013-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab1b2eeeaa52ca98aa9_Image1_013-enhanced-og.jpg",
-     "full": "672a2ab1b2eeeaa52ca98aa9_Image1_013-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aa6d622e1402e61d574_Image1_018-enhanced.webp",
+     "file": "1a22dec381a8b7538_clinic-ztb-006.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa6d622e1402e61d574_Image1_018-enhanced-og.jpg",
-     "full": "672a2aa6d622e1402e61d574_Image1_018-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec381a8b7538_clinic-ztb-006-og.jpg",
+     "full": "1a22dec381a8b7538_clinic-ztb-006-full.webp",
      "wm": true
     },
     {
-     "file": "672a2ab1bb9a1e7d0b4afae5_Image1_019-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab1bb9a1e7d0b4afae5_Image1_019-enhanced-og.jpg",
-     "full": "672a2ab1bb9a1e7d0b4afae5_Image1_019-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aa4ec2eaccd6c381a1c_Image1_020-enhanced.webp",
+     "file": "1a22dec38e920d9ed_clinic-ztb-007.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa4ec2eaccd6c381a1c_Image1_020-enhanced-og.jpg",
-     "full": "672a2aa4ec2eaccd6c381a1c_Image1_020-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec38e920d9ed_clinic-ztb-007-og.jpg",
+     "full": "1a22dec38e920d9ed_clinic-ztb-007-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aac54dc53a27425be32_Image1_021-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aac54dc53a27425be32_Image1_021-enhanced-og.jpg",
-     "full": "672a2aac54dc53a27425be32_Image1_021-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aabc29d775ce6bbc206_Image1_023-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aabc29d775ce6bbc206_Image1_023-enhanced-og.jpg",
-     "full": "672a2aabc29d775ce6bbc206_Image1_023-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aa31ae37cfc3662fbc9_Image1_024-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aa31ae37cfc3662fbc9_Image1_024-enhanced-og.jpg",
-     "full": "672a2aa31ae37cfc3662fbc9_Image1_024-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aa58961df28a32303e6_Image1_030-enhanced.webp",
+     "file": "1a22dec39bd5decef_clinic-ztb-002.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa58961df28a32303e6_Image1_030-enhanced-og.jpg",
-     "full": "672a2aa58961df28a32303e6_Image1_030-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec39bd5decef_clinic-ztb-002-og.jpg",
+     "full": "1a22dec39bd5decef_clinic-ztb-002-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aadbb6094c177ee07f7_Image1_032-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aadbb6094c177ee07f7_Image1_032-enhanced-og.jpg",
-     "full": "672a2aadbb6094c177ee07f7_Image1_032-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aad4eedee8e7d375681_Image1_050-enhanced.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600
-     ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aad4eedee8e7d375681_Image1_050-enhanced-og.jpg",
-     "full": "672a2aad4eedee8e7d375681_Image1_050-enhanced-full.webp",
-     "wm": true
-    },
-    {
-     "file": "672a2aaa740563b5bec77923_Image1_055-enhanced.webp",
+     "file": "1a22dec3a7adc9c58_clinic-ztb-003.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aaa740563b5bec77923_Image1_055-enhanced-og.jpg",
-     "full": "672a2aaa740563b5bec77923_Image1_055-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec3a7adc9c58_clinic-ztb-003-og.jpg",
+     "full": "1a22dec3a7adc9c58_clinic-ztb-003-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa988c83c21cb1cb036_Image1_058-enhanced.webp",
+     "file": "1a22dec3b4284e6d8_clinic-ztb-008.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec3b4284e6d8_clinic-ztb-008-og.jpg",
+     "full": "1a22dec3b4284e6d8_clinic-ztb-008-full.webp",
+     "wm": true,
+     "sketch": "1a22dec3b4284e6d8_clinic-ztb-008-sketch.json",
+     "room": "Waiting lounge",
+     "room_sr": "Čekaonica"
+    },
+    {
+     "file": "1a22dec3ceb5c091d_clinic-ztb-012.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec3ceb5c091d_clinic-ztb-012-og.jpg",
+     "full": "1a22dec3ceb5c091d_clinic-ztb-012-full.webp",
+     "wm": true,
+     "sketch": "1a22dec3ceb5c091d_clinic-ztb-012-sketch.json"
+    },
+    {
+     "file": "1a22dec3e8a928858_clinic-ztb-010.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec3e8a928858_clinic-ztb-010-og.jpg",
+     "full": "1a22dec3e8a928858_clinic-ztb-010-full.webp",
+     "wm": true,
+     "sketch": "1a22dec3e8a928858_clinic-ztb-010-sketch.json"
+    },
+    {
+     "file": "1a22dec40112aa4cf_clinic-ztb-011.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec40112aa4cf_clinic-ztb-011-og.jpg",
+     "full": "1a22dec40112aa4cf_clinic-ztb-011-full.webp",
+     "wm": true,
+     "sketch": "1a22dec40112aa4cf_clinic-ztb-011-sketch.json"
+    },
+    {
+     "file": "1a22dec419fa57def_clinic-ztb-015.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec419fa57def_clinic-ztb-015-og.jpg",
+     "full": "1a22dec419fa57def_clinic-ztb-015-full.webp",
+     "wm": true,
+     "sketch": "1a22dec419fa57def_clinic-ztb-015-sketch.json"
+    },
+    {
+     "file": "1a22dec433e46f652_clinic-ztb-018.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa988c83c21cb1cb036_Image1_058-enhanced-og.jpg",
-     "full": "672a2aa988c83c21cb1cb036_Image1_058-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec433e46f652_clinic-ztb-018-og.jpg",
+     "full": "1a22dec433e46f652_clinic-ztb-018-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa7b26999ac92d92c6f_Image1_064-enhanced.webp",
+     "file": "1a22dec43fc255126_clinic-ztb-017.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa7b26999ac92d92c6f_Image1_064-enhanced-og.jpg",
-     "full": "672a2aa7b26999ac92d92c6f_Image1_064-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec43fc255126_clinic-ztb-017-og.jpg",
+     "full": "1a22dec43fc255126_clinic-ztb-017-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa3f02c076b063ce677_Image1_067-enhanced.webp",
+     "file": "1a22dec44c17ef1a5_clinic-ztb-009.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa3f02c076b063ce677_Image1_067-enhanced-og.jpg",
-     "full": "672a2aa3f02c076b063ce677_Image1_067-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec44c17ef1a5_clinic-ztb-009-og.jpg",
+     "full": "1a22dec44c17ef1a5_clinic-ztb-009-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa75bfa27b804689e8f_Image1_075-enhanced.webp",
+     "file": "1a22dec459413f22f_clinic-ztb-056.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa75bfa27b804689e8f_Image1_075-enhanced-og.jpg",
-     "full": "672a2aa75bfa27b804689e8f_Image1_075-enhanced-full.webp",
-     "wm": true
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec459413f22f_clinic-ztb-056-og.jpg",
+     "full": "1a22dec459413f22f_clinic-ztb-056-full.webp",
+     "wm": true,
+     "room": "Corridors",
+     "room_sr": "Hodnici"
     },
     {
-     "file": "672a2aa5b26999ac92d9281a_r12_20(1)-enhanced.webp",
+     "file": "1a22dec4663b12af5_clinic-ztb-020.webp",
      "widths": [
       500,
       800
      ],
-     "w": 1080,
-     "h": 1313,
-     "og": "672a2aa5b26999ac92d9281a_r12_20(1)-enhanced-og.jpg",
-     "full": "672a2aa5b26999ac92d9281a_r12_20(1)-enhanced-full.webp",
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec4663b12af5_clinic-ztb-020-og.jpg",
+     "full": "1a22dec4663b12af5_clinic-ztb-020-full.webp",
      "wm": true
     },
     {
-     "file": "672a2ab1fd23da6cc6f19f04_r12_20(2)-enhanced.webp",
+     "file": "1a22dec472c7370c6_clinic-ztb-031.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec472c7370c6_clinic-ztb-031-og.jpg",
+     "full": "1a22dec472c7370c6_clinic-ztb-031-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec47f21f3b82_clinic-ztb-033.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec47f21f3b82_clinic-ztb-033-og.jpg",
+     "full": "1a22dec47f21f3b82_clinic-ztb-033-full.webp",
+     "wm": true,
+     "sketch": "1a22dec47f21f3b82_clinic-ztb-033-sketch.json",
+     "room": "Treatment rooms",
+     "room_sr": "Sobe za tretmane"
+    },
+    {
+     "file": "1a22dec4985cd8bec_clinic-ztb-032.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600,
+      3200
+     ],
+     "w": 3840,
+     "h": 2160,
+     "og": "1a22dec4985cd8bec_clinic-ztb-032-og.jpg",
+     "full": "1a22dec4985cd8bec_clinic-ztb-032-full.webp",
+     "wm": true,
+     "sketch": "1a22dec4985cd8bec_clinic-ztb-032-sketch.json"
+    },
+    {
+     "file": "1a22dec4e471ce1a5_clinic-ztb-021.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec4e471ce1a5_clinic-ztb-021-og.jpg",
+     "full": "1a22dec4e471ce1a5_clinic-ztb-021-full.webp",
+     "wm": true,
+     "sketch": "1a22dec4e471ce1a5_clinic-ztb-021-sketch.json"
+    },
+    {
+     "file": "1a22dec4fc1c47934_clinic-ztb-022.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec4fc1c47934_clinic-ztb-022-og.jpg",
+     "full": "1a22dec4fc1c47934_clinic-ztb-022-full.webp",
+     "wm": true,
+     "sketch": "1a22dec4fc1c47934_clinic-ztb-022-sketch.json"
+    },
+    {
+     "file": "1a22dec5131cebcfa_clinic-ztb-034.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec5131cebcfa_clinic-ztb-034-og.jpg",
+     "full": "1a22dec5131cebcfa_clinic-ztb-034-full.webp",
+     "wm": true,
+     "sketch": "1a22dec5131cebcfa_clinic-ztb-034-sketch.json"
+    },
+    {
+     "file": "1a22dec52ccb2a419_clinic-ztb-035.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec52ccb2a419_clinic-ztb-035-og.jpg",
+     "full": "1a22dec52ccb2a419_clinic-ztb-035-full.webp",
+     "wm": true,
+     "sketch": "1a22dec52ccb2a419_clinic-ztb-035-sketch.json"
+    },
+    {
+     "file": "1a22dec545dbbd453_clinic-ztb-024.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec545dbbd453_clinic-ztb-024-og.jpg",
+     "full": "1a22dec545dbbd453_clinic-ztb-024-full.webp",
+     "wm": true,
+     "sketch": "1a22dec545dbbd453_clinic-ztb-024-sketch.json"
+    },
+    {
+     "file": "1a22dec56019e49ad_clinic-ztb-029.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec56019e49ad_clinic-ztb-029-og.jpg",
+     "full": "1a22dec56019e49ad_clinic-ztb-029-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec56c33bbbf8_clinic-ztb-026.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec56c33bbbf8_clinic-ztb-026-og.jpg",
+     "full": "1a22dec56c33bbbf8_clinic-ztb-026-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec57845866cc_clinic-ztb-037.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec57845866cc_clinic-ztb-037-og.jpg",
+     "full": "1a22dec57845866cc_clinic-ztb-037-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec585a0a9467_clinic-ztb-039.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec585a0a9467_clinic-ztb-039-og.jpg",
+     "full": "1a22dec585a0a9467_clinic-ztb-039-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec591da76f4d_clinic-ztb-030.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec591da76f4d_clinic-ztb-030-og.jpg",
+     "full": "1a22dec591da76f4d_clinic-ztb-030-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec59e565188d_clinic-ztb-051.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec59e565188d_clinic-ztb-051-og.jpg",
+     "full": "1a22dec59e565188d_clinic-ztb-051-full.webp",
+     "wm": true,
+     "sketch": "1a22dec59e565188d_clinic-ztb-051-sketch.json",
+     "room": "Therapy room",
+     "room_sr": "Soba za terapije"
+    },
+    {
+     "file": "1a22dec5b68ee18b1_clinic-ztb-052.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec5b68ee18b1_clinic-ztb-052-og.jpg",
+     "full": "1a22dec5b68ee18b1_clinic-ztb-052-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec5c4ca8a893_clinic-ztb-r12-4.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec5c4ca8a893_clinic-ztb-r12-4-og.jpg",
+     "full": "1a22dec5c4ca8a893_clinic-ztb-r12-4-full.webp",
+     "wm": true,
+     "sketch": "1a22dec5c4ca8a893_clinic-ztb-r12-4-sketch.json",
+     "room": "Consultation room",
+     "room_sr": "Kabinet za konsultacije"
+    },
+    {
+     "file": "1a22dec5dd7398651_clinic-ztb-r12-5.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec5dd7398651_clinic-ztb-r12-5-og.jpg",
+     "full": "1a22dec5dd7398651_clinic-ztb-r12-5-full.webp",
+     "wm": true,
+     "sketch": "1a22dec5dd7398651_clinic-ztb-r12-5-sketch.json"
+    },
+    {
+     "file": "1a22dec5f8633b061_clinic-ztb-r12-6.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec5f8633b061_clinic-ztb-r12-6-og.jpg",
+     "full": "1a22dec5f8633b061_clinic-ztb-r12-6-full.webp",
+     "wm": true,
+     "sketch": "1a22dec5f8633b061_clinic-ztb-r12-6-sketch.json"
+    },
+    {
+     "file": "1a22dec6115608178_clinic-ztb-r12-3.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec6115608178_clinic-ztb-r12-3-og.jpg",
+     "full": "1a22dec6115608178_clinic-ztb-r12-3-full.webp",
+     "wm": true,
+     "sketch": "1a22dec6115608178_clinic-ztb-r12-3-sketch.json"
+    },
+    {
+     "file": "1a22dec629a6d3e1b_clinic-ztb-r12-1.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab1fd23da6cc6f19f04_r12_20(2)-enhanced-og.jpg",
-     "full": "672a2ab1fd23da6cc6f19f04_r12_20(2)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec629a6d3e1b_clinic-ztb-r12-1-og.jpg",
+     "full": "1a22dec629a6d3e1b_clinic-ztb-r12-1-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aae7296ccb6990dc2b0_r12_20(3)-enhanced.webp",
+     "file": "1a22dec65105ea4a4_clinic-ztb-r12-7.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aae7296ccb6990dc2b0_r12_20(3)-enhanced-og.jpg",
-     "full": "672a2aae7296ccb6990dc2b0_r12_20(3)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec65105ea4a4_clinic-ztb-r12-7-og.jpg",
+     "full": "1a22dec65105ea4a4_clinic-ztb-r12-7-full.webp",
      "wm": true
     },
     {
-     "file": "672a2aa45bfa27b804689c64_r12_20(4)-enhanced.webp",
+     "file": "1a22dec6787e40552_clinic-ztb-042.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec6787e40552_clinic-ztb-042-og.jpg",
+     "full": "1a22dec6787e40552_clinic-ztb-042-full.webp",
+     "wm": true,
+     "sketch": "1a22dec6787e40552_clinic-ztb-042-sketch.json",
+     "room": "Staff area and kitchenette",
+     "room_sr": "Garderoba i čajna kuhinja"
+    },
+    {
+     "file": "1a22dec692d8ae48b_clinic-ztb-043.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec692d8ae48b_clinic-ztb-043-og.jpg",
+     "full": "1a22dec692d8ae48b_clinic-ztb-043-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec69f08ade63_clinic-ztb-044.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec69f08ade63_clinic-ztb-044-og.jpg",
+     "full": "1a22dec69f08ade63_clinic-ztb-044-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec6ab7873535_clinic-ztb-065.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec6ab7873535_clinic-ztb-065-og.jpg",
+     "full": "1a22dec6ab7873535_clinic-ztb-065-full.webp",
+     "wm": true,
+     "sketch": "1a22dec6ab7873535_clinic-ztb-065-sketch.json",
+     "room": "Washrooms and bathrooms",
+     "room_sr": "Toaleti i kupatila"
+    },
+    {
+     "file": "1a22dec6c6390ae3f_clinic-ztb-069.webp",
+     "widths": [
+      500,
+      800,
+      1080
+     ],
+     "w": 1376,
+     "h": 768,
+     "og": "1a22dec6c6390ae3f_clinic-ztb-069-og.jpg",
+     "full": "1a22dec6c6390ae3f_clinic-ztb-069-full.webp",
+     "wm": true,
+     "sketch": "1a22dec6c6390ae3f_clinic-ztb-069-sketch.json"
+    },
+    {
+     "file": "1a22dec6e0242b84a_clinic-ztb-055.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2aa45bfa27b804689c64_r12_20(4)-enhanced-og.jpg",
-     "full": "672a2aa45bfa27b804689c64_r12_20(4)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec6e0242b84a_clinic-ztb-055-og.jpg",
+     "full": "1a22dec6e0242b84a_clinic-ztb-055-full.webp",
      "wm": true
     },
     {
-     "file": "672a2ab314c5b939c3fea775_r12_20(5)-enhanced.webp",
+     "file": "1a22dec70c9c3b370_clinic-ztb-061.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec70c9c3b370_clinic-ztb-061-og.jpg",
+     "full": "1a22dec70c9c3b370_clinic-ztb-061-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec71b81512bb_clinic-ztb-057.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec71b81512bb_clinic-ztb-057-og.jpg",
+     "full": "1a22dec71b81512bb_clinic-ztb-057-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec72ae103064_clinic-ztb-058.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab314c5b939c3fea775_r12_20(5)-enhanced-og.jpg",
-     "full": "672a2ab314c5b939c3fea775_r12_20(5)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec72ae103064_clinic-ztb-058-og.jpg",
+     "full": "1a22dec72ae103064_clinic-ztb-058-full.webp",
      "wm": true
     },
     {
-     "file": "672a2ab176f5562ed0c62668_r12_20(6)-enhanced.webp",
+     "file": "1a22dec758f90021d_clinic-ztb-059.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec758f90021d_clinic-ztb-059-og.jpg",
+     "full": "1a22dec758f90021d_clinic-ztb-059-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec766f888a53_clinic-ztb-064.webp",
      "widths": [
       500,
       800,
       1080,
       1600
      ],
-     "w": 1920,
-     "h": 1080,
-     "og": "672a2ab176f5562ed0c62668_r12_20(6)-enhanced-og.jpg",
-     "full": "672a2ab176f5562ed0c62668_r12_20(6)-enhanced-full.webp",
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec766f888a53_clinic-ztb-064-og.jpg",
+     "full": "1a22dec766f888a53_clinic-ztb-064-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec791e3e6b4b_clinic-ztb-067.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec791e3e6b4b_clinic-ztb-067-og.jpg",
+     "full": "1a22dec791e3e6b4b_clinic-ztb-067-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec79fe31aa0a_clinic-ztb-070.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec79fe31aa0a_clinic-ztb-070-og.jpg",
+     "full": "1a22dec79fe31aa0a_clinic-ztb-070-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec7abb9022e3_clinic-ztb-082.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600
+     ],
+     "w": 1780,
+     "h": 2160,
+     "og": "1a22dec7abb9022e3_clinic-ztb-082-og.jpg",
+     "full": "1a22dec7abb9022e3_clinic-ztb-082-full.webp",
+     "wm": true
+    },
+    {
+     "file": "1a22dec7d50d56bd3_clinic-ztb-083.webp",
+     "widths": [
+      500,
+      800
+     ],
+     "w": 896,
+     "h": 1200,
+     "og": "1a22dec7d50d56bd3_clinic-ztb-083-og.jpg",
+     "full": "1a22dec7d50d56bd3_clinic-ztb-083-full.webp",
      "wm": true
     }
    ],
@@ -6214,46 +6594,7 @@
     "location": "Zlatibor, Srbija",
     "status": "Izvedeno"
    },
-   "status": "Completed",
-   "annot": [
-    [
-     "note",
-     241.9,
-     412.6,
-     583.4,
-     [
-      "мермер, зид"
-     ],
-     "ink",
-     "r"
-    ],
-    [
-     "note",
-     379.9,
-     234.8,
-     113.8,
-     [
-      "бакарни оквир"
-     ],
-     "ink",
-     "r"
-    ],
-    [
-     "dimv",
-     1109.9,
-     113.8,
-     640.3,
-     "~ 3,2",
-     "ink"
-    ],
-    [
-     "level",
-     853.8,
-     594.1,
-     "± 0,00",
-     "ink"
-    ]
-   ]
+   "status": "Completed"
   },
   {
    "slug": "caffe-spass-belgrade",

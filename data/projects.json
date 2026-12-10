@@ -104,23 +104,6 @@
      "room_sr": "Kamene kuće i dnevni boravak"
     },
     {
-     "file": "1a2606034de878b23_stone-houses-lustica.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600,
-      2000,
-      2600
-     ],
-     "w": 2688,
-     "h": 1512,
-     "og": "1a2606034de878b23_stone-houses-lustica-og.jpg",
-     "full": "1a2606034de878b23_stone-houses-lustica-full.webp",
-     "wm": true,
-     "sketch": "1a2606034de878b23_stone-houses-lustica-sketch.json"
-    },
-    {
      "file": "1a260603d4fa10b9d_stone-houses-lustica-1.webp",
      "widths": [
       500,
@@ -136,6 +119,23 @@
      "full": "1a260603d4fa10b9d_stone-houses-lustica-1-full.webp",
      "wm": true,
      "sketch": "1a260603d4fa10b9d_stone-houses-lustica-1-sketch.json"
+    },
+    {
+     "file": "1a2606062afb322f5_stone-houses-lustica-6.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600
+     ],
+     "w": 2688,
+     "h": 1512,
+     "og": "1a2606062afb322f5_stone-houses-lustica-6-og.jpg",
+     "full": "1a2606062afb322f5_stone-houses-lustica-6-full.webp",
+     "wm": true,
+     "sketch": "1a2606062afb322f5_stone-houses-lustica-6-sketch.json"
     },
     {
      "file": "1a2606044923c92ef_stone-houses-lustica-2.webp",
@@ -187,23 +187,6 @@
      "full": "1a26060541e601068_stone-houses-lustica-4-full.webp",
      "wm": true,
      "sketch": "1a26060541e601068_stone-houses-lustica-4-sketch.json"
-    },
-    {
-     "file": "1a2606062afb322f5_stone-houses-lustica-6.webp",
-     "widths": [
-      500,
-      800,
-      1080,
-      1600,
-      2000,
-      2600
-     ],
-     "w": 2688,
-     "h": 1512,
-     "og": "1a2606062afb322f5_stone-houses-lustica-6-og.jpg",
-     "full": "1a2606062afb322f5_stone-houses-lustica-6-full.webp",
-     "wm": true,
-     "sketch": "1a2606062afb322f5_stone-houses-lustica-6-sketch.json"
     },
     {
      "file": "1a260606a24c55318_stone-houses-lustica-7.webp",

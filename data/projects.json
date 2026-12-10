@@ -104,7 +104,126 @@
      "room_sr": "Kamene kuće i dnevni boravak"
     },
     {
-     "file": "1a25c9e0a52460aa1_lustica-11.webp",
+     "file": "1a2606034de878b23_stone-houses-lustica.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600
+     ],
+     "w": 2688,
+     "h": 1512,
+     "og": "1a2606034de878b23_stone-houses-lustica-og.jpg",
+     "full": "1a2606034de878b23_stone-houses-lustica-full.webp",
+     "wm": true,
+     "sketch": "1a2606034de878b23_stone-houses-lustica-sketch.json"
+    },
+    {
+     "file": "1a260603d4fa10b9d_stone-houses-lustica-1.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600
+     ],
+     "w": 2720,
+     "h": 1530,
+     "og": "1a260603d4fa10b9d_stone-houses-lustica-1-og.jpg",
+     "full": "1a260603d4fa10b9d_stone-houses-lustica-1-full.webp",
+     "wm": true,
+     "sketch": "1a260603d4fa10b9d_stone-houses-lustica-1-sketch.json"
+    },
+    {
+     "file": "1a2606044923c92ef_stone-houses-lustica-2.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600
+     ],
+     "w": 2720,
+     "h": 1530,
+     "og": "1a2606044923c92ef_stone-houses-lustica-2-og.jpg",
+     "full": "1a2606044923c92ef_stone-houses-lustica-2-full.webp",
+     "wm": true,
+     "sketch": "1a2606044923c92ef_stone-houses-lustica-2-sketch.json"
+    },
+    {
+     "file": "1a260604baf4ae36c_stone-houses-lustica-3.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600
+     ],
+     "w": 2682,
+     "h": 1472,
+     "og": "1a260604baf4ae36c_stone-houses-lustica-3-og.jpg",
+     "full": "1a260604baf4ae36c_stone-houses-lustica-3-full.webp",
+     "wm": true,
+     "sketch": "1a260604baf4ae36c_stone-houses-lustica-3-sketch.json"
+    },
+    {
+     "file": "1a26060541e601068_stone-houses-lustica-4.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600
+     ],
+     "w": 2688,
+     "h": 1512,
+     "og": "1a26060541e601068_stone-houses-lustica-4-og.jpg",
+     "full": "1a26060541e601068_stone-houses-lustica-4-full.webp",
+     "wm": true,
+     "sketch": "1a26060541e601068_stone-houses-lustica-4-sketch.json"
+    },
+    {
+     "file": "1a260605b965822c8_stone-houses-lustica-5.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600
+     ],
+     "w": 2688,
+     "h": 1512,
+     "og": "1a260605b965822c8_stone-houses-lustica-5-og.jpg",
+     "full": "1a260605b965822c8_stone-houses-lustica-5-full.webp",
+     "wm": true,
+     "sketch": "1a260605b965822c8_stone-houses-lustica-5-sketch.json"
+    },
+    {
+     "file": "1a2606062afb322f5_stone-houses-lustica-6.webp",
+     "widths": [
+      500,
+      800,
+      1080,
+      1600,
+      2000,
+      2600
+     ],
+     "w": 2688,
+     "h": 1512,
+     "og": "1a2606062afb322f5_stone-houses-lustica-6-og.jpg",
+     "full": "1a2606062afb322f5_stone-houses-lustica-6-full.webp",
+     "wm": true,
+     "sketch": "1a2606062afb322f5_stone-houses-lustica-6-sketch.json"
+    },
+    {
+     "file": "1a260606a24c55318_stone-houses-lustica-7.webp",
      "widths": [
       500,
       800,
@@ -112,13 +231,13 @@
      ],
      "w": 1376,
      "h": 768,
-     "og": "1a25c9e0a52460aa1_lustica-11-og.jpg",
-     "full": "1a25c9e0a52460aa1_lustica-11-full.webp",
+     "og": "1a260606a24c55318_stone-houses-lustica-7-og.jpg",
+     "full": "1a260606a24c55318_stone-houses-lustica-7-full.webp",
      "wm": true,
-     "sketch": "1a25c9e0a52460aa1_lustica-11-sketch.json"
+     "sketch": "1a260606a24c55318_stone-houses-lustica-7-sketch.json"
     },
     {
-     "file": "1a25c9df4c2141f36_lustica-15.webp",
+     "file": "1a260606c0fed5524_stone-houses-lustica-8.webp",
      "widths": [
       500,
       800,
@@ -126,13 +245,13 @@
      ],
      "w": 1376,
      "h": 768,
-     "og": "1a25c9df4c2141f36_lustica-15-og.jpg",
-     "full": "1a25c9df4c2141f36_lustica-15-full.webp",
+     "og": "1a260606c0fed5524_stone-houses-lustica-8-og.jpg",
+     "full": "1a260606c0fed5524_stone-houses-lustica-8-full.webp",
      "wm": true,
-     "sketch": "1a25c9df4c2141f36_lustica-15-sketch.json"
+     "sketch": "1a260606c0fed5524_stone-houses-lustica-8-sketch.json"
     },
     {
-     "file": "1a25c9e062179fc89_lustica-09.webp",
+     "file": "1a260606de6cde168_stone-houses-lustica-9.webp",
      "widths": [
       500,
       800,
@@ -140,13 +259,13 @@
      ],
      "w": 1344,
      "h": 756,
-     "og": "1a25c9e062179fc89_lustica-09-og.jpg",
-     "full": "1a25c9e062179fc89_lustica-09-full.webp",
+     "og": "1a260606de6cde168_stone-houses-lustica-9-og.jpg",
+     "full": "1a260606de6cde168_stone-houses-lustica-9-full.webp",
      "wm": true,
-     "sketch": "1a25c9e062179fc89_lustica-09-sketch.json"
+     "sketch": "1a260606de6cde168_stone-houses-lustica-9-sketch.json"
     },
     {
-     "file": "1a25c9df68dbc3974_lustica-02.webp",
+     "file": "1a260606fdecaae75_stone-houses-lustica-10.webp",
      "widths": [
       500,
       800,
@@ -154,13 +273,13 @@
      ],
      "w": 1344,
      "h": 756,
-     "og": "1a25c9df68dbc3974_lustica-02-og.jpg",
-     "full": "1a25c9df68dbc3974_lustica-02-full.webp",
+     "og": "1a260606fdecaae75_stone-houses-lustica-10-og.jpg",
+     "full": "1a260606fdecaae75_stone-houses-lustica-10-full.webp",
      "wm": true,
-     "sketch": "1a25c9df68dbc3974_lustica-02-sketch.json"
+     "sketch": "1a260606fdecaae75_stone-houses-lustica-10-sketch.json"
     },
     {
-     "file": "1a25c9dfa0eb0bf5e_lustica-03.webp",
+     "file": "1a2606071bb19b20c_stone-houses-lustica-11.webp",
      "widths": [
       500,
       800,
@@ -168,43 +287,13 @@
      ],
      "w": 1344,
      "h": 756,
-     "og": "1a25c9dfa0eb0bf5e_lustica-03-og.jpg",
-     "full": "1a25c9dfa0eb0bf5e_lustica-03-full.webp",
+     "og": "1a2606071bb19b20c_stone-houses-lustica-11-og.jpg",
+     "full": "1a2606071bb19b20c_stone-houses-lustica-11-full.webp",
      "wm": true,
-     "sketch": "1a25c9dfa0eb0bf5e_lustica-03-sketch.json"
+     "sketch": "1a2606071bb19b20c_stone-houses-lustica-11-sketch.json"
     },
     {
-     "file": "1a25c9df12e42aa38_lustica-07.webp",
-     "widths": [
-      500,
-      800,
-      1080
-     ],
-     "w": 1344,
-     "h": 756,
-     "og": "1a25c9df12e42aa38_lustica-07-og.jpg",
-     "full": "1a25c9df12e42aa38_lustica-07-full.webp",
-     "wm": true,
-     "sketch": "1a25c9df12e42aa38_lustica-07-sketch.json",
-     "room": "Pool and terrace",
-     "room_sr": "Bazen i terasa"
-    },
-    {
-     "file": "1a25c9e0839c21457_lustica-10.webp",
-     "widths": [
-      500,
-      800,
-      1080
-     ],
-     "w": 1344,
-     "h": 756,
-     "og": "1a25c9e0839c21457_lustica-10-og.jpg",
-     "full": "1a25c9e0839c21457_lustica-10-full.webp",
-     "wm": true,
-     "sketch": "1a25c9e0839c21457_lustica-10-sketch.json"
-    },
-    {
-     "file": "1a25c9e0278b34eec_lustica-17.webp",
+     "file": "1a2606073bf4a3a27_stone-houses-lustica-12.webp",
      "widths": [
       500,
       800,
@@ -212,13 +301,13 @@
      ],
      "w": 1376,
      "h": 768,
-     "og": "1a25c9e0278b34eec_lustica-17-og.jpg",
-     "full": "1a25c9e0278b34eec_lustica-17-full.webp",
+     "og": "1a2606073bf4a3a27_stone-houses-lustica-12-og.jpg",
+     "full": "1a2606073bf4a3a27_stone-houses-lustica-12-full.webp",
      "wm": true,
-     "sketch": "1a25c9e0278b34eec_lustica-17-sketch.json"
+     "sketch": "1a2606073bf4a3a27_stone-houses-lustica-12-sketch.json"
     },
     {
-     "file": "1a25c9e0c6c86c1aa_lustica-13.webp",
+     "file": "1a2606077bea0a869_stone-houses-lustica-14.webp",
      "widths": [
       500,
       800,
@@ -226,110 +315,10 @@
      ],
      "w": 1376,
      "h": 768,
-     "og": "1a25c9e0c6c86c1aa_lustica-13-og.jpg",
-     "full": "1a25c9e0c6c86c1aa_lustica-13-full.webp",
+     "og": "1a2606077bea0a869_stone-houses-lustica-14-og.jpg",
+     "full": "1a2606077bea0a869_stone-houses-lustica-14-full.webp",
      "wm": true,
-     "sketch": "1a25c9e0c6c86c1aa_lustica-13-sketch.json"
-    },
-    {
-     "file": "1a25c9dff130dbc39_lustica-04.webp",
-     "widths": [
-      500,
-      800,
-      1080
-     ],
-     "w": 1344,
-     "h": 756,
-     "og": "1a25c9dff130dbc39_lustica-04-og.jpg",
-     "full": "1a25c9dff130dbc39_lustica-04-full.webp",
-     "wm": true,
-     "sketch": "1a25c9dff130dbc39_lustica-04-sketch.json"
-    },
-    {
-     "file": "1a25c9dfbb492a285_lustica-05.webp",
-     "widths": [
-      500,
-      800,
-      1080
-     ],
-     "w": 1344,
-     "h": 756,
-     "og": "1a25c9dfbb492a285_lustica-05-og.jpg",
-     "full": "1a25c9dfbb492a285_lustica-05-full.webp",
-     "wm": true,
-     "sketch": "1a25c9dfbb492a285_lustica-05-sketch.json",
-     "room": "Summer kitchen",
-     "room_sr": "Letnja kuhinja"
-    },
-    {
-     "file": "1a25c9dfd63847806_lustica-06.webp",
-     "widths": [
-      500,
-      800,
-      1080
-     ],
-     "w": 1344,
-     "h": 756,
-     "og": "1a25c9dfd63847806_lustica-06-og.jpg",
-     "full": "1a25c9dfd63847806_lustica-06-full.webp",
-     "wm": true,
-     "sketch": "1a25c9dfd63847806_lustica-06-sketch.json"
-    },
-    {
-     "file": "1a25c9e00b97184ac_lustica-12.webp",
-     "widths": [
-      500,
-      800,
-      1080
-     ],
-     "w": 1376,
-     "h": 768,
-     "og": "1a25c9e00b97184ac_lustica-12-og.jpg",
-     "full": "1a25c9e00b97184ac_lustica-12-full.webp",
-     "wm": true,
-     "sketch": "1a25c9e00b97184ac_lustica-12-sketch.json"
-    },
-    {
-     "file": "1a25c9e043e75a47a_lustica-16.webp",
-     "widths": [
-      500,
-      800,
-      1080
-     ],
-     "w": 1376,
-     "h": 768,
-     "og": "1a25c9e043e75a47a_lustica-16-og.jpg",
-     "full": "1a25c9e043e75a47a_lustica-16-full.webp",
-     "wm": true,
-     "sketch": "1a25c9e043e75a47a_lustica-16-sketch.json"
-    },
-    {
-     "file": "1a25c9df2f981f049_lustica-14.webp",
-     "widths": [
-      500,
-      800,
-      1080
-     ],
-     "w": 1376,
-     "h": 768,
-     "og": "1a25c9df2f981f049_lustica-14-og.jpg",
-     "full": "1a25c9df2f981f049_lustica-14-full.webp",
-     "wm": true,
-     "sketch": "1a25c9df2f981f049_lustica-14-sketch.json"
-    },
-    {
-     "file": "1a25c9e0ea9b36291_lustica-18.webp",
-     "widths": [
-      500,
-      800,
-      1080
-     ],
-     "w": 1376,
-     "h": 768,
-     "og": "1a25c9e0ea9b36291_lustica-18-og.jpg",
-     "full": "1a25c9e0ea9b36291_lustica-18-full.webp",
-     "wm": true,
-     "sketch": "1a25c9e0ea9b36291_lustica-18-sketch.json"
+     "sketch": "1a2606077bea0a869_stone-houses-lustica-14-sketch.json"
     }
    ],
    "location": "Luštica, Montenegro",
@@ -545,7 +534,7 @@
     [
      "note",
      396.4,
-     249.0,
+     249,
      167.7,
      [
       "кров од лима",
@@ -557,8 +546,8 @@
     [
      "note",
      711.5,
-     437.0,
-     124.0,
+     437,
+     124,
      [
       "дневни боравак",
       "стакло према базену"
@@ -581,7 +570,7 @@
     [
      "level",
      426.9,
-     561.0,
+     561,
      "− 0,60",
      "chalk"
     ]
@@ -1027,33 +1016,33 @@
    "annot": [
     [
      "axis",
-     318.0,
-     135.0,
-     520.0,
+     318,
+     135,
+     520,
      "А",
      "ink"
     ],
     [
      "axis",
-     680.0,
-     135.0,
-     520.0,
+     680,
+     135,
+     520,
      "Б",
      "ink"
     ],
     [
      "axis",
-     1180.0,
-     135.0,
-     520.0,
+     1180,
+     135,
+     520,
      "В",
      "ink"
     ],
     [
      "note",
-     430.0,
-     212.0,
-     125.0,
+     430,
+     212,
+     125,
      [
       "лим, стојећи преклоп",
       "тамна кутија"
@@ -1063,25 +1052,25 @@
     ],
     [
      "noterot",
-     735.0,
-     242.0,
-     150.0,
+     735,
+     242,
+     150,
      "бакарни опшав",
      "ink"
     ],
     [
      "noterot",
-     1168.0,
-     392.0,
-     200.0,
+     1168,
+     392,
+     200,
      "бетон, конзола",
      "ink"
     ],
     [
      "note",
-     1040.0,
-     285.0,
-     125.0,
+     1040,
+     285,
+     125,
      [
       "велики отвор,",
       "поглед ка селу"
@@ -1091,9 +1080,9 @@
     ],
     [
      "note",
-     260.0,
-     268.0,
-     195.0,
+     260,
+     268,
+     195,
      [
       "павиљон",
       "бетон"
@@ -1103,17 +1092,17 @@
     ],
     [
      "dimh",
-     795.0,
-     1180.0,
-     150.0,
+     795,
+     1180,
+     150,
      "~ 9,0",
      "ink"
     ],
     [
      "note",
-     250.0,
-     500.0,
-     575.0,
+     250,
+     500,
+     575,
      [
       "воћњак"
      ],
@@ -1122,9 +1111,9 @@
     ],
     [
      "note",
-     860.0,
-     612.0,
-     635.0,
+     860,
+     612,
+     635,
      [
       "шљунчана стаза"
      ],
@@ -1135,56 +1124,56 @@
      "line",
      [
       [
-       190.0,
-       132.0
+       190,
+       132
       ],
       [
-       193.0,
-       112.0
+       193,
+       112
       ],
       [
-       198.0,
-       112.0
+       198,
+       112
       ],
       [
-       201.0,
-       132.0
+       201,
+       132
       ],
       [
-       224.0,
-       132.0
+       224,
+       132
       ],
       [
-       227.0,
-       112.0
+       227,
+       112
       ],
       [
-       232.0,
-       112.0
+       232,
+       112
       ],
       [
-       235.0,
-       132.0
+       235,
+       132
       ],
       [
-       258.0,
-       132.0
+       258,
+       132
       ],
       [
-       261.0,
-       112.0
+       261,
+       112
       ],
       [
-       266.0,
-       112.0
+       266,
+       112
       ],
       [
-       269.0,
-       132.0
+       269,
+       132
       ],
       [
-       292.0,
-       132.0
+       292,
+       132
       ]
      ],
      "ink",
@@ -1193,8 +1182,8 @@
     ],
     [
      "text",
-     190.0,
-     152.0,
+     190,
+     152,
      [
       "детаљ преклопа"
      ],
@@ -2126,7 +2115,7 @@
     [
      "axis",
      424.9,
-     134.0,
+     134,
      248.2,
      "1",
      "ink"
@@ -2134,7 +2123,7 @@
     [
      "axis",
      555.9,
-     134.0,
+     134,
      248.2,
      "2",
      "ink"
@@ -2142,7 +2131,7 @@
     [
      "axis",
      689.9,
-     134.0,
+     134,
      248.2,
      "3",
      "ink"
@@ -2151,7 +2140,7 @@
      "note",
      516.2,
      198.5,
-     137.0,
+     137,
      [
       "лимени кров"
      ],
@@ -2174,7 +2163,7 @@
      "note",
      238.3,
      448.7,
-     548.0,
+     548,
      [
       "камени партер"
      ],
@@ -2231,11 +2220,11 @@
      "line",
      [
       [
-       814.0,
+       814,
        107.2
       ],
       [
-       814.0,
+       814,
        177.2
       ]
      ],
@@ -2247,11 +2236,11 @@
      "line",
      [
       [
-       810.0,
+       810,
        121.2
       ],
       [
-       818.0,
+       818,
        121.2
       ]
      ],
@@ -2263,11 +2252,11 @@
      "line",
      [
       [
-       827.0,
+       827,
        107.2
       ],
       [
-       827.0,
+       827,
        177.2
       ]
      ],
@@ -2279,11 +2268,11 @@
      "line",
      [
       [
-       823.0,
+       823,
        139.2
       ],
       [
-       831.0,
+       831,
        139.2
       ]
      ],
@@ -2295,11 +2284,11 @@
      "line",
      [
       [
-       840.0,
+       840,
        107.2
       ],
       [
-       840.0,
+       840,
        177.2
       ]
      ],
@@ -2311,11 +2300,11 @@
      "line",
      [
       [
-       836.0,
+       836,
        127.2
       ],
       [
-       844.0,
+       844,
        127.2
       ]
      ],
@@ -2327,11 +2316,11 @@
      "line",
      [
       [
-       853.0,
+       853,
        107.2
       ],
       [
-       853.0,
+       853,
        177.2
       ]
      ],
@@ -2343,11 +2332,11 @@
      "line",
      [
       [
-       849.0,
+       849,
        147.2
       ],
       [
-       857.0,
+       857,
        147.2
       ]
      ],
@@ -2359,11 +2348,11 @@
      "line",
      [
       [
-       866.0,
+       866,
        107.2
       ],
       [
-       866.0,
+       866,
        177.2
       ]
      ],
@@ -2375,11 +2364,11 @@
      "line",
      [
       [
-       862.0,
+       862,
        131.2
       ],
       [
-       870.0,
+       870,
        131.2
       ]
      ],
@@ -2391,11 +2380,11 @@
      "line",
      [
       [
-       879.0,
+       879,
        107.2
       ],
       [
-       879.0,
+       879,
        177.2
       ]
      ],
@@ -2407,11 +2396,11 @@
      "line",
      [
       [
-       875.0,
+       875,
        143.2
       ],
       [
-       883.0,
+       883,
        143.2
       ]
      ],
@@ -2423,11 +2412,11 @@
      "line",
      [
       [
-       892.0,
+       892,
        107.2
       ],
       [
-       892.0,
+       892,
        177.2
       ]
      ],
@@ -2439,11 +2428,11 @@
      "line",
      [
       [
-       888.0,
+       888,
        125.2
       ],
       [
-       896.0,
+       896,
        125.2
       ]
      ],
@@ -2455,11 +2444,11 @@
      "line",
      [
       [
-       905.0,
+       905,
        107.2
       ],
       [
-       905.0,
+       905,
        177.2
       ]
      ],
@@ -2471,11 +2460,11 @@
      "line",
      [
       [
-       901.0,
+       901,
        137.2
       ],
       [
-       909.0,
+       909,
        137.2
       ]
      ],
@@ -2487,11 +2476,11 @@
      "line",
      [
       [
-       814.0,
+       814,
        107.2
       ],
       [
-       905.0,
+       905,
        107.2
       ]
      ],
@@ -2503,11 +2492,11 @@
      "line",
      [
       [
-       814.0,
+       814,
        177.2
       ],
       [
-       905.0,
+       905,
        177.2
       ]
      ],
@@ -4013,7 +4002,7 @@
     [
      "axis",
      297.8,
-     134.0,
+     134,
      555.9,
      "А",
      "ink"
@@ -4021,7 +4010,7 @@
     [
      "axis",
      635.3,
-     134.0,
+     134,
      555.9,
      "Б",
      "ink"
@@ -4029,7 +4018,7 @@
     [
      "axis",
      977.8,
-     134.0,
+     134,
      555.9,
      "В",
      "chalk"
@@ -5873,7 +5862,7 @@
      "note",
      455.3,
      728.5,
-     765.0,
+     765,
      [
       "бетонска стаза"
      ],
@@ -6176,7 +6165,7 @@
      "note",
      1109.9,
      196.4,
-     111.0,
+     111,
      [
       "лагана завеса"
      ],
@@ -7654,8 +7643,8 @@
     ],
     [
      "dimh",
-     185.0,
-     1181.0,
+     185,
+     1181,
      186.4,
      "~ 3,6",
      "chalk"
@@ -7755,7 +7744,7 @@
     [
      "text",
      640.3,
-     153.0,
+     153,
      [
       "детаљ ламеле"
      ],
@@ -8350,7 +8339,7 @@
      "note",
      1067.2,
      412.6,
-     313.0,
+     313,
      [
       "ламперија, тамно дрво"
      ],
@@ -8380,11 +8369,11 @@
      "line",
      [
       [
-       996.0,
+       996,
        177.9
       ],
       [
-       996.0,
+       996,
        223.9
       ]
      ],
@@ -8396,11 +8385,11 @@
      "line",
      [
       [
-       1010.0,
+       1010,
        177.9
       ],
       [
-       1010.0,
+       1010,
        223.9
       ]
      ],
@@ -8412,11 +8401,11 @@
      "line",
      [
       [
-       1024.0,
+       1024,
        177.9
       ],
       [
-       1024.0,
+       1024,
        223.9
       ]
      ],
@@ -8428,11 +8417,11 @@
      "line",
      [
       [
-       1038.0,
+       1038,
        177.9
       ],
       [
-       1038.0,
+       1038,
        223.9
       ]
      ],
@@ -8444,23 +8433,23 @@
      "line",
      [
       [
-       996.0,
+       996,
        177.9
       ],
       [
-       1052.0,
+       1052,
        177.9
       ],
       [
-       1052.0,
+       1052,
        223.9
       ],
       [
-       996.0,
+       996,
        223.9
       ],
       [
-       996.0,
+       996,
        177.9
       ]
      ],
@@ -8472,11 +8461,11 @@
      "line",
      [
       [
-       1003.0,
+       1003,
        223.9
       ],
       [
-       1011.0,
+       1011,
        211.9
       ]
      ],
@@ -8488,11 +8477,11 @@
      "line",
      [
       [
-       1010.0,
+       1010,
        223.9
       ],
       [
-       1018.0,
+       1018,
        211.9
       ]
      ],
@@ -8504,11 +8493,11 @@
      "line",
      [
       [
-       1017.0,
+       1017,
        223.9
       ],
       [
-       1025.0,
+       1025,
        211.9
       ]
      ],
@@ -8520,11 +8509,11 @@
      "line",
      [
       [
-       1024.0,
+       1024,
        223.9
       ],
       [
-       1032.0,
+       1032,
        211.9
       ]
      ],
@@ -8536,11 +8525,11 @@
      "line",
      [
       [
-       1031.0,
+       1031,
        223.9
       ],
       [
-       1039.0,
+       1039,
        211.9
       ]
      ],
@@ -8552,11 +8541,11 @@
      "line",
      [
       [
-       1038.0,
+       1038,
        223.9
       ],
       [
-       1046.0,
+       1046,
        211.9
       ]
      ],
@@ -8568,11 +8557,11 @@
      "line",
      [
       [
-       1045.0,
+       1045,
        223.9
       ],
       [
-       1053.0,
+       1053,
        211.9
       ]
      ],
@@ -9004,7 +8993,7 @@
     [
      "note",
      1166.8,
-     249.0,
+     249,
      113.8,
      [
       "прозор, лагана завеса"

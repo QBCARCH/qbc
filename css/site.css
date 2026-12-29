@@ -608,6 +608,8 @@ body:has(.nav.is-hidden) .psub { top: var(--navh-s); }
   .pdraw__tabs { flex-wrap: nowrap; overflow-x: auto; margin: .8rem calc(var(--pad) * -1) 0; padding: 0 var(--pad) .4rem; scrollbar-width: none; }
   .pdraw__tabs button { white-space: nowrap; flex: none; }
   .pdraw__fig { width: 780px; max-width: none; }
+  /* 780px je samo za crtez koji se lista prstom; na pocetnoj crtez staje u sirinu ekrana */
+  .pdraw__fig.home-case { width: auto; max-width: 100%; }
   .pdraw__fig img { max-height: none; }
   .nav__links { gap: .8rem; }
   .nav__name { letter-spacing: .18em; }
@@ -629,7 +631,8 @@ body:has(.nav.is-hidden) .psub { top: var(--navh-s); }
   .svc__items { grid-column: 2; }
   .beliefs { grid-template-columns: 1fr 1fr; row-gap: 1.6rem; }
   .footer__top { grid-template-columns: 1fr; }
-  .footer__cols { grid-template-columns: 1fr 1fr; row-gap: 1.8rem; }
+  .footer__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.8rem; }
+  .footer__col a, .footer__col span { max-width: 100%; }
   .wgrid { grid-template-columns: 1fr; }
   .switch { display: none; }
   .wfilter .switch { display: inline-flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
@@ -650,6 +653,7 @@ body:has(.nav.is-hidden) .psub { top: var(--navh-s); }
   .pnext__text, .pnext .frame { grid-column: 1 / -1; }
   .pnext .frame { margin-top: 1.6rem; }
   .wide { height: clamp(200px, 36vh, 320px); }
+  .wide--full { height: auto; }
   .aintro__text { grid-column: 1 / -1; }
   .person:nth-of-type(n) { grid-column: 1 / span 8; }
   .person + .person { margin-top: 2.4rem; }

@@ -30,11 +30,7 @@
   },
   {
    "q": "Do you design interiors on their own?",
-   "a": "Yes. Apartments, restaurants, cafes and clinics are a regular part of our work. We design the layout, custom joinery, lighting and materials, and prepare drawings and renders that a contractor can use."
-  },
-  {
-   "q": "Which software do you use?",
-   "a": "We model in Rhino. Every building is checked in a precise 3D model, the plans, sections and elevations are taken from it and finished as technical drawings, and the renders come from the same model. Alongside that we develop our own pattern-based design tools."
+   "a": "Yes, an interior can be a separate project. We design the layout, custom joinery, lighting and materials, and prepare drawings and renders that a contractor can use."
   }
  ],
  "sr": [
@@ -68,11 +64,7 @@
   },
   {
    "q": "Da li radite i samo enterijer?",
-   "a": "Da. Stanovi, restorani, kafei i klinike redovan su deo našeg rada. Projektujemo raspored, stolariju po meri, osvetljenje i materijale, a pripremamo crteže i vizualizacije po kojima izvođač može da radi."
-  },
-  {
-   "q": "Koje programe koristite?",
-   "a": "Modelujemo u Rhino-u. Svaki objekat proveravamo u preciznom 3D modelu, iz njega uzimamo osnove, preseke i izglede koje dorađujemo kao tehničke crteže, a vizualizacije nastaju iz istog modela. Uz to razvijamo sopstvene alate za projektovanje zasnovano na paternima."
+   "a": "Da, enterijer može da bude zaseban projekat. Projektujemo raspored, stolariju po meri, osvetljenje i materijale, a pripremamo crteže i vizualizacije po kojima izvođač može da radi."
   }
  ]
 }

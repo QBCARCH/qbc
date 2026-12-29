@@ -145,14 +145,14 @@
       safe(() => sessionStorage.setItem('qbc-view', v));
     };
     btns.forEach((b) => b.addEventListener('click', () => set(b.dataset.view)));
-    // pretraga i filteri (vrsta, stanje) rade zajedno: projekat ostaje ako prolazi sve uslove
+    // pretraga i filter po vrsti rade zajedno: projekat ostaje ako prolazi sve uslove
     const input = $('[data-search]', host), empty = $('[data-empty]', host);
-    const f = { cat: '', st: '' };
+    const f = { cat: '' };
     const apply = () => {
       const q = input ? input.value.trim().toLowerCase().split(/\s+/).filter(Boolean) : [];
       let n = 0;
       $$('[data-q]', host).forEach((el) => {
-        const ok = q.every((t) => el.dataset.q.includes(t)) && (!f.cat || el.dataset.cat === f.cat) && (!f.st || el.dataset.st === f.st);
+        const ok = q.every((t) => el.dataset.q.includes(t)) && (!f.cat || el.dataset.cat === f.cat);
         el.classList.toggle('is-filtered', !ok);
         if (ok && el.classList.contains('wcard')) n++;
       });

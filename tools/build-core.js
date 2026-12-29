@@ -30,6 +30,10 @@ export const DYNAMIC_SOURCES = [
   'src/pages/sr/index.html',
   'src/pages/sr/our-work.html',
   'src/pages/sr/work.html',
+  // stranice usluga i vodici (src/landing.json): grade se i iz admina, jer prikazuju projekte
+  'src/landing.json',
+  'src/pages/landing.html',
+  'src/pages/sr/landing.html',
   'src/partials/sr/nav.html',
   'src/partials/sr/footer.html',
   // CSS i JS se citaju samo zbog verzije u adresi (?v=...), da pregledaci posle izmene odmah uzmu nov fajl
@@ -60,16 +64,16 @@ export const STATIC_SOURCES = [
 
 // naslovi i opisi po jeziku; 404 postoji samo na engleskom
 const STATIC_PAGES = [
-  { out: 'about.html', src: 'about', key: 'about',
-    en: ['About Us | QBCARCHITECTS, Architecture Studio in Belgrade', 'Founded in 2010 by architects Slavoljub and Vladica Ljubić. A Belgrade studio where every project starts with a pattern study and is resolved in a precise 3D model.'],
+  { out: 'about.html', src: 'about', key: 'about', crumb: { en: 'About', sr: 'O nama' },
+    en: ['About Us | QBCARCHITECTS, Architecture Studio in Belgrade', 'Founded in 2010 by architects Slavoljub and Vladica Ljubić. A Belgrade studio where every project starts with a pattern study and a precise 3D model.'],
     sr: ['O nama | QBCARCHITECTS, arhitektonski studio u Beogradu', 'Osnovali su ga 2010. arhitekte Slavoljub i Vladica Ljubić. Beogradski studio u kome svaki projekat počinje od paterna i razrađuje se u preciznom 3D modelu.'] },
-  { out: 'method.html', src: 'method', key: 'method',
+  { out: 'method.html', src: 'method', key: 'method', crumb: { en: 'Method', sr: 'Metod' },
     en: ['Method: Patterns Before Form | QBCARCHITECTS', 'How QBCARCHITECTS designs: a pattern study of the site and the brief before any form, shown step by step on the Event Center in Trnava.'],
     sr: ['Metod: paterni pre forme | QBCARCHITECTS', 'Kako projektuje QBCARCHITECTS: paterni lokacije i zadatka pre forme, korak po korak na primeru centra za događaje u Trnavi.'] },
-  { out: 'services.html', src: 'services', key: 'services',
-    en: ['Architecture & Interior Design Services in Belgrade | QBCARCHITECTS', 'Architecture, interior design and visualisation by QBCARCHITECTS, Belgrade: pattern-based concept, 3D design development, permit documentation and architectural supervision.'],
-    sr: ['Usluge arhitekture i dizajna enterijera u Beogradu | QBCARCHITECTS', 'Arhitektura, dizajn enterijera i vizualizacija, QBCARCHITECTS, Beograd: koncept zasnovan na paternima, razrada u 3D modelu, IDR, PGD i PZI, arhitektonski nadzor.'] },
-  { out: 'contact.html', src: 'contact', key: 'contact',
+  { out: 'services.html', src: 'services', key: 'services', crumb: { en: 'Services', sr: 'Usluge' },
+    en: ['Architecture & Interior Design Services, Belgrade | QBCARCHITECTS', 'Architecture, interior design and visualisation in Belgrade: concept, 3D design development, building permit documentation and site supervision.'],
+    sr: ['Arhitektura i dizajn enterijera, usluge, Beograd | QBCARCHITECTS', 'Usluge studija QBCARCHITECTS u Beogradu: koncept, razrada u 3D modelu, IDR, PGD i PZI, dizajn enterijera, vizualizacija i arhitektonski nadzor.'] },
+  { out: 'contact.html', src: 'contact', key: 'contact', crumb: { en: 'Contact', sr: 'Kontakt' },
     en: ['Contact QBCARCHITECTS | Start Your Project in Belgrade', 'Tell us about your site, brief and timeline. QBCARCHITECTS, Belgrade, replies personally to every inquiry.'],
     sr: ['Kontakt | QBCARCHITECTS, započnite projekat u Beogradu', 'Recite nam o parceli, zadatku i rokovima. QBCARCHITECTS iz Beograda lično odgovara na svaki upit.'] },
   { out: 'privacy-policy.html', src: 'privacy-policy', key: 'privacy',
@@ -213,8 +217,8 @@ const ogUrl = (im) => 'https://www.qbc.rs/' + (im.og ? `images/${encFile(im.og)}
 
 // lastmod samo kada je datum stvarno poznat (datum dodavanja projekta); inace ga izostavljamo.
 // Svaka adresa ima i alternativu na drugom jeziku (hreflang), kako trazilice povezuju en i sr.
-function sitemap(projects) {
-  const pages = ['index.html', 'our-work.html', 'method.html', 'about.html', 'services.html', 'contact.html', 'privacy-policy.html']
+function sitemap(projects, landing) {
+  const pages = ['index.html', 'our-work.html', 'method.html', 'about.html', 'services.html', 'contact.html', 'privacy-policy.html', ...landing.map((l) => l.file)]
     .map((u) => [u, '']).concat(projects.map((p) => [`work/${p.slug}.html`, /^\d{4}-\d{2}-\d{2}$/.test(p.added || '') ? p.added : '']));
   const url = (lang, u) => 'https://www.qbc.rs/' + (u === 'index.html' ? PRE[lang] : PRE[lang] + u);
   const rows = [];
@@ -227,20 +231,30 @@ function sitemap(projects) {
     rows.join('\n') + '\n</urlset>\n';
 }
 
-// strukturisani podaci za stranicu projekta: putanja (breadcrumb) i sam projekat
+const ldScript = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
+// putanja (breadcrumb) koju Google prikazuje umesto adrese: parovi [naziv, fajl]; pocetna se dodaje sama
+const crumbs = (lang, items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [[L[lang].home, ''], ...items].map(([name, file], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `https://www.qbc.rs/${PRE[lang]}${file}` })) });
+
+// autor i prava za slike projekta (Google Slike: "Image metadata"); adresa mora biti ista kao src slike na stranici
+function imagesLd(p, lang) {
+  const seen = new Set();
+  return [[p.hero, 2000], ...(p.gallery || []).map((g) => [g, 1600])].filter(([im]) => im && im.file && !seen.has(im.file) && seen.add(im.file)).map(([im, want]) => ({
+    '@type': 'ImageObject', contentUrl: imgUrl(im, 'https://www.qbc.rs/', want),
+    creator: { '@type': 'Organization', name: 'QBCARCHITECTS', url: 'https://www.qbc.rs/' }, creditText: 'QBCARCHITECTS', copyrightNotice: '© QBCARCHITECTS',
+    acquireLicensePage: `https://www.qbc.rs/${PRE[lang]}contact.html` }));
+}
+
+// strukturisani podaci za stranicu projekta: putanja (breadcrumb) i sam projekat sa slikama
 function projectLd(p, lang) {
-  const url = `https://www.qbc.rs/${PRE[lang]}work/${p.slug}.html`;
-  const ld = [
-    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-      { '@type': 'ListItem', position: 1, name: L[lang].home, item: 'https://www.qbc.rs/' + PRE[lang] },
-      { '@type': 'ListItem', position: 2, name: L[lang].work, item: `https://www.qbc.rs/${PRE[lang]}our-work.html` },
-      { '@type': 'ListItem', position: 3, name: p.title, item: url }] },
-    { '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.title, url, image: ogUrl(p.hero), inLanguage: lang,
-      dateCreated: p.year || undefined, description: metaDesc(p, lang), genre: tr(p, 'type', lang) || undefined,
+  const file = `work/${p.slug}.html`;
+  return ldScript([
+    crumbs(lang, [[L[lang].work, 'our-work.html'], [p.title, file]]),
+    { '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.title, url: `https://www.qbc.rs/${PRE[lang]}${file}`, thumbnailUrl: ogUrl(p.hero), image: imagesLd(p, lang), inLanguage: lang,
+      dateCreated: p.year || undefined, description: seoDesc(p, lang), genre: tr(p, 'type', lang) || undefined,
       ...(p.location ? { locationCreated: { '@type': 'Place', name: tr(p, 'location', lang) } } : {}),
       creator: { '@id': 'https://www.qbc.rs/#studio' } },
-  ];
-  return `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
+  ]);
 }
 
 // odnos sirine i visine naslovne slike: kartice imaju istu visinu, a sirinu po formatu slike
@@ -250,10 +264,9 @@ const ratio = (im) => (im && im.w && im.h ? Math.min(2.4, Math.max(0.6, im.w / i
 const altOf = (p, lang) => [p.title, ...String(tr(p, 'location', lang) || '').split(',').map((x) => x.trim()).filter((x) => x && !String(p.title).includes(x))].join(', ');
 const dataQ = (p, lang) => esc([p.title, p.year, tr(p, 'location', lang), tr(p, 'type', lang), ...(p.services || []).map((x) => svcName(x, lang))].filter(Boolean).join(' ').toLowerCase());
 
-// filteri na listi radova: vrsta (arhitektura / enterijer) i stanje (izvedeno / u izgradnji / projekat), iz engleskih polja
+// filter na listi radova: vrsta (arhitektura / enterijer), iz engleskog polja type
 const catOf = (p) => (/interior/i.test(p.type || '') ? 'int' : 'arch');
-const stOf = (p) => { const s = String(p.status || '').toLowerCase(); return s.startsWith('completed') ? 'built' : s.includes('under construction') ? 'build' : 'design'; };
-const dataF = (p) => `data-cat="${catOf(p)}" data-st="${stOf(p)}"`;
+const dataF = (p) => `data-cat="${catOf(p)}"`;
 
 function worksGrid(projects, lang, base, root) {
   return projects.map((p, i) =>
@@ -312,9 +325,9 @@ export const FORM_ACTION = 'https://formsubmit.co/b8a2bca0a5a296cd40c7a49d506027
 // kratak upit na dnu svake stranice (osim kontakta): vidljiv poziv, isti FormSubmit kao glavna forma
 const INQ = {
   en: { k: 'Start a project', h: 'Tell us about your project.', p: 'Share a few lines about your site and what you need. We reply personally.', name: 'Name *', email: 'Email *', msg: 'Your project *', send: 'Send inquiry',
-    alt: 'Or write to <a href="mailto:office@qbc.rs">office@qbc.rs</a>, call <a href="tel:+38163411066">+381 63 411 066</a>, or use the <a href="{BASE}contact.html">full inquiry form</a>.', subj: 'New inquiry from qbc.rs (short form)' },
+    alt: 'Or write to <a href="mailto:office@qbc.rs">office@qbc.rs</a>, call <a href="tel:+38163411066">+381 63 411 066</a>, message us on <a href="https://wa.me/38163411066" target="_blank" rel="noopener">WhatsApp</a>, or use the <a href="{BASE}contact.html">full inquiry form</a>.', subj: 'New inquiry from qbc.rs (short form)' },
   sr: { k: 'Započnite projekat', h: 'Recite nam o vašem projektu.', p: 'Napišite nekoliko redova o parceli i onome što vam treba. Lično odgovaramo.', name: 'Ime *', email: 'E-pošta *', msg: 'Vaš projekat *', send: 'Pošalji upit',
-    alt: 'Ili pišite na <a href="mailto:office@qbc.rs">office@qbc.rs</a>, pozovite <a href="tel:+38163411066">+381 63 411 066</a>, ili koristite <a href="{BASE}contact.html">kompletan obrazac</a>.', subj: 'Novi upit sa qbc.rs (kratki obrazac, srpski)' },
+    alt: 'Ili pišite na <a href="mailto:office@qbc.rs">office@qbc.rs</a>, pozovite <a href="tel:+38163411066">+381 63 411 066</a>, javite se na <a href="https://wa.me/38163411066" target="_blank" rel="noopener">WhatsApp</a>, ili koristite <a href="{BASE}contact.html">kompletan obrazac</a>.', subj: 'Novi upit sa qbc.rs (kratki obrazac, srpski)' },
 };
 function inquiryHtml(lang, path, base) {
   const t = INQ[lang];
@@ -446,6 +459,37 @@ function nextProject(p, projects, lang, depth) {
     `<div class="frame">${img(cover(nx), { root: depth, sizes: '(max-width: 900px) 100vw, 40vw', alt: '', want: 1080 })}</div></div></a>`;
 }
 
+// stranica usluge kojoj projekat pripada (veza u podacima projekta)
+const topicOf = (p) => (catOf(p) === 'int' ? 'interior-design.html' : /house|villa/i.test(p.type || '') ? 'houses-villas.html' : 'building-permits-serbia.html');
+function topicLink(p, landing, lang) {
+  const l = landing.find((x) => x.file === topicOf(p));
+  return l ? `<div><p class="label mute">${lang === 'sr' ? 'Više o usluzi' : 'About this service'}</p><p><a class="link" href="../${l.file}">${esc(l[lang].nav)}</a></p></div>` : '';
+}
+
+// ---------------------------------------------------------------- stranice usluga i vodici (src/landing.json)
+const LP = {
+  en: { service: 'Services', guide: 'Guide', work: 'Projects', faq: 'Questions', more: 'Read next', src: 'Sources', note: 'General information, December 2026. Rules change and every plot is different, so check your case before you decide.' },
+  sr: { service: 'Usluge', guide: 'Vodič', work: 'Projekti', faq: 'Pitanja', more: 'Pročitajte i', src: 'Izvori', note: 'Opšte informacije, decembar 2026. Propisi se menjaju, a svaka parcela je drugačija, pa pre odluke proverite svoj slučaj.' },
+};
+const lpHead = (k) => `<p class="label mute" data-reveal>${k} /</p>`;
+const lpLinks = (files, landing, lang) => `<ul class="lp__links">${files.map((f) => landing.find((x) => x.file === f)).filter(Boolean).map((l) => `<li><a class="btn" href="${l.file}"><span>${esc(l[lang].nav)}</span><span class="btn__arrow" aria-hidden="true">→</span></a></li>`).join('')}</ul>`;
+function landingBody(l, landing, projects, lang, root) {
+  const c = l[lang], t = LP[lang];
+  const cards = (l.projects || []).map((s) => projects.find((p) => p.slug === s)).filter(Boolean);
+  return `<section class="sec"><div class="wrap">` + c.sections.map((s) =>
+    `<div class="approach__item" data-reveal><h2 class="lp__title h3">${esc(s.h)}</h2><div class="lp__text">${s.p.map((x) => `<p class="body">${esc(x)}</p>`).join('')}` +
+    (s.list ? `<ul class="lp__list">${s.list.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '') + `</div></div>`).join('') + `</div></section>` +
+    (cards.length ? `<section><div class="wrap lp__head">${lpHead(t.work)}</div><div class="wgrid">${worksGrid(cards, lang, '', root)}</div></section>` : '') +
+    (c.faq && c.faq.length ? `<section class="sec lp__next"><div class="wrap">${lpHead(t.faq)}<div class="faq lp__faq">${faqHtml(c.faq)}</div></div></section>` : '') +
+    `<section class="sec lp__next"><div class="wrap">${lpHead(t.more)}${lpLinks(c.more || [], landing, lang)}` +
+    (l.sources ? `<p class="lp__src">${t.src}: ${l.sources.map((s) => `<a class="link" href="${s.url}" target="_blank" rel="noopener">${esc(s[lang])}</a>`).join('; ')}. ${t.note}</p>` : '') + `</div></section>`;
+}
+// na stranici Usluge: teme i vodici
+function guidesHtml(landing, lang) {
+  const t = LP[lang], col = (k, title) => `<div>${lpHead(title)}${lpLinks(landing.filter((l) => l.kind === k).map((l) => l.file), landing, lang)}</div>`;
+  return `<div class="lp__two">${col('service', lang === 'sr' ? 'Detaljnije' : 'In detail')}${col('guide', lang === 'sr' ? 'Vodiči' : 'Guides')}</div>`;
+}
+
 function facts(p, lang) {
   const row = (k, v) => (v ? `<div><p class="label mute">${k}</p><p>${esc(v)}</p></div>` : '');
   const t = L[lang];
@@ -471,16 +515,46 @@ function metaDesc(p, lang = 'en') {
   return (comma > 50 ? cut.slice(0, comma) : cut.replace(/\s+\S*$/, '')) + '.';
 }
 
-// strukturisani podaci o studiju: ista cinjenica ("Architect" sa uslugama i podrucjem rada) na svakoj stranici
-function orgLd(lang, services) {
+// naslov i opis za Google: polje seo ({title, desc}, za srpski sr.seo); bez njega naziv projekta i prve recenice opisa.
+// Stanje projekta (status) dodaje se samo, ako staje u 160 znakova, pa opis ne zastari kad se status promeni u adminu.
+const seoOf = (p, lang) => (lang === 'sr' ? (p.sr || {}).seo : p.seo) || {};
+const seoTitle = (p, lang) => `${seoOf(p, lang).title || p.title} | QBCARCHITECTS`;
+function seoDesc(p, lang) {
+  const d = seoOf(p, lang).desc;
+  if (!d) return metaDesc(p, lang);
+  const st = String((lang === 'sr' ? (p.sr || {}).status : p.status) || '').trim(), full = `${d} ${st}.`;
+  return st && full.length <= 160 ? full : d;
+}
+
+// llms.txt: kratak pregled sajta za AI asistente (engleski, sa vezama na obe jezicke verzije)
+function llmsTxt(projects, services, faq, landing) {
+  const u = 'https://www.qbc.rs/', flat = (s) => String(s).replace(/\s+/g, ' ').trim();
+  return [
+    '# QBCARCHITECTS', '',
+    '> Architecture and interior design studio in Belgrade, Serbia, founded in 2010 and led by architects Slavoljub Ljubić and Vladica Ljubić. The studio works at every scale, from a single interior to a town plan, and carries a project from concept to building permit documentation and site supervision.', '',
+    '- Location: Belgrade, Serbia', '- Languages: English, Serbian', '- Email: office@qbc.rs', '- Phone: +381 63 411 066', '',
+    '## Pages', '',
+    `- [Work](${u}our-work.html): all projects`, `- [Method](${u}method.html): how a project starts from a pattern study`, `- [Services](${u}services.html): scope of work, process and questions`,
+    `- [About](${u}about.html): the studio and its founders`, `- [Contact](${u}contact.html): inquiry form`, `- [Srpska verzija](${u}sr/): the whole site in Serbian`, '',
+    '## Topics and guides', '', ...landing.map((l) => `- [${l.en.h1}](${u}${l.file}): ${flat(l.en.desc)} [Srpski](${u}sr/${l.file})`), '',
+    '## Services', '', ...services.phases.map((ph) => `- ${flat(ph.title)}: ${flat(ph.text)}`), '',
+    '## Projects', '', ...projects.map((p) => `- [${p.title}](${u}work/${p.slug}.html) (${p.year}): ${flat(seoDesc(p, 'en'))} [Srpski](${u}sr/work/${p.slug}.html)`), '',
+    '## Questions', '', ...faq.flatMap((f) => [`### ${flat(f.q)}`, '', flat(f.a), '']),
+  ].join('\n').trim() + '\n';
+}
+
+// strukturisani podaci o studiju: iste cinjenice (usluge, podrucje rada, kontakt) na svakoj stranici.
+// Tip je ProfessionalService, jer "Architect" ne postoji na schema.org; jezici idu u contactPoint.
+function orgLd(lang, services, image) {
   const catalog = services.phases.map((ph) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: ph.title, description: ph.text } }));
-  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': ['Architect', 'ProfessionalService'], '@id': 'https://www.qbc.rs/#studio',
-    name: 'QBCARCHITECTS', alternateName: 'QBC Architects', url: 'https://www.qbc.rs/', logo: 'https://www.qbc.rs/assets/logo.png',
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': 'https://www.qbc.rs/#studio',
+    name: 'QBCARCHITECTS', alternateName: 'QBC Architects', url: 'https://www.qbc.rs/', logo: 'https://www.qbc.rs/assets/logo.png', image,
     email: 'office@qbc.rs', telephone: '+38163411066', foundingDate: '2010', slogan: 'Architecture, interiors and visualisation',
     founder: [{ '@type': 'Person', name: 'Slavoljub Ljubić', jobTitle: 'Architect', sameAs: ['https://www.linkedin.com/in/slavoljubic/'] }, { '@type': 'Person', name: 'Vladica Ljubić', jobTitle: 'Architect' }],
     address: { '@type': 'PostalAddress', addressLocality: 'Belgrade', addressCountry: 'RS' },
     areaServed: [{ '@type': 'Country', name: 'Serbia' }, { '@type': 'Country', name: 'Montenegro' }, { '@type': 'Place', name: 'Europe' }],
-    availableLanguage: ['en', 'sr'], knowsAbout: ['Architecture', 'Interior design', 'Architectural visualisation', 'Pattern-based design', 'Rhino 3D modeling', 'Feasibility studies', 'Building permits in Serbia'],
+    contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', email: 'office@qbc.rs', telephone: '+38163411066', availableLanguage: ['en', 'sr'] },
+    knowsAbout: ['Architecture', 'Interior design', 'Architectural visualisation', 'Pattern-based design', '3D modeling', 'Feasibility studies', 'Building permits in Serbia'],
     hasOfferCatalog: { '@type': 'OfferCatalog', name: lang === 'sr' ? 'Usluge' : 'Services', itemListElement: catalog },
     sameAs: ['https://www.instagram.com/qbcarchitects/', 'https://www.behance.net/qbcarchitects', 'https://www.pinterest.com/qbcarchitects'] })}</script>`;
 }
@@ -532,6 +606,7 @@ export function buildSite(data, sources, { all = false } = {}) {
   const ASSET_V = fingerprint(sources['css/site.css'], sources['js/site.js']);
   const out = {};
   const faq = JSON.parse(sources['src/faq.json']);
+  const landing = JSON.parse(sources['src/landing.json']);
 
   for (const lang of LANGS) {
     const pre = PRE[lang], t = L[lang];
@@ -542,19 +617,21 @@ export function buildSite(data, sources, { all = false } = {}) {
       const ROOT = '../'.repeat(depth + (lang === 'en' ? 0 : 1)), BASE = '../'.repeat(depth);
       const u = (l) => 'https://www.qbc.rs/' + (file === 'index.html' ? PRE[l] : PRE[l] + file);
       return {
-        LANG: lang, LOCALE: t.locale, ROOT, BASE, OG_IMAGE: ogDefault, LD: '', ORG_LD: orgLd(lang, services), CTA: t.cta, FORM_ACTION, ASSET_V,
+        LANG: lang, LOCALE: t.locale, ROOT, BASE, OG_IMAGE: ogDefault, LD: '', ORG_LD: orgLd(lang, services, ogDefault), CTA: t.cta, FORM_ACTION, ASSET_V,
         PATH: file === 'index.html' ? pre : own, LANG_URL: rel(own, other),
         HREFLANG: `<link rel="alternate" hreflang="en" href="${u('en')}"><link rel="alternate" hreflang="sr" href="${u('sr')}"><link rel="alternate" hreflang="x-default" href="${u('en')}">`,
-        SERVICES_LIST: servicesList(services), SERVICES_INTRO: esc(services.intro), PHASES: phases(services),
+        GUIDES: guidesHtml(landing, lang), SERVICES_LIST: servicesList(services), SERVICES_INTRO: esc(services.intro), PHASES: phases(services),
         FAQ_LIST: faqHtml(faq[lang]), INQUIRY: ['contact.html', 'privacy-policy.html'].includes(file) ? '' : inquiryHtml(lang, file === 'index.html' ? pre : own, BASE), COUNT: String(projects.length).padStart(2, '0'),
       };
     };
 
     const home = lang === 'en'
-      ? ['QBCARCHITECTS | Architecture & Interior Design Studio in Belgrade, Serbia', 'Belgrade architecture and interior design studio since 2010. Houses, apartments, clinics and hospitality spaces, designed from patterns, resolved in 3D and supervised on site.']
-      : ['QBCARCHITECTS | Arhitektonski studio i dizajn enterijera, Beograd', 'Arhitektonski studio iz Beograda od 2010. Kuće, stanovi, klinike i ugostiteljski prostori, projektovani od paterna, razrađeni u 3D modelu i nadzirani na gradilištu.'];
+      ? ['QBCARCHITECTS | Architecture & Interior Design Studio, Belgrade', 'Belgrade architecture and interior design studio since 2010. Every project starts from the place and the people, from concept to permits and supervision.']
+      : ['QBCARCHITECTS | Arhitektonski studio i dizajn enterijera, Beograd', 'Arhitektonski studio iz Beograda od 2010. Projekat počinje od mesta i ljudi, a vodimo ga od idejnog rešenja do građevinske dozvole i nadzora.'];
     out[`${pre}index.html`] = render('index', sources, {
       ...site('index.html'), key: 'home', TITLE: home[0], DESC: home[1],
+      // ime sajta u Google rezultatima
+      LD: ldScript({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': 'https://www.qbc.rs/#website', name: 'QBCARCHITECTS', alternateName: ['QBC Architects', 'qbc.rs'], url: 'https://www.qbc.rs/', inLanguage: ['en', 'sr'], publisher: { '@id': 'https://www.qbc.rs/#studio' } }),
       HERO_IMG: heroPicker(projects, homeHero, data.promo_days ?? 21, lang === 'en' ? '' : '../', lang),
       HERO_CREDIT: heroCredit(homeHero, ''),
       HOME_CASE: homeCase(projects, lang, lang === 'en' ? '' : '../'),
@@ -563,37 +640,50 @@ export function buildSite(data, sources, { all = false } = {}) {
       HOME_COUNT: num((data.home_count ?? 6) - 1),
     });
     const ow = lang === 'en'
-      ? ['Portfolio | Architecture and Interior Projects by QBCARCHITECTS', 'Selected houses, villas, apartments, hospitality and healthcare interiors by QBCARCHITECTS, Belgrade, in Serbia and abroad.']
-      : ['Portfolio | Projekti arhitekture i enterijera, QBCARCHITECTS', 'Izbor kuća, vila, stanova, ugostiteljskih i zdravstvenih enterijera studija QBCARCHITECTS iz Beograda, u Srbiji i inostranstvu.'];
+      ? ['Portfolio | Architecture and Interior Projects by QBCARCHITECTS', 'Selected architecture and interior projects by QBCARCHITECTS, an architecture studio from Belgrade, in Serbia and abroad.']
+      : ['Portfolio | Projekti arhitekture i enterijera, QBCARCHITECTS', 'Izabrani projekti arhitekture i enterijera studija QBCARCHITECTS iz Beograda, u Srbiji i inostranstvu.'];
     out[`${pre}our-work.html`] = render('our-work', sources, {
-      ...site('our-work.html'), key: 'works', TITLE: ow[0], DESC: ow[1],
+      ...site('our-work.html'), key: 'works', TITLE: ow[0], DESC: ow[1], LD: ldScript(crumbs(lang, [[L[lang].work, 'our-work.html']])),
       WORKS_GRID: worksGrid(projects, lang, '', lang === 'en' ? '' : '../'), WORKS_INDEX: worksIndex(projects, lang, '', lang === 'en' ? '' : '../'),
     });
     for (const p of projects) {
       const depth = lang === 'en' ? '../' : '../../';
       out[`${pre}work/${p.slug}.html`] = render('work', sources, {
         ...site(`work/${p.slug}.html`, 1), key: 'works',
-        TITLE: lang === 'en' ? `${p.title} | QBCARCHITECTS` : `${p.title} | QBCARCHITECTS`,
-        DESC: esc(metaDesc(p, lang)), OG_IMAGE: ogUrl(p.hero), LD: projectLd(p, lang),
-        TITLE_TEXT: esc(p.title), YEAR: esc(p.year), FACTS: facts(p, lang),
+        TITLE: esc(seoTitle(p, lang)),
+        DESC: esc(seoDesc(p, lang)), OG_IMAGE: ogUrl(p.hero), LD: projectLd(p, lang),
+        TITLE_TEXT: esc(p.title), YEAR: esc(p.year), FACTS: facts(p, lang) + topicLink(p, landing, lang),
         LOC_YEAR: esc([tr(p, 'location', lang), p.year].filter(Boolean).join(', ')),
         HERO_IMG: img(p.hero, { root: depth, sizes: '100vw', alt: altOf(p, lang), eager: true, want: 2000 }) + annotHtml(p),
         GAL_CLASS: p.dark ? ' pgal--dark' : '', DESCRIPTION: cleanRich(tr(p, 'description', lang)), GALLERY: gallery(p, lang, depth), DRAWINGS: drawingsHtml(p, lang, depth),
         NEXT: nextProject(p, projects, lang, depth), PREV: prevProject(p, projects, lang),
       });
     }
+    for (const l of landing) {
+      const c = l[lang], hp = projects.find((p) => p.slug === l.hero) || heroProject, root = lang === 'en' ? '' : '../';
+      const trail = [[LP[lang].service, 'services.html'], [c.nav, l.file]];
+      out[`${pre}${l.file}`] = render('landing', sources, {
+        ...site(l.file), key: 'services', TITLE: esc(c.title), DESC: esc(c.desc), OG_IMAGE: ogUrl(hp.hero),
+        LD: ldScript([crumbs(lang, trail), l.kind === 'guide'
+          ? { '@context': 'https://schema.org', '@type': 'Article', headline: c.h1, description: c.desc, image: ogUrl(hp.hero), inLanguage: lang, datePublished: l.date, dateModified: l.date,
+              mainEntityOfPage: `https://www.qbc.rs/${pre}${l.file}`, author: { '@type': 'Organization', name: 'QBCARCHITECTS', url: 'https://www.qbc.rs/' }, publisher: { '@id': 'https://www.qbc.rs/#studio' } }
+          : { '@context': 'https://schema.org', '@type': 'Service', name: c.h1, description: c.desc, url: `https://www.qbc.rs/${pre}${l.file}`, areaServed: ['Serbia', 'Montenegro'], provider: { '@id': 'https://www.qbc.rs/#studio' } }]),
+        LP_LABEL: LP[lang][l.kind], LP_H1: esc(c.h1), LP_LEAD: esc(c.lead), LP_IMG: img(cover(hp), { root, sizes: '100vw', alt: altOf(hp, lang), eager: true, want: 1600 }),
+        LP_BODY: landingBody(l, landing, projects, lang, root),
+      });
+    }
     if (all) {
       for (const pg of STATIC_PAGES) {
         out[`${pre}${pg.out}`] = render(pg.src, sources, {
           ...site(pg.out), key: pg.key, TITLE: esc(pg[lang][0]), DESC: esc(pg[lang][1]),
-          ...(pg.key === 'services' ? { LD: faqLd(faq[lang]) } : {}),
+          LD: (pg.crumb ? ldScript(crumbs(lang, [[pg.crumb[lang], pg.out]])) : '') + (pg.key === 'services' ? faqLd(faq[lang]) : ''),
         });
       }
     }
   }
   if (all) {
     out[NOT_FOUND.out] = render(NOT_FOUND.src, sources, {
-      LANG: 'en', LOCALE: 'en_US', ROOT: '/', BASE: '/', OG_IMAGE: ogDefault, ASSET_V, LD: '', ORG_LD: orgLd('en', JSON.parse(sources['src/services.json'])), CTA: L.en.cta,
+      LANG: 'en', LOCALE: 'en_US', ROOT: '/', BASE: '/', OG_IMAGE: ogDefault, ASSET_V, LD: '', ORG_LD: orgLd('en', JSON.parse(sources['src/services.json']), ogDefault), CTA: L.en.cta,
       INQUIRY: '', PATH: '404.html', LANG_URL: '/sr/', HREFLANG: '', key: 'none', TITLE: esc(NOT_FOUND.title), DESC: esc(NOT_FOUND.desc),
     });
   }
@@ -603,7 +693,8 @@ export function buildSite(data, sources, { all = false } = {}) {
       `<meta http-equiv="refresh" content="0; url=${p.slug}.html"><link rel="canonical" href="https://www.qbc.rs/${pre}work/${p.slug}.html">` +
       `<title>QBCARCHITECTS</title></head><body><a href="${p.slug}.html">${esc(p.title)}</a></body></html>\n`;
   }
-  out['sitemap.xml'] = sitemap(projects);
+  out['sitemap.xml'] = sitemap(projects, landing);
+  out['llms.txt'] = llmsTxt(projects, JSON.parse(sources['src/services.json']), faq.en, landing);
   out['robots.txt'] = 'User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: https://www.qbc.rs/sitemap.xml\n';
   // TITLE/DESC za dinamicke stranice su vec bezbedni tekstovi bez navodnika; escape radi svejedno
   for (const k of Object.keys(out)) out[k] = out[k].replace(/<title>([^<]*)<\/title>/, (m, t) => `<title>${t.includes('&amp;') ? t : esc(t)}</title>`);

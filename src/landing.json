@@ -1,0 +1,891 @@
+[
+ {
+  "file": "houses-villas.html",
+  "kind": "service",
+  "hero": "villas-divcibare-srb",
+  "projects": [
+   "villas-divcibare-srb",
+   "villa-dve-koracica-kosmaj",
+   "stone-houses-lustica",
+   "private-villa-bc-3721"
+  ],
+  "en": {
+   "nav": "Houses and villas",
+   "title": "House and Villa Design in Serbia | QBCARCHITECTS",
+   "desc": "Architects for houses and villas in Serbia and Montenegro: concept, 3D model, permit documentation and site supervision. Divčibare, Kosmaj, Luštica.",
+   "h1": "Houses and villas",
+   "lead": "We design houses for a particular plot and a particular family. The slope, the light, the view and the way you live decide the plan, and the form follows.",
+   "sections": [
+    {
+     "h": "It starts with the plot",
+     "p": [
+      "Before the first sketch we check what the planning rules allow and how the land behaves: where the sun comes from, how you arrive, where the wind and the neighbours are. On Kosmaj, two single-storey houses cover just over 20% of the plot, so the greenery stays the main thing on the property.",
+      "On a mountain site the slope is not a problem to be flattened. In Divčibare the main house uses it for a lower level with a spa zone that opens straight onto a terrace."
+     ]
+    },
+    {
+     "h": "New houses and old stone",
+     "p": [
+      "Most of our houses are new, but we also work with what is already there. On Luštica we keep two old stone houses with walls 60 to 70 cm thick and place a light glazed living room between them.",
+      "The material follows the place: Siberian larch and anthracite steel in the mountains, stone and clay tiles on the coast."
+     ]
+    },
+    {
+     "h": "What you get",
+     "p": [
+      "You can engage us for the whole path or for one phase."
+     ],
+     "list": [
+      "Concept with plans and renders, developed with you until it is settled",
+      "A precise 3D model, coordinated with the structural and services engineers",
+      "Permit documentation and detailed drawings a contractor can price and build from",
+      "Interior design, so the house and its rooms read as one",
+      "Site visits and answers to the contractor during construction"
+     ]
+    },
+    {
+     "h": "Cost in view",
+     "p": [
+      "We ask for a rough budget at the first conversation. It is not a test. It lets us tell you early when a decision, such as a large span or a basement in a slope, will cost more than it gives."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "I do not have a plot yet. Can I call you?",
+     "a": "Yes. It is often the best moment, because we can look at a plot with you before you buy it."
+    },
+    {
+     "q": "Do you build the house as well?",
+     "a": "No. We are architects, not a contractor. We prepare documents from which contractors can give comparable offers, and we can supervise the work on site."
+    }
+   ],
+   "more": [
+    "guide-plot-checklist.html",
+    "guide-choosing-architect.html",
+    "building-permits-serbia.html"
+   ]
+  },
+  "sr": {
+   "nav": "Kuće i vile",
+   "title": "Projektovanje kuća i vila po meri | QBCARCHITECTS",
+   "desc": "Arhitekti za kuće i vile u Srbiji i Crnoj Gori: idejno rešenje, 3D model, projekat za dozvolu i nadzor. Divčibare, Kosmaj, Luštica.",
+   "h1": "Kuće i vile",
+   "lead": "Kuću projektujemo za određenu parcelu i određenu porodicu. Nagib, svetlo, pogled i način na koji živite određuju osnovu, a forma dolazi iz nje.",
+   "sections": [
+    {
+     "h": "Počinje od placa",
+     "p": [
+      "Pre prve skice proveravamo šta planska pravila dozvoljavaju i kakav je teren: odakle dolazi sunce, kako se prilazi, gde su vetar i susedi. Na Kosmaju dve prizemne kuće zauzimaju nešto više od 20% parcele, pa je zelenilo i dalje glavno na imanju.",
+      "Na planini nagib nije problem koji treba poravnati. Na Divčibarama ga glavna kuća koristi za nižu etažu sa spa zonom, koja izlazi pravo na terasu."
+     ]
+    },
+    {
+     "h": "Nove kuće i stari kamen",
+     "p": [
+      "Većina naših kuća je nova, ali radimo i sa onim što već stoji. Na Luštici čuvamo dve stare kamene kuće sa zidovima od 60 do 70 cm, a između njih postavljamo lak zastakljen dnevni boravak.",
+      "Materijal ide uz mesto: sibirski ariš i čelik u boji antracita na planini, kamen i kanalica na moru."
+     ]
+    },
+    {
+     "h": "Šta dobijate",
+     "p": [
+      "Možete da nas angažujete za ceo put ili samo za jednu fazu."
+     ],
+     "list": [
+      "Idejno rešenje sa osnovama i vizualizacijama, koje sa vama doterujemo dok se ne usvoji",
+      "Precizan 3D model, usklađen sa projektantima konstrukcije i instalacija",
+      "Projekat za dozvolu i detaljne crteže po kojima izvođač može da da cenu i gradi",
+      "Enterijer, da kuća i njene prostorije budu jedna celina",
+      "Obilaske gradilišta i odgovore izvođaču tokom gradnje"
+     ]
+    },
+    {
+     "h": "Budžet na stolu",
+     "p": [
+      "Okvirni budžet pitamo već u prvom razgovoru. Tako možemo rano da kažemo kada će neka odluka, recimo veliki raspon ili ukopana etaža u nagibu, koštati više nego što donosi."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Još nemam plac. Da li ima smisla da se javim?",
+     "a": "Ima. To je često najbolji trenutak, jer plac možemo da pogledamo sa vama pre kupovine."
+    },
+    {
+     "q": "Da li i gradite kuću?",
+     "a": "Ne. Mi smo arhitekte, a ne izvođač. Pripremamo dokumentaciju po kojoj izvođači mogu da daju uporedive ponude, a na gradilištu možemo da vodimo nadzor."
+    }
+   ],
+   "more": [
+    "guide-plot-checklist.html",
+    "guide-choosing-architect.html",
+    "building-permits-serbia.html"
+   ]
+  }
+ },
+ {
+  "file": "interior-design.html",
+  "kind": "service",
+  "hero": "apartment-km-4-18",
+  "projects": [
+   "apartment-km-4-18",
+   "belgrade-waterfront-apartment-2-b-64",
+   "clinic-ztb",
+   "caffe-spass-belgrade"
+  ],
+  "en": {
+   "nav": "Interior design",
+   "title": "Interior Design in Belgrade | QBCARCHITECTS",
+   "desc": "Interior design in Belgrade and abroad: layout, custom joinery, lighting, materials, renders and the drawings a contractor can build from.",
+   "h1": "Interior design",
+   "lead": "We work out the layout first, then the joinery, the light and the materials. The space is made to fit the people who use it.",
+   "sections": [
+    {
+     "h": "Spaces to live in",
+     "p": [
+      "A good apartment often feels larger than it is because storage has its place. In a compact Belgrade apartment we built it into joinery that runs from wall to wall. In a family apartment, glass partitions in slim black frames separate the bedroom, the dressing area and a small study without taking away daylight.",
+      "We do not force one style. Some clients want oak and quiet colours, others want to keep the herringbone floor and the ceiling rosettes. Both are in our work."
+     ]
+    },
+    {
+     "h": "Spaces for work and guests",
+     "p": [
+      "In a clinic on Zlatibor the first impression is walnut, plants and soft light instead of white tiles and corridors. The treatment rooms still work for a full day: concealed storage, built-in counters, surfaces that are easy to clean.",
+      "In a cafe on Kralja Petra Street in Belgrade we kept the raw steel and concrete and added a mezzanine and a strong palette of red, black and white."
+     ]
+    },
+    {
+     "h": "What you get",
+     "p": [
+      "The scope is agreed in writing before work begins."
+     ],
+     "list": [
+      "Layout options and furniture plans",
+      "Renders made from a precise 3D model, so what you approve is what gets drawn",
+      "Drawings for custom joinery, lighting and floor and wall finishes",
+      "A list of materials and fittings",
+      "Supervision on site, if you want it"
+     ]
+    },
+    {
+     "h": "Working from a distance",
+     "p": [
+      "Interior design can be done entirely remotely. We need a survey or existing drawings, photographs and a video call or two. That is how we designed the interior of a cafe in Frankfurt am Main."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do you take on only an interior, without the building?",
+     "a": "Yes, an interior can be a separate project from start to finish."
+    },
+    {
+     "q": "When should I call you if the apartment is still being built?",
+     "a": "As early as possible. While walls and installations can still be moved, changes cost the least."
+    }
+   ],
+   "more": [
+    "guide-choosing-architect.html",
+    "houses-villas.html"
+   ]
+  },
+  "sr": {
+   "nav": "Enterijer",
+   "title": "Dizajn enterijera u Beogradu | QBCARCHITECTS",
+   "desc": "Dizajn enterijera u Beogradu i inostranstvu: raspored, stolarija po meri, osvetljenje, materijali, vizualizacije i crteži za izvođenje.",
+   "h1": "Dizajn enterijera",
+   "lead": "Prvo rešavamo raspored, a zatim stolariju, svetlo i materijale. Prostor pravimo po meri ljudi koji ga koriste.",
+   "sections": [
+    {
+     "h": "Prostori za život",
+     "p": [
+      "Dobar stan često deluje veći nego što jeste, jer odlaganje ima svoje mesto. U jednom kompaktnom beogradskom stanu ugradili smo ga u stolariju od zida do zida. U porodičnom stanu staklene pregrade u tankim crnim ramovima odvajaju spavaću sobu, garderober i malu radnu sobu, a dnevno svetlo ostaje.",
+      "Ne guramo jedan stil. Neko želi hrast i mirne boje, a neko da sačuva parket riblja kost i rozete na plafonu. Radili smo i jedno i drugo."
+     ]
+    },
+    {
+     "h": "Prostori za rad i goste",
+     "p": [
+      "U klinici na Zlatiboru prvi utisak su orah, biljke i meko svetlo, a ne bele pločice i hodnici. Ordinacije pri tom rade ceo dan: skriveni ormari, ugrađeni pultovi i površine koje se lako čiste.",
+      "U kafiću u Ulici kralja Petra u Beogradu ostavili smo sirov čelik i beton, a dodali mezanin i snažnu paletu crvene, crne i bele."
+     ]
+    },
+    {
+     "h": "Šta dobijate",
+     "p": [
+      "Obim posla dogovaramo pisano, pre početka."
+     ],
+     "list": [
+      "Varijante rasporeda i plan nameštaja",
+      "Vizualizacije iz preciznog 3D modela, pa je ono što odobrite isto ono što se crta",
+      "Crteže za stolariju po meri, osvetljenje i obrade podova i zidova",
+      "Spisak materijala i opreme",
+      "Nadzor na gradilištu, ako ga želite"
+     ]
+    },
+    {
+     "h": "Rad na daljinu",
+     "p": [
+      "Enterijer može da se uradi potpuno na daljinu. Potrebni su nam snimak postojećeg stanja ili crteži, fotografije i jedan do dva video razgovora. Tako smo projektovali i enterijer kafea u Frankfurtu na Majni."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Da li radite samo enterijer, bez objekta?",
+     "a": "Da, enterijer može da bude zaseban projekat od početka do kraja."
+    },
+    {
+     "q": "Stan je još u izgradnji. Kada da se javim?",
+     "a": "Što ranije. Dok zidovi i instalacije još mogu da se pomere, izmene najmanje koštaju."
+    }
+   ],
+   "more": [
+    "guide-choosing-architect.html",
+    "houses-villas.html"
+   ]
+  }
+ },
+ {
+  "file": "building-permits-serbia.html",
+  "kind": "service",
+  "hero": "trnava-25-51-1",
+  "projects": [
+   "trnava-25-51-1",
+   "villa-dve-koracica-kosmaj"
+  ],
+  "en": {
+   "nav": "Building permits",
+   "title": "Building Permit Documentation in Serbia | QBCARCHITECTS",
+   "desc": "Architects for building permits in Serbia: concept (IDR), location conditions, permit design (PGD), construction drawings (PZI) and the CEOP system.",
+   "h1": "Building permits in Serbia",
+   "lead": "We plan the permit from the first sketch. The rules shape the design early, instead of stopping it when it is already drawn.",
+   "sections": [
+    {
+     "h": "Which documents you need",
+     "p": [
+      "A building in Serbia goes through several design stages, each with its own purpose."
+     ],
+     "list": [
+      "IDR, the concept design, is submitted to obtain the location conditions",
+      "Location conditions say what may be built on the plot and how it is connected to utilities",
+      "PGD, the design for the building permit, must pass a technical control carried out by a different company",
+      "PZI, the construction design, holds the details from which the building is made"
+     ]
+    },
+    {
+     "h": "What we do",
+     "p": [
+      "We prepare the architectural design, coordinate the engineers for structure and services, and follow the application through CEOP, the national system for electronic permits. When an authority asks for a correction, we answer it.",
+      "Our project for two villas on Kosmaj has its permit, and the event center in Trnava is in the procedure now."
+     ]
+    },
+    {
+     "h": "What slows a permit down",
+     "p": [
+      "The legal deadlines are short. Time is usually lost elsewhere: an unresolved title, access that is not a public road, a missing utility connection or a design that ignores a planning rule. We check those points before we design, not after."
+     ]
+    },
+    {
+     "h": "If a permit was refused",
+     "p": [
+      "Send us the decision and the drawings. We read what the authority objected to and tell you whether the design can be corrected or whether the plot itself has a limit."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Is a construction design (PZI) needed for a house?",
+     "a": "It depends on the type of building and on the by-law that regulates technical documentation. We tell you for your case. In practice detailed drawings pay off on every house, because the contractor does not have to guess."
+    },
+    {
+     "q": "Do you legalise existing buildings?",
+     "a": "Send us the documents you have. We will tell you honestly whether we can help or who can."
+    }
+   ],
+   "more": [
+    "guide-permit-steps.html",
+    "guide-plot-checklist.html",
+    "build-in-serbia-from-abroad.html"
+   ],
+   "sources": [
+    {
+     "en": "Law on Planning and Construction, consolidated text up to Official Gazette 80/2026",
+     "sr": "Zakon o planiranju i izgradnji, prečišćen tekst zaključno sa Sl. glasnikom RS 80/2026",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    }
+   ]
+  },
+  "sr": {
+   "nav": "Građevinske dozvole",
+   "title": "Projekat za građevinsku dozvolu, IDR i PGD | QBCARCHITECTS",
+   "desc": "Idejno rešenje (IDR), lokacijski uslovi, projekat za građevinsku dozvolu (PGD), projekat za izvođenje (PZI) i vođenje postupka kroz CEOP.",
+   "h1": "Građevinske dozvole",
+   "lead": "Dozvolu planiramo od prve skice. Propisi tako oblikuju projekat na vreme, umesto da ga zaustave kad je već nacrtan.",
+   "sections": [
+    {
+     "h": "Koja dokumentacija vam treba",
+     "p": [
+      "Objekat u Srbiji prolazi kroz nekoliko faza projekta, a svaka ima svoju svrhu."
+     ],
+     "list": [
+      "IDR, idejno rešenje, predaje se da bi se dobili lokacijski uslovi",
+      "Lokacijski uslovi kažu šta na parceli sme da se gradi i kako se objekat priključuje na infrastrukturu",
+      "PGD, projekat za građevinsku dozvolu, mora da prođe tehničku kontrolu koju radi druga firma",
+      "PZI, projekat za izvođenje, sadrži detalje po kojima se objekat gradi"
+     ]
+    },
+    {
+     "h": "Šta mi radimo",
+     "p": [
+      "Radimo projekat arhitekture, usklađujemo projektante konstrukcije i instalacija i pratimo predmet kroz CEOP, sistem za elektronsko izdavanje dozvola. Kad nadležni organ traži ispravku, mi na nju odgovaramo.",
+      "Projekat dve vile na Kosmaju ima građevinsku dozvolu, a centar za događaje u Trnavi je upravo u postupku."
+     ]
+    },
+    {
+     "h": "Šta usporava dozvolu",
+     "p": [
+      "Zakonski rokovi su kratki. Vreme se obično gubi na drugom mestu: nerešeno vlasništvo, prilaz koji nije javni put, priključak koji ne postoji ili projekat koji ne poštuje neko plansko pravilo. Te stavke proveravamo pre projektovanja, a ne posle."
+     ]
+    },
+    {
+     "h": "Ako ste odbijeni",
+     "p": [
+      "Pošaljite nam rešenje i crteže. Pročitaćemo šta je organ zamerio i reći vam da li projekat može da se ispravi ili ograničenje dolazi od same parcele."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Da li je za kuću obavezan projekat za izvođenje (PZI)?",
+     "a": "Zavisi od vrste objekta i pravilnika koji uređuje tehničku dokumentaciju, a za vaš slučaj ćemo vam reći tačno. U praksi se detaljni crteži isplate na svakoj kući, jer izvođač ne mora da nagađa."
+    },
+    {
+     "q": "Da li radite ozakonjenje postojećih objekata?",
+     "a": "Pošaljite nam dokumenta koja imate. Reći ćemo vam otvoreno da li možemo da pomognemo ili ko može."
+    }
+   ],
+   "more": [
+    "guide-permit-steps.html",
+    "guide-plot-checklist.html",
+    "build-in-serbia-from-abroad.html"
+   ],
+   "sources": [
+    {
+     "en": "Law on Planning and Construction, consolidated text up to Official Gazette 80/2026",
+     "sr": "Zakon o planiranju i izgradnji, prečišćen tekst zaključno sa Sl. glasnikom RS 80/2026",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    }
+   ]
+  }
+ },
+ {
+  "file": "build-in-serbia-from-abroad.html",
+  "kind": "service",
+  "hero": "villa-dve-koracica-kosmaj",
+  "projects": [
+   "villa-dve-koracica-kosmaj",
+   "villas-divcibare-srb"
+  ],
+  "en": {
+   "nav": "Building from abroad",
+   "title": "Building a House in Serbia from Abroad | QBCARCHITECTS",
+   "desc": "You live abroad and want to build in Serbia? We check the plot, design the house, run the permit procedure and report from the site, in English.",
+   "h1": "Building in Serbia from abroad",
+   "lead": "You live elsewhere and want a house in Serbia. We are your eyes on the plot, your architect and your contact with the authorities.",
+   "sections": [
+    {
+     "h": "Before you buy the plot",
+     "p": [
+      "Send us the municipality and the number of the cadastral parcel. We check what the plan allows and what is missing, such as road access or a water connection. Ownership and encumbrances should be checked by a lawyer, and we can tell you what to ask."
+     ]
+    },
+    {
+     "h": "Design by video call",
+     "p": [
+      "The concept, the interior and the renders can be done entirely remotely, in English or Serbian. You see the house in 3D and comment on it before anything is final. Because drawings and renders come from the same model, the pictures match what will be built."
+     ]
+    },
+    {
+     "h": "The permit, without your trips",
+     "p": [
+      "Applications in Serbia are submitted electronically, through CEOP. With your authorisation we prepare the documents, submit them and follow the case. You get a short report when something changes, in plain words."
+     ]
+    },
+    {
+     "h": "While it is being built",
+     "p": [
+      "The investor is required to provide professional supervision during construction. We can also visit the site as your architects, answer the contractor and send you photographs and notes. We do not build, so we have no reason to defend the contractor."
+     ]
+    },
+    {
+     "h": "What to send first",
+     "p": [
+      "Do not wait until you have everything."
+     ],
+     "list": [
+      "Location of the plot, or the area you are looking at",
+      "What you want to build and for whom",
+      "A rough budget",
+      "When you would like to start"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Do I have to come to Serbia?",
+     "a": "Not for the design. Some steps, such as buying land or signing before a notary, may need you in person or a person you authorise. We tell you in advance when that is the case."
+    },
+    {
+     "q": "Can a foreign citizen build in Serbia?",
+     "a": "The right to own land depends on your citizenship and on the type of land, so check it with a lawyer before buying. Once the ownership is clear, the design and permit procedure are the same."
+    }
+   ],
+   "more": [
+    "guide-plot-checklist.html",
+    "guide-permit-steps.html",
+    "houses-villas.html"
+   ],
+   "sources": [
+    {
+     "en": "Law on Planning and Construction, consolidated text up to Official Gazette 80/2026",
+     "sr": "Zakon o planiranju i izgradnji, prečišćen tekst zaključno sa Sl. glasnikom RS 80/2026",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    }
+   ]
+  },
+  "sr": {
+   "nav": "Gradnja iz inostranstva",
+   "title": "Gradnja kuće u Srbiji iz inostranstva | QBCARCHITECTS",
+   "desc": "Živite u inostranstvu, a želite kuću u Srbiji? Proveravamo plac, projektujemo na daljinu, vodimo dozvolu i javljamo šta se dešava na gradilištu.",
+   "h1": "Gradnja u Srbiji iz inostranstva",
+   "lead": "Živite negde drugde, a želite kuću u Srbiji. Mi smo vaše oči na placu, vaš arhitekta i vaša veza sa opštinom.",
+   "sections": [
+    {
+     "h": "Pre kupovine placa",
+     "p": [
+      "Pošaljite nam opštinu i broj katastarske parcele. Proveravamo šta plan dozvoljava i šta nedostaje, na primer pristup sa puta ili priključak na vodu. Vlasništvo i terete treba da proveri advokat, a mi ćemo vam reći šta da ga pitate."
+     ]
+    },
+    {
+     "h": "Projekat preko video poziva",
+     "p": [
+      "Idejno rešenje, enterijer i vizualizacije mogu da se urade potpuno na daljinu, na srpskom ili engleskom. Kuću vidite u 3D i date primedbe pre nego što bilo šta postane konačno. Crteži i slike nastaju iz istog modela, pa se slažu sa onim što će biti sagrađeno."
+     ]
+    },
+    {
+     "h": "Dozvola bez vaših dolazaka",
+     "p": [
+      "Zahtevi se u Srbiji podnose elektronski, kroz CEOP. Uz vaše ovlašćenje pripremamo dokumentaciju, predajemo je i pratimo predmet. Kad se nešto promeni, dobijate kratak izveštaj, običnim rečima."
+     ]
+    },
+    {
+     "h": "Dok se gradi",
+     "p": [
+      "Investitor je po zakonu dužan da obezbedi stručni nadzor tokom gradnje. Uz to možemo da obilazimo gradilište kao vaše arhitekte, odgovaramo izvođaču i šaljemo vam fotografije i beleške. Mi ne gradimo, pa nemamo razlog da branimo izvođača."
+     ]
+    },
+    {
+     "h": "Šta prvo da pošaljete",
+     "p": [
+      "Ne čekajte da skupite sve."
+     ],
+     "list": [
+      "Lokaciju placa ili kraj u kome ga tražite",
+      "Šta želite da gradite i za koga",
+      "Okvirni budžet",
+      "Kada biste želeli da počnete"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Da li moram da dolazim u Srbiju?",
+     "a": "Zbog projekta ne. Za neke korake, kao što su kupovina zemljišta ili overa kod notara, može biti potrebno da dođete vi ili osoba koju ovlastite. Unapred vam kažemo kada je tako."
+    },
+    {
+     "q": "Kako izgleda saradnja iz dana u dan?",
+     "a": "Dogovaramo video razgovore u vreme koje vama odgovara, a između njih šaljemo crteže i kratka objašnjenja. Važne odluke uvek ostaju zapisane."
+    }
+   ],
+   "more": [
+    "guide-plot-checklist.html",
+    "guide-permit-steps.html",
+    "houses-villas.html"
+   ],
+   "sources": [
+    {
+     "en": "Law on Planning and Construction, consolidated text up to Official Gazette 80/2026",
+     "sr": "Zakon o planiranju i izgradnji, prečišćen tekst zaključno sa Sl. glasnikom RS 80/2026",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    }
+   ]
+  }
+ },
+ {
+  "file": "guide-plot-checklist.html",
+  "kind": "guide",
+  "hero": "villa-dve-koracica-kosmaj",
+  "projects": [],
+  "en": {
+   "nav": "What to check before buying a plot",
+   "title": "Buying a Plot in Serbia: What to Check | QBCARCHITECTS",
+   "desc": "Planning rules, plot coverage, access, utilities, slope and ownership: what an architect checks before you buy building land in Serbia.",
+   "h1": "What to check before buying a plot",
+   "lead": "Most expensive mistakes on a house are made before the design begins, when the plot is bought. These are the questions we ask first.",
+   "sections": [
+    {
+     "h": "1. May a house be built there",
+     "p": [
+      "Ask the municipality for the information on location (informacija o lokaciji). It states the possibilities and limits of building on the parcel, according to the plan in force. By law it is issued within eight days of the request, for a fee.",
+      "An advertisement that says \"building plot\" is not proof of anything."
+     ]
+    },
+    {
+     "h": "2. How much may be built",
+     "p": [
+      "The plan sets the plot coverage, the height and the distance from the street and the neighbours. An example: on a plot of 800 m² with a permitted coverage of 30%, the building may cover at most 240 m² of ground. If the setbacks leave a narrow strip, the real house will be smaller."
+     ]
+    },
+    {
+     "h": "3. How you get in",
+     "p": [
+      "The plot needs access to a public road. A path across a neighbour's land is not the same, even if everybody has used it for thirty years. Check it in the cadastre, not in the field."
+     ]
+    },
+    {
+     "h": "4. Water, electricity, sewage",
+     "p": [
+      "Ask where the nearest connection is, not only whether it exists. In a weekend settlement a line can be a few hundred metres away, and that cost belongs to the price of the plot."
+     ]
+    },
+    {
+     "h": "5. Slope, soil and sun",
+     "p": [
+      "A slope can give a beautiful house and a more expensive foundation. Look at the plot after rain, and look at it in winter, when the sun is low. A steep north slope will have less light than you saw on an afternoon in June."
+     ]
+    },
+    {
+     "h": "6. Who the owner is",
+     "p": [
+      "The title deed shows owners, shares and encumbrances. That is a job for a lawyer, before you pay a deposit."
+     ]
+    }
+   ],
+   "faq": [],
+   "more": [
+    "houses-villas.html",
+    "guide-permit-steps.html",
+    "build-in-serbia-from-abroad.html"
+   ],
+   "sources": [
+    {
+     "en": "Law on Planning and Construction, consolidated text up to Official Gazette 80/2026",
+     "sr": "Zakon o planiranju i izgradnji, prečišćen tekst zaključno sa Sl. glasnikom RS 80/2026",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    }
+   ]
+  },
+  "sr": {
+   "nav": "Šta proveriti pre kupovine placa",
+   "title": "Šta proveriti pre kupovine placa za kuću | QBCARCHITECTS",
+   "desc": "Informacija o lokaciji, indeks zauzetosti, pristup, priključci, nagib i vlasništvo: šta arhitekta proverava pre nego što kupite plac za kuću.",
+   "h1": "Šta proveriti pre kupovine placa",
+   "lead": "Najskuplje greške na kući prave se pre projekta, u trenutku kad se kupuje plac. Ovo su pitanja koja mi prvo postavljamo.",
+   "sections": [
+    {
+     "h": "1. Da li tu sme da se gradi kuća",
+     "p": [
+      "U opštini zatražite informaciju o lokaciji. Ona sadrži podatke o mogućnostima i ograničenjima gradnje na parceli, prema planu koji važi. Po zakonu se izdaje u roku od osam dana od zahteva, uz naknadu troškova.",
+      "Oglas u kome piše \"građevinski plac\" nije dokaz ni za šta."
+     ]
+    },
+    {
+     "h": "2. Koliko sme da se gradi",
+     "p": [
+      "Plan određuje indeks zauzetosti, visinu i rastojanje od ulice i suseda. Primer: na placu od 800 m² sa dozvoljenom zauzetošću od 30%, objekat sme da pokrije najviše 240 m² zemlje. Ako rastojanja od međa ostave uzan pojas, stvarna kuća će biti manja."
+     ]
+    },
+    {
+     "h": "3. Kako se ulazi",
+     "p": [
+      "Parcela mora da ima pristup javnom putu. Staza preko susedove zemlje nije isto, čak i ako njome svi prolaze trideset godina. To se proverava u katastru, a ne na terenu."
+     ]
+    },
+    {
+     "h": "4. Voda, struja, kanalizacija",
+     "p": [
+      "Pitajte gde je najbliži priključak, a ne samo da li postoji. U vikend naselju mreža može da bude nekoliko stotina metara dalje, a taj trošak pripada ceni placa."
+     ]
+    },
+    {
+     "h": "5. Nagib, tlo i sunce",
+     "p": [
+      "Nagib može da donese lepu kuću i skuplje temelje. Pogledajte plac posle kiše, a pogledajte ga i zimi, kad je sunce nisko. Strma severna padina imaće manje svetla nego što ste videli jednog popodneva u junu."
+     ]
+    },
+    {
+     "h": "6. Čiji je",
+     "p": [
+      "List nepokretnosti pokazuje vlasnike, udele i terete. To je posao za advokata, i to pre kapare."
+     ]
+    }
+   ],
+   "faq": [],
+   "more": [
+    "houses-villas.html",
+    "guide-permit-steps.html",
+    "build-in-serbia-from-abroad.html"
+   ],
+   "sources": [
+    {
+     "en": "Law on Planning and Construction, consolidated text up to Official Gazette 80/2026",
+     "sr": "Zakon o planiranju i izgradnji, prečišćen tekst zaključno sa Sl. glasnikom RS 80/2026",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    }
+   ]
+  },
+  "date": "2026-12-29"
+ },
+ {
+  "file": "guide-permit-steps.html",
+  "kind": "guide",
+  "hero": "trnava-25-51-1",
+  "projects": [],
+  "en": {
+   "nav": "How long a building permit takes",
+   "title": "How Long Does a Building Permit Take in Serbia? | QBCARCHITECTS",
+   "desc": "Steps and legal deadlines for a building permit in Serbia: location conditions, permit design, technical control, five working days for the decision.",
+   "h1": "How long a building permit takes",
+   "lead": "By law the permit itself is issued within five working days. The months go into everything that has to be ready before that.",
+   "sections": [
+    {
+     "h": "1. Concept design",
+     "p": [
+      "The concept design (IDR) shows what you want to build and serves to obtain the location conditions. With us it usually takes several weeks, because this is when the house is really decided."
+     ]
+    },
+    {
+     "h": "2. Location conditions",
+     "p": [
+      "The authority has five working days to forward the request to the utility companies and other bodies. They have 15 days to answer, or 30 days for larger buildings under the competence of the ministry. After the last answer arrives, the conditions are issued within five working days.",
+      "When everybody keeps to the deadline, that is about a month. The conditions are valid for two years."
+     ]
+    },
+    {
+     "h": "3. Design for the permit",
+     "p": [
+      "The design for the building permit (PGD) covers architecture, structure and services. It must pass a technical control, which may not be done by the people who made the design. Count on a few months for the whole set of documents, depending on the building."
+     ]
+    },
+    {
+     "h": "4. The application",
+     "p": [
+      "The application goes through CEOP, electronically. The permit is issued within five working days of the application. Since the amendments published in Official Gazette 80/2026, consent to a construction waste management plan is also attached."
+     ]
+    },
+    {
+     "h": "5. Start of works",
+     "p": [
+      "The start of works is registered before construction begins, with proof that the land development contribution has been settled. If works are not registered within three years of the permit becoming final, the permit expires.",
+      "There is also a limit of five years for obtaining the use permit. It does not apply to family houses which the investor builds for their own housing needs."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Can the procedure be faster?",
+     "a": "The deadlines of the authorities cannot be shortened, but the number of returns can. A complete application with a design that follows the plan is the fastest way."
+    }
+   ],
+   "more": [
+    "building-permits-serbia.html",
+    "guide-plot-checklist.html",
+    "guide-choosing-architect.html"
+   ],
+   "sources": [
+    {
+     "en": "Law on Planning and Construction, consolidated text up to Official Gazette 80/2026",
+     "sr": "Zakon o planiranju i izgradnji, prečišćen tekst zaključno sa Sl. glasnikom RS 80/2026",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    }
+   ]
+  },
+  "sr": {
+   "nav": "Koliko traje građevinska dozvola",
+   "title": "Koliko traje građevinska dozvola: koraci i rokovi | QBCARCHITECTS",
+   "desc": "Koraci i zakonski rokovi do građevinske dozvole: idejno rešenje, lokacijski uslovi, PGD, tehnička kontrola i pet radnih dana za rešenje.",
+   "h1": "Koliko traje građevinska dozvola",
+   "lead": "Samo rešenje se po zakonu izdaje za pet radnih dana. Meseci odu na sve što mora da bude spremno pre toga.",
+   "sections": [
+    {
+     "h": "1. Idejno rešenje",
+     "p": [
+      "Idejno rešenje (IDR) pokazuje šta želite da gradite i služi da se dobiju lokacijski uslovi. Kod nas obično traje nekoliko nedelja, jer se tada kuća zaista i odlučuje."
+     ]
+    },
+    {
+     "h": "2. Lokacijski uslovi",
+     "p": [
+      "Nadležni organ ima pet radnih dana da zahtev prosledi elektrodistribuciji, vodovodu i drugim imaocima javnih ovlašćenja. Oni imaju 15 dana da odgovore, a 30 dana za veće objekte iz nadležnosti ministarstva. Kad stigne i poslednji odgovor, uslovi se izdaju u roku od pet radnih dana.",
+      "Ako se svi drže roka, to je oko mesec dana. Lokacijski uslovi važe dve godine."
+     ]
+    },
+    {
+     "h": "3. Projekat za dozvolu",
+     "p": [
+      "Projekat za građevinsku dozvolu (PGD) obuhvata arhitekturu, konstrukciju i instalacije. Mora da prođe tehničku kontrolu, koju ne mogu da rade oni koji su projekat izradili. Za celu dokumentaciju računajte na nekoliko meseci, u zavisnosti od objekta."
+     ]
+    },
+    {
+     "h": "4. Zahtev",
+     "p": [
+      "Zahtev se podnosi elektronski, kroz CEOP. Dozvola se izdaje u roku od pet radnih dana od podnošenja zahteva. Od izmena objavljenih u Sl. glasniku RS 80/2026 prilaže se i saglasnost na plan upravljanja otpadom od građenja i rušenja."
+     ]
+    },
+    {
+     "h": "5. Početak radova",
+     "p": [
+      "Radovi se prijavljuju pre početka gradnje, uz dokaz da je regulisan doprinos za uređivanje građevinskog zemljišta. Ako se ne prijave u roku od tri godine od pravnosnažnosti, dozvola prestaje da važi.",
+      "Postoji i rok od pet godina za upotrebnu dozvolu. On ne važi za porodične stambene zgrade koje investitor gradi za svoje stambene potrebe."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Može li postupak da bude brži?",
+     "a": "Rokovi organa ne mogu da se skrate, ali broj vraćanja predmeta može. Najbrži put je potpun zahtev i projekat koji poštuje plan."
+    }
+   ],
+   "more": [
+    "building-permits-serbia.html",
+    "guide-plot-checklist.html",
+    "guide-choosing-architect.html"
+   ],
+   "sources": [
+    {
+     "en": "Law on Planning and Construction, consolidated text up to Official Gazette 80/2026",
+     "sr": "Zakon o planiranju i izgradnji, prečišćen tekst zaključno sa Sl. glasnikom RS 80/2026",
+     "url": "https://www.paragraf.rs/propisi/zakon_o_planiranju_i_izgradnji.html"
+    }
+   ]
+  },
+  "date": "2026-12-29"
+ },
+ {
+  "file": "guide-choosing-architect.html",
+  "kind": "guide",
+  "hero": "villas-divcibare-srb",
+  "projects": [],
+  "en": {
+   "nav": "How to choose an architect",
+   "title": "How to Choose an Architect | QBCARCHITECTS",
+   "desc": "What a good architect brings to a building, what to ask at the first meeting and how to recognise a studio that will stay with you to the end.",
+   "h1": "How to choose an architect",
+   "lead": "You will live with the decisions made on paper for decades. Choose the person who makes them well.",
+   "sections": [
+    {
+     "h": "What an architect really gives",
+     "p": [
+      "Drawings are only the visible part. The value is in decisions made on time: where the house stands, where the light enters, which wall is not needed, what will be hard to maintain in ten years. A decision like that cannot be added later on the site.",
+      "A good plan is felt every day. You arrive easily, you find a quiet corner, the kitchen is where people already gather."
+     ]
+    },
+    {
+     "h": "Look at the thinking, not only at the pictures",
+     "p": [
+      "A beautiful render says little about how the building came to be. Ask why the house is turned that way and what the alternative was. An architect who can explain the reason in two sentences has had one."
+     ]
+    },
+    {
+     "h": "What to ask at the first meeting",
+     "p": [
+      "The conversation tells you more than a portfolio."
+     ],
+     "list": [
+      "What do you notice first on this plot",
+      "Which part of my wish list would you question",
+      "Who will work on the project and whom will I talk to",
+      "How do you coordinate the structural and services engineers",
+      "What do you do when the contractor suggests a change",
+      "May I talk to one of your clients"
+     ]
+    },
+    {
+     "h": "Signs of a good match",
+     "p": [
+      "The architect asks more than they talk. They want to see the plot. They tell you when something is not a good idea, even if you like it. And they put the scope of work and the phases in writing before the work begins."
+     ]
+    },
+    {
+     "h": "What to bring",
+     "p": [
+      "A description of your day is worth more than a folder of photographs. Who gets up first, where you drink coffee, how many people come for a celebration, what bothers you in the home you have now. The project begins there."
+     ]
+    }
+   ],
+   "faq": [],
+   "more": [
+    "houses-villas.html",
+    "interior-design.html",
+    "guide-plot-checklist.html"
+   ]
+  },
+  "sr": {
+   "nav": "Kako izabrati arhitektu",
+   "title": "Kako izabrati arhitektu za kuću ili enterijer | QBCARCHITECTS",
+   "desc": "Šta dobar arhitekta donosi objektu, šta da pitate na prvom sastanku i kako da prepoznate studio koji će ostati uz vas do kraja.",
+   "h1": "Kako izabrati arhitektu",
+   "lead": "Sa odlukama donetim na papiru živećete decenijama. Izaberite onoga ko ih dobro donosi.",
+   "sections": [
+    {
+     "h": "Šta arhitekta zaista daje",
+     "p": [
+      "Crteži su samo vidljivi deo. Vrednost je u odlukama donetim na vreme: gde kuća stoji, odakle ulazi svetlo, koji zid nije potreban, šta će za deset godina biti teško za održavanje. Takva odluka ne može da se doda kasnije, na gradilištu.",
+      "Dobra osnova se oseća svakog dana. Lako stignete, nađete svoj miran ugao, a kuhinja je tamo gde se ljudi ionako okupljaju."
+     ]
+    },
+    {
+     "h": "Gledajte razmišljanje, a ne samo slike",
+     "p": [
+      "Lepa vizualizacija malo govori o tome kako je objekat nastao. Pitajte zašto je kuća okrenuta baš tako i šta je bila druga mogućnost. Arhitekta koji razlog objasni u dve rečenice, taj razlog je i imao."
+     ]
+    },
+    {
+     "h": "Šta da pitate na prvom sastanku",
+     "p": [
+      "Razgovor govori više od portfolija."
+     ],
+     "list": [
+      "Šta prvo primećujete na ovoj parceli",
+      "Koju moju želju biste doveli u pitanje",
+      "Ko će raditi na projektu i sa kim ću ja razgovarati",
+      "Kako usklađujete projektante konstrukcije i instalacija",
+      "Šta radite kad izvođač predloži izmenu",
+      "Mogu li da razgovaram sa nekim od vaših klijenata"
+     ]
+    },
+    {
+     "h": "Po čemu ćete znati da je pravi",
+     "p": [
+      "Više pita nego što priča. Hoće da vidi plac. Kaže vam kada nešto nije dobra ideja, čak i ako se vama dopada. I pre početka rada pisano vam da obim posla i faze."
+     ]
+    },
+    {
+     "h": "Šta da ponesete",
+     "p": [
+      "Opis vašeg dana vredi više od fascikle sa fotografijama. Ko prvi ustaje, gde pijete kafu, koliko ljudi dođe na slavu, šta vam smeta u sadašnjem domu. Odatle projekat počinje."
+     ]
+    }
+   ],
+   "faq": [],
+   "more": [
+    "houses-villas.html",
+    "interior-design.html",
+    "guide-plot-checklist.html"
+   ]
+  },
+  "date": "2026-12-29"
+ }
+]

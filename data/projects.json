@@ -296,7 +296,11 @@
     "type": "Kuće, rekonstrukcija i dogradnja",
     "description": "<p>Na terasastom placu na Luštici stoje dve stare kuće od lomljenog kamena, sa zidovima debljine 60 do 70 cm. Projekat ih zadržava i obnavlja, a između njih postavlja nov dnevni boravak: laku čeličnu konstrukciju sa krovom od lima, zastakljenu prema bazenu.</p><p>Velika kuća dobija apartman u podrumu, dve sobe u prizemlju i dečju sobu u potkrovlju, povezane novim stepeništem. Mala kuća postaje kuhinja sa trpezarijom. Boravak između kuća je na dva nivoa: predsoblje uz staklenu fasadu i boravak tri stepenika više.</p><p>Uz bazen je nova letnja kuhinja: zatvoreni deo obložen kamenom i otvoreni deo pod pergolom od lepljenog drveta, sa velikim stolom, koji se zimi zatvara podizno-kliznim staklom. Pored su gumno sa kamenom klupom i ognjištem i plaža od šljunka.</p><p>Kameni zidovi se čiste i fuguju krečnim malterom, krovovi dobijaju glineni crep kanalicu, a kamen iz rušenja ponovo se ugrađuje. Kišnica sa svih krovova skuplja se u postojeću bistjernu i koristi za vrt, bazen i sanitarije, a solarni kolektori greju vodu i dogrevaju bazen.</p>",
     "location": "Luštica, Crna Gora",
-    "status": "Projekat za izvođenje, 2026"
+    "status": "Projekat za izvođenje, 2026",
+    "seo": {
+     "title": "Kamene kuće na Luštici, rekonstrukcija",
+     "desc": "Rekonstrukcija dve stare kamene kuće na Luštici, Crna Gora: 254 m², nov stakleni dnevni boravak, bazen i letnja kuhinja."
+    }
    },
    "drawings": [
     {
@@ -540,7 +544,11 @@
      "− 0,60",
      "chalk"
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Stone Houses, Luštica: Restoration in Montenegro",
+    "desc": "Restoration of two old stone houses on Luštica, Montenegro: 254 m², a new glazed living room, a pool and a summer kitchen."
+   }
   },
   {
    "slug": "trnava-25-51-1",
@@ -781,7 +789,11 @@
     "type": "Centar za događaje i restoran",
     "description": "<p>Centar za događaje usred voćnjaka u Trnavi kod Topole. Kada nema događaja, radi kao restoran, a dve male kuće omogućavaju gostima da prenoće. Projekat je u celosti delo studija QBCARCHITECTS.</p><p>Parcela se pruža uz interni put i pada oko tri metra prema jezeru. Objekat smo postavili kao jednu liniju uz put: parking i dolazak na gornjem kraju, zatim bazen, servis i kuhinja, a sala sa terasom na kraju prema jezeru, gde su pogled i mir. Kuće za goste stoje odvojeno, na višem delu parcele, dalje od muzike.</p><p>Gde teren pada, sala se diže celu etažu iznad terena, sa podrumom ispod. Duž linije krovovi menjaju visinu, od 7,05 do 3,50 metara: sala pod kosim krovom u tamnom limu i betonska kutija, spojene niskom staklenom vezom. Objekat je u postupku dobijanja građevinske dozvole.</p>",
     "location": "Trnava, Topola, Srbija",
-    "status": "U postupku dobijanja građevinske dozvole"
+    "status": "U postupku dobijanja građevinske dozvole",
+    "seo": {
+     "title": "Event centar i restoran, Trnava kod Topole",
+     "desc": "Projekat event centra i restorana od 450 m² u voćnjaku kod Topole, sa dve kuće za goste."
+    }
    },
    "drawings": [
     {
@@ -1156,7 +1168,11 @@
      "ink",
      {}
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Event Center and Restaurant, Trnava, Serbia",
+    "desc": "A 450 m² event center and restaurant in an orchard near Topola, Serbia, with two guest houses and a terrace towards the lake."
+   }
   },
   {
    "slug": "j1-event-center-york",
@@ -1989,7 +2005,11 @@
     "type": "Event centar sa košarkaškim terenom i apartmanima",
     "location": "York, Masačusets, SAD",
     "status": "Idejno rešenje, 2023",
-    "description": "<p>J1 Event Center u mestu York (Masačusets) izgrađen je oko košarkaškog terena pune veličine. Uz halu i ispod nje su teretana, prostorija za boks i MMA, bazen sa spa zonom, igraonica sa kuhinjom restorana, garaža i apartmani. Radili smo na njoj od prvih studija volumena u novembru 2022. do završnih rendera u junu 2023.</p><p>Objekat čine dva dvovodna volumena u tamnom drvetu na kamenom postolju koje prati pad terena. Hala sa terenom dobija dugi sleme, a njen ostakljeni zabat okrenut je parkingu. Bazen se otvara na terasu sa strane bašte, a krovovi nižih etaža koriste se kao balkoni.</p><p>Svaka prostorija ima svoju paletu. Teren je tamna oplata sa svetlim drvenim podom u koji je upisano ime grada. Teretana je toplo drvo i cigla sa jantarnim svetlosnim kovertama. Igraonica i restoran spajaju sivu tapaciriju sa crvenim rafovima sa pozadinskim osvetljenjem i bonsaijem usred prostorije. Apartmani su mirniji, sa kupatilima u mermeru i spavaćim sobama pod kosinom krova.</p>"
+    "description": "<p>J1 Event Center u mestu York (Masačusets) izgrađen je oko košarkaškog terena pune veličine. Uz halu i ispod nje su teretana, prostorija za boks i MMA, bazen sa spa zonom, igraonica sa kuhinjom restorana, garaža i apartmani. Radili smo na njoj od prvih studija volumena u novembru 2022. do završnih rendera u junu 2023.</p><p>Objekat čine dva dvovodna volumena u tamnom drvetu na kamenom postolju koje prati pad terena. Hala sa terenom dobija dugi sleme, a njen ostakljeni zabat okrenut je parkingu. Bazen se otvara na terasu sa strane bašte, a krovovi nižih etaža koriste se kao balkoni.</p><p>Svaka prostorija ima svoju paletu. Teren je tamna oplata sa svetlim drvenim podom u koji je upisano ime grada. Teretana je toplo drvo i cigla sa jantarnim svetlosnim kovertama. Igraonica i restoran spajaju sivu tapaciriju sa crvenim rafovima sa pozadinskim osvetljenjem i bonsaijem usred prostorije. Apartmani su mirniji, sa kupatilima u mermeru i spavaćim sobama pod kosinom krova.</p>",
+    "seo": {
+     "title": "J1 Event Center, York: hala i apartmani",
+     "desc": "Event centar od 3.300 m² u mestu York, Masačusets: košarkaški teren, teretana, bazen sa spa zonom, igraonica i apartmani."
+    }
    },
    "drawings": [
     {
@@ -2480,7 +2500,11 @@
      "ink",
      {}
     ]
-   ]
+   ],
+   "seo": {
+    "title": "J1 Event Center, York, Massachusetts",
+    "desc": "A 3,300 m² event center in York, Massachusetts, with a basketball court, gym, pool and spa, games room and apartments."
+   }
   },
   {
    "slug": "villa-dve-koracica-kosmaj",
@@ -2533,7 +2557,7 @@
     "wm": true,
     "sketch": "6aa293afab9b9e93867394a1_1 - 1-sketch.json"
    },
-   "description": "<p>Two independently designed single-storey villas stand in the quiet landscape of Koraćica, at the foot of Mount Kosmaj. They are placed to follow the gently sloping terrain and to open towards the views of the surrounding woodland. The buildings cover just over 20% of the plot, so green space stays the main character of the property.</p><p>Both houses have clean lines, flat roofs and a warm material palette: decorative silicate render combined with ventilated Siberian larch cladding. Inside, the layouts are open and bright, with living areas under three-metre ceilings that open onto large terraces and private swimming pools.</p><p>The houses are built as a prefabricated timber-frame system with good thermal and acoustic performance, with underfloor heating and utility spaces integrated in the basement.</p>",
+   "description": "<p>Two independently designed single-storey villas stand in the quiet landscape of Koraćica, at the foot of Mount Kosmaj. They are placed to follow the gently sloping terrain and to open towards the views of the surrounding woodland. The buildings cover just over 20% of the plot, so green space stays the main character of the property.</p><p>Both houses have clean lines, flat roofs and a warm material palette: decorative silicate render combined with ventilated Siberian larch cladding. Inside, the layouts are open and bright, with living areas under three-metre ceilings that open onto large terraces and private swimming pools.</p><p>The houses are designed as a prefabricated timber-frame system with good thermal and acoustic performance, with underfloor heating and utility spaces integrated in the basement.</p>",
    "gallery": [
     {
      "file": "6aa293afab9b9e93867394a1_1 - 1.webp",
@@ -2710,9 +2734,13 @@
    "type": "Residential, villas",
    "sr": {
     "type": "Stanovanje, vile",
-    "description": "<p>Dve samostalno projektovane prizemne vile stoje u mirnom pejzažu Koraćice, u podnožju Kosmaja. Postavljene su tako da prate blago nagnut teren i otvaraju se ka pogledu na okolnu šumu. Objekti zauzimaju nešto više od 20% parcele, pa zelenilo ostaje glavna odlika imanja.</p><p>Obe kuće imaju čiste linije, ravne krovove i toplu paletu materijala: dekorativni silikatni malter u kombinaciji sa ventilisanom fasadom od sibirskog ariša. Unutra su rasporedi otvoreni i svetli, sa dnevnim zonama pod tri metra visokim plafonima koje se otvaraju ka velikim terasama i privatnim bazenima.</p><p>Kuće su građene kao montažni sistem od drvene konstrukcije, sa dobrim toplotnim i zvučnim performansama, podnim grejanjem i instalacionim prostorima u suterenu.</p>",
+    "description": "<p>Dve samostalno projektovane prizemne vile stoje u mirnom pejzažu Koraćice, u podnožju Kosmaja. Postavljene su tako da prate blago nagnut teren i otvaraju se ka pogledu na okolnu šumu. Objekti zauzimaju nešto više od 20% parcele, pa zelenilo ostaje glavna odlika imanja.</p><p>Obe kuće imaju čiste linije, ravne krovove i toplu paletu materijala: dekorativni silikatni malter u kombinaciji sa ventilisanom fasadom od sibirskog ariša. Unutra su rasporedi otvoreni i svetli, sa dnevnim zonama pod tri metra visokim plafonima koje se otvaraju ka velikim terasama i privatnim bazenima.</p><p>Kuće su projektovane kao montažni sistem od drvene konstrukcije, sa dobrim toplotnim i zvučnim performansama, podnim grejanjem i instalacionim prostorima u suterenu.</p>",
     "location": "Koraćica, Kosmaj, Srbija",
-    "status": "Građevinska dozvola pribavljena, čeka se početak radova"
+    "status": "Građevinska dozvola pribavljena, čeka se početak radova",
+    "seo": {
+     "title": "Villa Dve Koraćica, Kosmaj: projekat vila",
+     "desc": "Projekat dve prizemne vile u Koraćici, u podnožju Kosmaja, sa bazenima i velikim terasama."
+    }
    },
    "drawings": [
     {
@@ -3047,7 +3075,11 @@
      "ink",
      {}
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Villa Dve Koraćica, Kosmaj: Two Villas in Serbia",
+    "desc": "Two single-storey villas in Koraćica, at the foot of Mount Kosmaj in Serbia, with pools and large terraces."
+   }
   },
   {
    "slug": "villas-divcibare-srb",
@@ -3676,7 +3708,11 @@
     "type": "Stanovanje, vile",
     "description": "<p>Na planinskoj parceli na Divčibarama, porodična kuća i kuća za goste nude savremeno tumačenje tradicionalnog planinskog utočišta. Sibirski ariš i čelik u boji antracita daju objektima toplinu i oštru savremenu siluetu, i mirno ih smeštaju među okolna stabla.</p><p>Glavna kuća je organizovana oko dnevne svetlosti i otvorenog prostora: plafoni visine tri metra, dnevna zona u središtu sa kaminom i spa i velnes zona na nižem nivou koja se otvara ka spoljnoj terasi. Kuća za goste sledi isti pristup, sa otvorenom osnovom, sopstvenom saunom i galerijom za spavanje.</p><p>Oba objekta su dobro izolovana, sa podnim grejanjem na toplotne pumpe i integrisanim sistemom pametne kuće.</p>",
     "location": "Divčibare, Srbija",
-    "status": "U izgradnji"
+    "status": "U izgradnji",
+    "seo": {
+     "title": "Villa Duo, Divčibare: projekat planinske kuće",
+     "desc": "Projekat dve planinske kuće na Divčibarama: porodična kuća i kuća za goste od sibirskog ariša i čelika, sa spa zonom i saunom."
+    }
    },
    "drawings": [
     {
@@ -4241,7 +4277,11 @@
      "ink",
      {}
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Villa Duo, Divčibare: Mountain House in Serbia",
+    "desc": "A mountain family house and guest house in Divčibare, Serbia, in Siberian larch and anthracite steel, with a spa zone and sauna."
+   }
   },
   {
    "slug": "liman-2-ulcinj-mne",
@@ -4557,7 +4597,11 @@
     "type": "Stambeno-poslovni objekat",
     "description": "<p>Ovaj stambeno-poslovni objekat, iznad plaže Liman 2 u Ulcinju na crnogorskom primorju, prati strmu, šumovitu padinu umesto da se s njom bori. Zapremina je razlomljena u kaskadne terase, pa se stanovi spuštaju niz brdo i svaki dobija sopstvenu otvorenu terasu sa zelenilom i pogledom na more.</p><p>Paleta materijala potiče iz jadranske tradicije: zidovi od lokalnog kamena, beli malterisani volumeni, drvene grilje i ozelenjeni parapeti. Gledan sa plaže, objekat se čita kao deo padine, a ne kao jedinstven blok.</p>",
     "location": "Ulcinj, Crna Gora",
-    "status": "Projekat završen, objekat nije izveden"
+    "status": "Projekat završen, objekat nije izveden",
+    "seo": {
+     "title": "Liman 2, Ulcinj: stambeno-poslovni objekat",
+     "desc": "Stambeno-poslovni objekat iznad plaže Liman 2 u Ulcinju: kaskadne terase, lokalni kamen i pogled na more."
+    }
    },
    "status": "Design completed, not built",
    "drawings": [
@@ -4868,7 +4912,11 @@
      "chalk",
      {}
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Liman 2, Ulcinj: Seaside Building in Montenegro",
+    "desc": "A residential and commercial building above Liman 2 beach in Ulcinj, Montenegro: cascading terraces, local stone and sea views."
+   }
   },
   {
    "slug": "cafe-frankfurt-ger",
@@ -5108,7 +5156,11 @@
     "type": "Enterijer kafea",
     "location": "Frankfurt na Majni, Nemačka",
     "status": "Enterijer, maj 2024",
-    "description": "<p>Uzani kafe u Frankfurtu na Majni, projektovan u maju 2024. za LM Mitic GmbH. Prostor je dugačka prostorija dubine oko devet metara i širine nešto preko dva, a iza nje je šira prostorija, uz bok je WC.</p><p>Šank ide uz stakleni kraj. Front šanka je od roze cigle, zid iza njega od nerđajućeg čelika i rebrastog lima, a stolice su plave. Duž dugog zida je hrastova klupa sa čeličnim stolovima ispred, pa se širina prostorije deli između gostiju i prolaza do šanka.</p><p>Renderi prikazuju enterijer. Skica rasporeda i skica sa beleškama crtane su preko CAD osnove prostorije (1:50); položaj nameštaja na njima je koncept, čitan sa rendera.</p>"
+    "description": "<p>Uzani kafe u Frankfurtu na Majni, projektovan u maju 2024. za LM Mitic GmbH. Prostor je dugačka prostorija dubine oko devet metara i širine nešto preko dva, a iza nje je šira prostorija, uz bok je WC.</p><p>Šank ide uz stakleni kraj. Front šanka je od roze cigle, zid iza njega od nerđajućeg čelika i rebrastog lima, a stolice su plave. Duž dugog zida je hrastova klupa sa čeličnim stolovima ispred, pa se širina prostorije deli između gostiju i prolaza do šanka.</p><p>Renderi prikazuju enterijer. Skica rasporeda i skica sa beleškama crtane su preko CAD osnove prostorije (1:50); položaj nameštaja na njima je koncept, čitan sa rendera.</p>",
+    "seo": {
+     "title": "Enterijer kafea u Frankfurtu na Majni",
+     "desc": "Enterijer uskog kafea u Frankfurtu na Majni: šank od roze cigle, nerđajući čelik, plave stolice i hrastova klupa duž zida."
+    }
    },
    "annot": [
     [
@@ -5247,7 +5299,11 @@
      "chalk",
      {}
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Cafe Interior, Frankfurt am Main",
+    "desc": "Interior of a narrow cafe in Frankfurt am Main: a pink brick bar, stainless steel, blue stools and a long oak bench."
+   }
   },
   {
    "slug": "koroba-restoration-masterplan-png",
@@ -5540,7 +5596,11 @@
     "type": "Master plan varoši",
     "description": "<p>Master plan za obnovu varoši Koroba u Papui Novoj Gvineji, izdat maja 2018. Plan ostaje unutar postojeće granice varoši i nadovezuje se na njenu upravnu zonu. Novi objekti raspoređeni su na 26 označenih lokacija: od opšte bolnice i kuća za lekare, preko škole, koledža i policijske stanice sa barakama, do trga sa tržnicom, autobuske (PMV) stanice i smeštaja za posetioce.</p><p>Sportska zona ima otvoren teren od 16.500 m² sa ragbi igralištem i tribinama, zatvoren teren od 1.720 m² i 123 parking mesta. Regionalni koledž je na mestu stare piste, uz predloženi glavni put prema Tariju, i treba da se specijalizuje za poljoprivredu.</p><p>Upravna zona je blizu glavnog tranzitnog puta i povezana je sa bolnicom, sportskim terenom, kulturnim objektima, pijacama i novom poslovnom zonom, pa se svakodnevni poslovi obave u jednoj šetnji. Bolnička zona ima svoju ograđenu parcelu sa ulazom i 30 parking mesta, a kuće za lekare su pored nje. Zona tržnice i trgovine je gusto tkivo pored PMV stanice. Škola je na severozapadnoj ivici, sa učionicama na otvorenom i baštenskim parcelama uz agro industriju, da deca od malih nogu uče poljoprivredu. Između svega ostaju široke zelene površine, da Koroba zadrži seosku tišinu po kojoj je poznata.</p>",
     "location": "Koroba, Papua Nova Gvineja",
-    "status": "Master plan, maj 2018"
+    "status": "Master plan, maj 2018",
+    "seo": {
+     "title": "Koroba, Papua Nova Gvineja: master plan varoši",
+     "desc": "Master plan obnove varoši Koroba u Papui Novoj Gvineji: 26 lokacija, od bolnice i škole do sportske zone i pijace."
+    }
    },
    "annot": [
     [
@@ -5588,7 +5648,11 @@
      "chalk",
      "r"
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Koroba Masterplan, Papua New Guinea",
+    "desc": "A restoration masterplan for the town of Koroba, Papua New Guinea: 26 locations, from a hospital and school to a market."
+   }
   },
   {
    "slug": "private-villa-bc-3721",
@@ -5781,7 +5845,11 @@
    "sr": {
     "type": "Stanovanje, kuća",
     "description": "<p>Prizemna porodična kuća u ruralnom okruženju, sastavljena od dva volumena u obliku tradicionalne kuće sa dvovodnim krovom. Belo malterisano krilo sadrži privatne prostorije, a tamno krilo obloženo drvetom dnevnu zonu i otvara se ka velikoj natkrivenoj terasi pod dubokim drvenim zabatom.</p><p>Dva krila se susreću na ulazu obloženom kamenom, koji razdvaja dnevnu i noćnu zonu i uokviruje malo dvorište. Jednostavne forme i prirodni materijali čine da kuća pripada pejzažu, a opet ima jasno savremen karakter.</p>",
-    "status": "U izgradnji"
+    "status": "U izgradnji",
+    "seo": {
+     "title": "Prizemna porodična kuća, Villa BC 3721",
+     "desc": "Prizemna porodična kuća sa dva krila: belo sa sobama i tamno drveno sa dnevnom zonom i velikom natkrivenom terasom."
+    }
    },
    "status": "Under construction",
    "annot": [
@@ -5835,7 +5903,11 @@
      "ink",
      "r"
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Single-Storey Family House, Villa BC 3721",
+    "desc": "A single-storey family house of two gabled wings, one white and one in dark timber, with a stone entrance and a covered terrace."
+   }
   },
   {
    "slug": "apartment-pb-23-mb",
@@ -6111,7 +6183,11 @@
    "sr": {
     "type": "Enterijer stana",
     "description": "<p>Kompaktan stan oblikovan toplom, suzdržanom paletom hrasta, peska i tamnoplave boje. Dnevna soba, trpezarija i kuhinja dele jedan otvoren prostor, dok ugrađena stolarija, radna niša i spavaća soba sa skrivenim ormarima čuvaju efikasnost osnove.</p><p>Mekana dnevna svetlost, slojevito osvetljenje i nekoliko skulpturalnih predmeta daju enterijeru mir i karakter.</p>",
-    "status": "Izvedeno"
+    "status": "Izvedeno",
+    "seo": {
+     "title": "Enterijer stana u hrastu i plavoj, PB/23 MB",
+     "desc": "Enterijer kompaktnog stana u hrastu, pesku i tamnoplavoj: otvoren dnevni prostor, ugrađena stolarija i radna niša."
+    }
    },
    "dark": true,
    "status": "Completed",
@@ -6352,7 +6428,11 @@
      "ink",
      {}
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Apartment Interior in Oak and Navy, PB/23 MB",
+    "desc": "Interior of a compact apartment in oak, sand and deep navy: one open living space, built-in joinery and a study niche."
+   }
   },
   {
    "slug": "clinic-ztb",
@@ -7131,9 +7211,17 @@
     "type": "Enterijer zdravstvene ustanove",
     "description": "<p>Enterijer privatne klinike na Zlatiboru, osmišljen kao miran prostor nalik hotelskom, a ne kao klinički. Recepcija i čekaonica kombinuju mekano tapacirano sedenje, orahove stolove i biljke sa velikom botaničkom zidnom obradom iza stakla, tako da je prvi utisak toplina, a ne hodnici i bele pločice.</p><p>Ordinacije nastavljaju istu paletu toplih kamenih površina, drveta i mesinga. Ugrađeni pultovi sa mesinganim lavaboima, skriveni ormari i meko svetlo visećih svetiljki čine prostorije praktičnim za svakodnevni rad, dok sanitarni čvorovi dobijaju snažniji karakter tamnim mermerom i tapetom sa šarom.</p>",
     "location": "Zlatibor, Srbija",
-    "status": "Izvedeno"
+    "status": "Izvedeno",
+    "seo": {
+     "title": "Enterijer klinike na Zlatiboru, Clinic ZTB",
+     "desc": "Enterijer privatne klinike na Zlatiboru: orah, mesing, topli kamen i meko svetlo umesto belih pločica."
+    }
    },
-   "status": "Completed"
+   "status": "Completed",
+   "seo": {
+    "title": "Clinic ZTB, Zlatibor: Private Clinic Interior",
+    "desc": "Interior of a private clinic on Zlatibor, Serbia: walnut, brass, warm stone tones and soft light instead of white tiles."
+   }
   },
   {
    "slug": "caffe-spass-belgrade",
@@ -7421,10 +7509,18 @@
     "type": "Ugostiteljski enterijer",
     "description": "<p>Caffe Spass zauzima prostor dvostruke visine u Ulici kralja Petra u Beogradu. Zadržali smo sirovu konstrukciju od čeličnih stubova, golog betona i kasetiranog plafona, a naspram nje postavili smelu paletu crvene, crne i bele, sa mezaninom koji se nadvija nad glavnom salom.</p><p>Pločice sa šarom, grafički šank, skulpturalne figure i linijsko osvetljenje čine živahan prostor snažnog identiteta.</p>",
     "location": "Beograd, Srbija",
-    "status": "Izvedeno"
+    "status": "Izvedeno",
+    "seo": {
+     "title": "Caffe Spass, Beograd: enterijer kafića",
+     "desc": "Enterijer kafića u Ulici kralja Petra u Beogradu: čelični stubovi, goli beton i mezanin uz crvenu, crnu i belu."
+    }
    },
    "dark": true,
-   "status": "Completed"
+   "status": "Completed",
+   "seo": {
+    "title": "Caffe Spass, Belgrade: Cafe Interior",
+    "desc": "Cafe interior on Kralja Petra Street in Belgrade: steel columns, exposed concrete and a mezzanine in red, black and white."
+   }
   },
   {
    "slug": "apartment-sakura-2-24",
@@ -7580,7 +7676,11 @@
     "type": "Enterijer stana",
     "description": "<p>Ovaj beogradski stan ide u svetlom, toplom pravcu. Teksturisani malterisani zidovi, svetli hrast i duga mermerna klupa određuju dnevnu sobu, u kojoj žljebljeni drveni klizni panel skriva televizor i pretvara zid sa medijima u biblioteku kada je ekran isključen.</p><p>Kuhinja sa ostrvom smeštena je u blago osvetljenoj niši, a spavaća soba ponavlja paletu maltera i drveta uz zid uzglavlja do plafona. Cilj je bio miran, prirodan enterijer u kome se lako živi svakog dana.</p>",
     "location": "Beograd, Srbija",
-    "status": "Izvedeno"
+    "status": "Izvedeno",
+    "seo": {
+     "title": "Enterijer stana u Beogradu, Sakura 2/24",
+     "desc": "Enterijer stana u Beogradu: teksturisani malter, svetli hrast, duga mermerna klupa i klizni drveni panel koji skriva televizor."
+    }
    },
    "status": "Completed",
    "annot": [
@@ -7717,7 +7817,11 @@
      "chalk",
      {}
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Apartment Interior, Belgrade: Sakura 2/24",
+    "desc": "Apartment interior in Belgrade: textured plaster, light oak, a long marble bench and a sliding timber panel that hides the TV."
+   }
   },
   {
    "slug": "apartment-sakura-1-24",
@@ -7903,7 +8007,11 @@
     "type": "Enterijer stana",
     "description": "<p>Kompaktan beogradski stan osmišljen oko jednog otvorenog dnevnog prostora. Dnevnu sobu, kuhinju i šank za doručak povezuju neprekidne hrastove površine i tamna grafitna paleta, uz tanku metalnu policu koja razdvaja zone, a ne zatvara ih.</p><p>Odlaganje je ugrađeno u stolariju od zida do zida, kuhinja je u drvenoj niši sa šankom za doručak, a spavaća soba zadržava iste mirne tonove sa tapaciranim zidom uzglavlja. Stan deluje većim od svoje površine jer svaki element za odlaganje ima svoje mesto u stolariji.</p>",
     "location": "Beograd, Srbija",
-    "status": "Izvedeno"
+    "status": "Izvedeno",
+    "seo": {
+     "title": "Enterijer malog stana u Beogradu, Sakura 1/24",
+     "desc": "Enterijer kompaktnog stana u Beogradu: otvoren dnevni prostor u hrastu i grafitu, sa odlaganjem ugrađenim od zida do zida."
+    }
    },
    "status": "Completed",
    "annot": [
@@ -7940,7 +8048,11 @@
      "chalk",
      "r"
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Compact Apartment Interior, Belgrade: Sakura 1/24",
+    "desc": "Interior of a compact Belgrade apartment: one open living space in oak and dark graphite, with storage built in wall to wall."
+   }
   },
   {
    "slug": "belgrade-waterfront-apartment-2-b-64",
@@ -8286,7 +8398,11 @@
     "type": "Enterijer stana",
     "description": "<p>Prefinjen stan u Beogradu na vodi, projektovan u mirnoj paleti tamnog oraha, bele i kamena. Dnevni boravak, trpezarija i kuhinja čine jedan otvoren prostor, oko koga se grupišu ostrvo sa mermernom pločom i mekana modularna sofa.</p><p>Žljebljena i lučna stolarija, ugradno osvetljenje i pažljivo odabrani predmeti daju dubinu i osećaj mira.</p>",
     "location": "Beograd, Srbija",
-    "status": "Izvedeno"
+    "status": "Izvedeno",
+    "seo": {
+     "title": "Enterijer stana, Beograd na vodi, 2/B/64",
+     "desc": "Enterijer stana u Beogradu na vodi: tamni orah, bela i kamen, ostrvo sa mermernom pločom i ugradno osvetljenje."
+    }
    },
    "status": "Completed",
    "annot": [
@@ -8535,7 +8651,11 @@
      0.3,
      false
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Belgrade Waterfront Apartment Interior, 2/B/64",
+    "desc": "Interior of an apartment in Belgrade Waterfront: dark walnut, white and stone, a marble-topped island and recessed lighting."
+   }
   },
   {
    "slug": "apartment-km-4-18",
@@ -8944,7 +9064,11 @@
     "type": "Enterijer stana",
     "description": "<p>Porodični stan u Beogradu koji čuva karakter klasičnog gradskog enterijera, sa parketom u riblju kost i plafonskim rozetama, i uparuje ga sa čistom savremenom stolarijom. Dnevna zona je jedna velika prostorija: dnevni boravak sa klavirom i bibliotekom do plafona, veliki trpezarijski sto i kuhinjsko ostrvo od svetlog kamena.</p><p>U noćnoj zoni staklene pregrade u tankim crnim ramovima razdvajaju spavaću sobu, garderober i malu radnu sobu bez gubitka dnevnog svetla. Kupatila dodaju toplinu stolarijom boje terakote, pločicama sličnim kamenu i crnim armaturama.</p>",
     "location": "Beograd, Srbija",
-    "status": "Izvedeno"
+    "status": "Izvedeno",
+    "seo": {
+     "title": "Enterijer porodičnog stana, Beograd, KM 4/18",
+     "desc": "Enterijer porodičnog stana u Beogradu: parket riblja kost i plafonske rozete uz savremenu stolariju i biblioteku do plafona."
+    }
    },
    "status": "Completed",
    "annot": [
@@ -8974,7 +9098,11 @@
      "± 0,00",
      "ink"
     ]
-   ]
+   ],
+   "seo": {
+    "title": "Family Apartment Interior, Belgrade: KM 4/18",
+    "desc": "Interior of a family apartment in Belgrade: herringbone parquet and ceiling rosettes with contemporary joinery and a tall bookcase."
+   }
   }
  ],
  "hero_slug": "villa-dve-koracica-kosmaj",

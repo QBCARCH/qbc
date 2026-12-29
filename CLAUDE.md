@@ -61,6 +61,9 @@ Poznato bezopasno: konzola javlja `InvalidStateError: Transition was aborted ...
 ## Slike i podaci
 
 - `data/projects.json`: `{version, home_count, last_work_count, hero_slug, promo_days, projects: [...]}`. Projekat: `slug, title ("Naziv, Mesto"), year, services[], description (HTML), type, location, area, status, credit, added, dark, cover, thumb, hero, gallery[]`; srpski prevodi su u objektu `sr` sa istim ključevima (`p.sr.description`, `p.sr.type`...; `tr(p, k, lang)` u build-core). Slika: `{file, widths[], w, h, og, full, wm, sketch?}`; slika galerije uz to može imati `plan` (ista struktura) i `plan_label`.
+- Naslov i opis za Google: polje `seo` projekta (`{title, desc}`, srpski u `p.sr.seo`). U `desc` ne pisati stanje projekta: build ga sam dodaje iz `status` ako staje u 160 znakova. Bez `seo` ide naziv i prve recenice opisa. Admin polje samo cuva.
+- Stranice usluga i vodici: `src/landing.json` (sadrzaj EN i SR, isti naziv fajla) i `src/pages/landing.html` (sablon). Nova stavka u JSON-u sama ulazi u mapu sajta, `llms.txt` i stranicu Usluge. Rokovi u vodicima su iz Zakona (precisceno do Sl. glasnika 80/2026): kad se propis promeni, ispravi tekst i `date`.
+- Strukturirani podaci (`orgLd`, `projectLd`, `crumbs`, `imagesLd`) i `llms.txt` nastaju u build-core. Ne upisivati ocene ni recenzije koje ne postoje na stranici.
 - Format fajla je `JSON.stringify(data, null, 1)` (uvlačenje JEDAN razmak, bez `\u` eskejpa). Kad ga menjaš skriptom, zadrži to, inače diff ima hiljade linija. Najsigurnije: tekstualna zamena, pa `json.load` kao provera.
 - `images/`: `<hex>_<ime>.webp` original, `-p-<širina>.webp` za širine iz `widths`, `-og.jpg` za mreže, `-full.webp` sa znakom za ceo ekran, `-sketch.json`. `widths` u JSON-u mora da odgovara fajlovima koji postoje. Admin pravi sve to u pregledaču (`admin/admin-lib.js`, `processImage`). Ručno dodavanje: `sips` radi za JPEG/PNG (`sips -Z 1080 in --out out`), WebP ne; JPEG je u redu, `img()` ne zavisi od ekstenzije.
 - `assets/`: slike van projekata (logo, meni, About, osnivači). Bez stock fotografija; About koristi render Villa Duo.
@@ -68,6 +71,7 @@ Poznato bezopasno: konzola javlja `InvalidStateError: Transition was aborted ...
 
 ## Činjenice koje se ne pogađaju
 
+- Tekst na sajtu (odluka vlasnika, 29.12.2026): ne nabrajati vrste objekata koje studio radi, ne navoditi softver, ne navoditi cene ni proseke cena. Lista radova nema filter po stanju projekta.
 - Telefon: **+381 63 411 066** (`tel:+38163411066`, `wa.me/38163411066`). E-pošta: office@qbc.rs. Forma šalje preko FormSubmit alias-a (vidi `src/pages/contact.html`), bez CAPTCHA, sa honeypot poljem.
 - Studio osnovan 2010. Brojke na početnoj: 150+ projekata, 80+ klijenata, 20+ godina iskustva (iskustvo osnivača, ne studija).
 - Jezici: EN u korenu, SR u `/sr/`, hreflang i canonical pravi build; sitemap i robots takođe.

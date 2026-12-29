@@ -177,7 +177,7 @@ ul, ol { list-style: none; }
 .footer__top { display: grid; grid-template-columns: 7fr 5fr; gap: var(--gap); align-items: end; margin-bottom: clamp(48px, 8vh, 96px); }
 .footer__top > * { min-width: 0; }
 .footer__beliefs { display: grid; gap: .3rem; color: var(--mute); }
-.footer__cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: var(--gap); padding-top: 22px; border-top: 1px solid var(--line); }
+.footer__cols { display: grid; grid-template-columns: 1.3fr 1.3fr 1fr 1fr 1fr; gap: var(--gap); padding-top: 22px; border-top: 1px solid var(--line); }
 .footer__col h4 { font: 400 .72rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--mute); margin-bottom: .8rem; }
 .footer__col a, .footer__col span { display: block; width: max-content; padding-block: .45rem; transition: color .3s; }
 .footer__col a:hover { color: var(--accent); }
@@ -296,7 +296,7 @@ ul, ol { list-style: none; }
 .switch { display: inline-flex; gap: 1.4rem; }
 .switch button { font: 400 .74rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--mute); padding-block: .3em; border-bottom: 1px solid transparent; transition: color .3s, border-color .3s; }
 .switch button[aria-pressed="true"] { color: var(--fg); border-color: var(--fg); }
-/* filteri vrste i stanja ispod uvoda liste radova */
+/* filter po vrsti ispod uvoda liste radova */
 .wfilter { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin-top: clamp(20px, 3vh, 32px); }
 .empty { padding-bottom: 2rem; }
 .is-filtered { display: none !important; }
@@ -513,6 +513,20 @@ body:has(.nav.is-hidden) .psub { top: var(--navh-s); }
 .faq__q { font-weight: 300; font-size: clamp(1.15rem, 1.8vw, 1.6rem); letter-spacing: -.02em; line-height: 1.25; }
 .faq__a { padding: 0 calc(1.4rem + var(--gap)) clamp(20px, 3.4vh, 34px) calc(4rem + var(--gap)); max-width: 70ch; }
 
+/* stranice usluga i vodici (src/landing.json) */
+.lp__title { grid-column: 1 / span 5; text-wrap: balance; }
+.lp__text { grid-column: 7 / span 6; display: grid; gap: 1.1rem; }
+.lp__text .body { max-width: 62ch; }
+.lp__list { display: grid; gap: .5rem; max-width: 62ch; }
+.lp__list li { padding-top: .5rem; border-top: 1px solid var(--line); }
+.lp__head { padding-bottom: clamp(20px, 3vh, 36px); }
+.lp__next { padding-top: 0; }
+.lp__faq { margin-top: 1.4rem; }
+.lp__links { display: grid; gap: .9rem; justify-items: start; margin-top: 1.4rem; }
+.lp__two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vh, 56px) var(--gap); }
+.lp__src { margin-top: clamp(32px, 6vh, 64px); max-width: 80ch; color: var(--mute); font-size: .92rem; }
+.link { text-decoration: underline; text-underline-offset: 3px; }
+
 /* 10. kontakt, forma i privatnost --------------------------------------------- */
 .chero { padding: clamp(140px, 22vh, 240px) var(--pad) clamp(48px, 8vh, 96px); }
 .chero__lead { margin-top: clamp(24px, 4vh, 48px); max-width: 50ch; }
@@ -640,7 +654,8 @@ body:has(.nav.is-hidden) .psub { top: var(--navh-s); }
   .person:nth-of-type(n) { grid-column: 1 / span 8; }
   .person + .person { margin-top: 2.4rem; }
   .approach__item { grid-template-columns: 1fr; row-gap: .8rem; }
-  .approach__num, .approach__title, .approach__text { grid-column: 1; }
+  .approach__num, .approach__title, .approach__text, .lp__title, .lp__text { grid-column: 1; }
+  .lp__two { grid-template-columns: 1fr; }
   .shero__intro { grid-template-columns: 1fr; }
   .cmain__label, .cmain__soc { grid-column: 1 / -1; }
   .cmain__soc { margin-top: 1rem; }
